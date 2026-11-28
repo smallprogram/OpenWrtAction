@@ -1,11 +1,12 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/2f40483eff76287790c6653fed2a54e2c1bc1128...d4e08234deb3cfc74101492465f6e4bfad75840d)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/d4e08234deb3cfc74101492465f6e4bfad75840d...aad9a4673d6110962474b73b36f95af9d4dfd1dd)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-d4e08234de|coolsnowwolf|Thu Nov 26 17:17:15 2026 +0800|luci-app-upnp: use the private WAN IPv4 forwarding option
-9a09032dd7|github-actions[bot]|Tue Nov 24 12:29:48 2026 +0000|ci: sync upstream luci applications
-da57236d2d|github-actions[bot]|Mon Nov 23 10:47:04 2026 +0000|ci: sync upstream luci applications
+aad9a4673d|github-actions[bot]|Fri Nov 27 10:52:04 2026 +0000|ci: sync upstream luci applications
+f3e3ad228b|coolsnowwolf|Thu Nov 26 22:54:19 2026 +0800|luci: preserve wireless bitrate units and precision
+2de4d5b66d|21hkcloud|Thu Nov 26 06:35:13 2026 -0800|luci-app-51ddns: add remote access setup interface (#428)
+392ce39431|coolsnowwolf|Thu Nov 26 22:12:49 2026 +0800|luci-theme-design: align backup and firmware action buttons
 </details>

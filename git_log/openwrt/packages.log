@@ -1,20 +1,9 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/70792587c1d0e22d0be73cc64b8fb1e2cd4722c9...59b79c524e81159aa13fe5bfb12edb97d2002268)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/59b79c524e81159aa13fe5bfb12edb97d2002268...19706cbc14e041fc62195419278e2674e1270a00)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-59b79c524|George Sapkin|Tue Nov 24 14:16:30 2026 +0200|yt-dlp: bump to 2026.11.23
-56d8e76e2|Kirpal Singh|Fri Nov 20 15:51:23 2026 +0530|zerotier: build without MIPS16
-53c6ace87|George Sapkin|Thu Nov 19 20:03:34 2026 +0200|adguardhome: bump to 1.0.0
-bc6d9fddc|George Sapkin|Thu Nov 19 20:41:32 2026 +0200|adguardhome: normalize Makefile
-741d854b4|George Sapkin|Thu Nov 19 20:12:32 2026 +0200|adguardhome: drop inactive maintainer
-1470d878a|Dirk Brenken|Sun Nov 22 20:06:29 2026 +0100|adblock: release 4.5.10-1
-faedd483e|Josef Schlehofer|Wed Sep 23 00:57:01 2026 +0200|syslog-ng: use CMake instead of autotools
-98a61de47|Sander van Deijck|Fri Oct 30 15:31:05 2026 +0100|syslog-ng: drop unused libdbi dependency
-32514adde|Ray Wang|Fri Nov 13 21:16:20 2026 +0800|hev-socks5-tunnel: update to 2.20.0
-46bea15a5|Ray Wang|Wed Nov 11 21:06:22 2026 +0800|hev-socks5-tproxy: update to 2.14.0
-fcf581f85|Ray Wang|Wed Nov 11 21:04:50 2026 +0800|fsh: update to 4.12.0
-36bcf38e0|Noah Meyerhans|Sat Nov 21 11:13:34 2026 -0500|bind: bump to 9.20.31
+19706cbc1|Dirk Brenken|Fri Nov 27 21:36:24 2026 +0100|banip: update 1.9.2-2
 </details>
