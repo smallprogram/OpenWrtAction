@@ -1,12 +1,12 @@
 <details> <summary> <b>helloworld new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/8134e2fff2b49b5f4308d295d2b2a987ca7207ec...a8ae1e4a7e0a8753cbfcca83d7f4bb2356d87014)  
+#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/a8ae1e4a7e0a8753cbfcca83d7f4bb2356d87014...156163fa9369b684aec255266c5c0d2d252f9337)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a8ae1e4|zxl hhyccc|Sun Nov 22 21:07:29 2026 +0800|mihomo: update to 1.19.34
-16e0554|coolsnowwolf|Sun Nov 22 20:26:40 2026 +0800|luci-app-ssr-plus: silence routine rules status checks
-5c43a70|zxlhhyccc|Sun Nov 22 20:14:05 2026 +0800|luci-app-ssr-plus: replace unavailable GitHub proxy mirrors
-e2cfe66|zxlhhyccc|Sun Nov 22 14:50:49 2026 +0800|luci-app-ssr-plus: fix component page dispatch
+156163f|coolsnowwolf|Mon Nov 30 23:38:31 2026 +0800|ci: include dns2tcp, ipt2socks and lua-neturl in releases
+76293b4|coolsnowwolf|Mon Nov 30 23:19:50 2026 +0800|luci-app-ssr-plus: quiet nftables checks and drop package probes
+4f7eaaf|zxlhhyccc|Fri Nov 27 22:09:53 2026 +0800|luci-app-ssr-plus: adjust Mihomo node alias naming.
+1616f98|zxlhhyccc|Fri Nov 27 21:58:57 2026 +0800|luci-app-ssr-plus: fix(shadow-tls): normalize SIP003 plugin_opts across LuCI and ss parser
 </details>

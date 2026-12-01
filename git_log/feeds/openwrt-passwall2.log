@@ -1,14 +1,14 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/7d6bae5bdd164abfdae5a34e85af3774f7481497...ba02b03c91d7f7ec515583af048f171b1302f58b)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/ba02b03c91d7f7ec515583af048f171b1302f58b...2f4773b23997245b29caed1bd5ea1a9da813c565)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-ba02b03|A-BO|Thu Nov 26 20:19:26 2026 +0800|luci: Show an error when a share URL is too long for a QR code
-8900ebc|David Mandy|Tue Nov 24 18:56:54 2026 +0800|ci: fixes donwload sdk error Signed-off-by: David Mandy <smallprogramzhusir@gmail.com>
-d9ba18d|A-BO|Mon Nov 23 23:53:09 2026 +0800|luci: prevent line wrapping in client and server logs
-7cad798|A-BO|Mon Nov 23 22:26:19 2026 +0800|luci: bump 26.11.23
-31b5265|A-BO|Mon Nov 23 20:39:09 2026 +0800|luci: optimize
-ccae1fd|A-BO|Mon Nov 23 01:47:24 2026 +0800|luci: fix RAW HTTP Host and Path handling
+2f4773b|lwbwrt|Mon Nov 30 20:37:36 2026 +0800|luci: add masque xmux in xray
+47d9e28|A-BO|Fri Nov 27 23:32:35 2026 +0800|luci: adjust
+4ab3291|A-BO|Fri Nov 27 22:22:25 2026 +0800|luci: fix sing-box DNS resolver selection for dynamic ECH
+0573fd3|A-BO|Fri Nov 27 20:52:45 2026 +0800|luci: batch firewall cleanup for nftables and iptables
+17939d1|A-BO|Fri Nov 27 20:47:20 2026 +0800|luci: optimize
+c8c1c67|Gypsophila|Fri Nov 27 00:51:53 2026 +0800|luci: detect built-in transparent proxy support (#1363)
 </details>

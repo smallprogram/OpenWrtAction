@@ -1,20 +1,12 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/dca9ba875e319cb05c25fe3a1d092833bf457ccc...bc7f99dd449ac05543d8bbbd42b21ddb33c70cae)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/bc7f99dd449ac05543d8bbbd42b21ddb33c70cae...dc66310547ae96ff36a80c6df404f6bb7a1af6a4)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-bc7f99dd4|coolsnowwolf|Thu Nov 26 10:26:57 2026 +0800|mac80211: adapt backports to stable kernel API changes
-e1c6f4488|coolsnowwolf|Tue Nov 24 01:36:32 2026 +0800|kernel: bump 7.3 to 7.3.6
-3bf60af8b|coolsnowwolf|Tue Nov 24 01:36:32 2026 +0800|kernel: bump 6.18 to 6.18.65
-dd28d9966|coolsnowwolf|Tue Nov 24 01:36:32 2026 +0800|kernel: bump 6.12 to 6.12.119
-b463ee9ee|coolsnowwolf|Tue Nov 24 01:36:32 2026 +0800|kernel: bump 6.6 to 6.6.163
-0bd6726eb|coolsnowwolf|Tue Nov 24 01:36:32 2026 +0800|kernel: bump 6.1 to 6.1.193
-8c27e0be7|coolsnowwolf|Tue Nov 24 01:36:31 2026 +0800|kernel: bump 5.15 to 5.15.226
-d9e460510|coolsnowwolf|Tue Nov 24 01:36:31 2026 +0800|kernel: bump 5.10 to 5.10.275
-7810b38c5|coolsnowwolf|Tue Nov 24 01:01:33 2026 +0800|kernel: leave fraglist GRO disabled by default on Linux 7.3
-81ed85f75|coolsnowwolf|Sun Nov 22 21:30:46 2026 +0800|netfilter: isolate ctnetlink chain notifiers per namespace
-ee0f16647|coolsnowwolf|Sun Nov 22 21:19:46 2026 +0800|qca-nss-dp: preserve 64-bit XGMAC ethtool MIB counters
-34dcc5ed2|bcyyt|Sun Nov 22 21:17:00 2026 +0800|qualcommbe: drop sockaddr_unsized backport guard patch (#14307)
+dc6631054|Miles Poupart|Sat Nov 28 22:00:14 2026 +0800|gettext-full: use gnu2x for GCC 13 compatibility (#14316)
+01d4261e2|coolsnowwolf|Fri Nov 27 16:49:07 2026 +0800|armsr: refresh armv8 patches for Linux 6.18.65
+fe39619ef|coolsnowwolf|Fri Nov 27 14:00:47 2026 +0800|openssl: sync with OpenWrt 3.5.9 and enable riscv64 assembly
+990c2a9b3|coolsnowwolf|Fri Nov 27 13:55:39 2026 +0800|openssl: allow TLS startup when devcrypto is unavailable
 </details>
