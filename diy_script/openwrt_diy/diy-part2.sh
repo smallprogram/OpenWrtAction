@@ -90,6 +90,10 @@ inject_feed "https://github.com/immortalwrt/packages.git" "feeds/packages/net" \
     "net/ddns-go" \
     "net/vlmcsd"
 
+# ssrp需要的依赖包
+inject_feed "https://github.com/coolsnowwolf/packages.git" "feeds/packages/net" \
+    "net/3proxy"
+
 # 2. 注入 LuCI 界面
 inject_feed "https://github.com/immortalwrt/luci.git" "feeds/luci/applications" \
     "applications/luci-app-homeproxy" \
