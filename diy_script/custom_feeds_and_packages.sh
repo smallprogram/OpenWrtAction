@@ -2,13 +2,13 @@
 
 # feeds扩展内容
 export repos=(
-  "src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git;main"
-  "src-git passwall https://github.com/Openwrt-Passwall/openwrt-passwall.git;main"
-  "src-git passwall2 https://github.com/Openwrt-Passwall/openwrt-passwall2.git;main"
-  "src-git helloworld https://github.com/fw876/helloworld;master"
-  "src-git OpenClash https://github.com/vernesong/OpenClash;master"
-  "src-git ghfu https://github.com/smallprogram/openwrt-ghfu.git;main"
-  "src-git accesspolicycontroller https://github.com/smallprogram/openwrt-access-policy-controller.git;main"
+  "src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git"
+  "src-git passwall https://github.com/Openwrt-Passwall/openwrt-passwall.git"
+  "src-git passwall2 https://github.com/Openwrt-Passwall/openwrt-passwall2.git"
+  "src-git helloworld https://github.com/fw876/helloworld"
+  "src-git OpenClash https://github.com/vernesong/OpenClash"
+  "src-git ghfu https://github.com/smallprogram/openwrt-ghfu.git"
+  "src-git accesspolicycontroller https://github.com/smallprogram/openwrt-access-policy-controller.git"
 )
 
 # 自定义软件包列表
