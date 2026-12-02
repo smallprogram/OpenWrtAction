@@ -1,25 +1,25 @@
 <details> <summary> <b>luci-theme-carbon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/239cf7b2f33dd93c34251ad201c4322fa279b3bd...5cd2c1afbf91c073867e06c8531c46dccf2a9b9d)  
+#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/5cd2c1afbf91c073867e06c8531c46dccf2a9b9d...61d1fd0947714cf2f64031d288fecd98d488a357)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-5cd2c1a|mrjoechen|Thu Nov 26 21:57:49 2026 +0800|Wait for button style transitions in browser tests
-4a55c93|mrjoechen|Thu Nov 26 21:36:48 2026 +0800|Make browser test screenshots opt-in and wait for stylesheet in button variants test
-4223120|mrjoechen|Thu Nov 26 21:27:11 2026 +0800|Release Carbon v1.2.0
-24c6b58|Joe Chen|Thu Nov 26 21:22:55 2026 +0800|Update asset link in Chinese README
-37d2a7c|Joe Chen|Thu Nov 26 21:22:37 2026 +0800|Update asset link in README.md
-ce60120|mrjoechen|Thu Nov 26 19:59:53 2026 +0800|Fix false "No wireless" status via luci-rpc and iwinfo fallbacks (#15)
-55184e9|mrjoechen|Wed Nov 25 17:42:48 2026 +0800|Support drag-to-reorder in Simple menu customizer and sidebar
-086d0d3|mrjoechen|Wed Nov 25 15:27:35 2026 +0800|Add customizable Simple menu with UCI persistence (#19)
-fbb9fdb|mrjoechen|Wed Nov 25 12:17:59 2026 +0800|Unify button variants across input and button controls (#17)
-c73c70b|mrjoechen|Tue Nov 24 14:32:30 2026 +0800|Simplify feature descriptions in READMEs
-2d993df|mrjoechen|Tue Nov 24 14:24:03 2026 +0800|Clarify dashboard load average and show per-SSID wireless details
-0e57edc|mrjoechen|Mon Nov 23 21:33:40 2026 +0800|Fix browser test dashboardReady wait for single mock temperature sensor
-604eb8d|mrjoechen|Mon Nov 23 21:27:56 2026 +0800|Release Carbon v1.1.9
-80c0837|mrjoechen|Mon Nov 23 21:06:09 2026 +0800|Redesign Carbon logo with layered glass hexagon and aligned icon radii
-f0f6ad1|mrjoechen|Mon Nov 23 21:04:48 2026 +0800|Add desktop and mobile intro image and simplify preview temperature mock
+61d1fd0|mrjoechen|Tue Dec 1 19:52:18 2026 +0800|feat: support drag sorting in dashboard customizer
+b7626ec|mrjoechen|Tue Dec 1 18:20:57 2026 +0800|fix: retain opkg lock until the command exits
+d371193|mrjoechen|Tue Dec 1 18:01:44 2026 +0800|chore: release v1.2.1
+1819576|mrjoechen|Tue Dec 1 17:43:49 2026 +0800|fix: automatically fall back to nftables for device traffic
+b8ac5df|mrjoechen|Tue Dec 1 17:35:07 2026 +0800|style: regroup Carbon settings page into cards with compact rows
+4a3d912|mrjoechen|Tue Dec 1 14:05:55 2026 +0800|feat: add optional Carbon overview homepage and unify traffic picker
+8862b4f|mrjoechen|Tue Dec 1 10:56:14 2026 +0800|fix: restore Carbon cards for LuCI dashboard and native views
+732d7a8|mrjoechen|Mon Nov 30 17:13:28 2026 +0800|feat: render topology traffic flows with canvas
+bc744a9|mrjoechen|Mon Nov 30 14:48:01 2026 +0800|feat: add directional download/upload fiber beams with speed-reactive velocity
+76d26f7|mrjoechen|Mon Nov 30 13:22:03 2026 +0800|style: replace topology flow dots with curved fiber beam and refine node polish
+582155d|mrjoechen|Sun Nov 29 03:24:09 2026 +0800|fix: address topology review findings (async RPC, per-uplink gateway, offline state, 5-WAN capacity)
+08a12f7|mrjoechen|Sat Nov 28 16:38:11 2026 +0800|fix: show upstream gateway IP in AP mode and pin default gateway in FDB cap
+184e0b3|mrjoechen|Sat Nov 28 12:55:07 2026 +0800|fix: support wireless backhaul uplinks and add CI ucode plugin tests
+09f1cf7|mrjoechen|Sat Nov 28 12:05:40 2026 +0800|test: add Playwright regression tests for network topology panel
+0ebb382|mrjoechen|Sat Nov 28 03:35:57 2026 +0800|feat: add topology preview mocks and 12-language i18n translations
 
 
 </details>

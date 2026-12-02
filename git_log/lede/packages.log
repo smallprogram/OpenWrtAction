@@ -1,10 +1,20 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/2813256827a60adc60aac76b54a21e719f38eea7...7a3926f03f9a9c156610c0ace0739c14561ea3a6)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/7a3926f03f9a9c156610c0ace0739c14561ea3a6...961302074eae86ecd03766b1dbaa6e1d43f42f82)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-7a3926f0|coolsnowwolf|Thu Nov 26 17:17:15 2026 +0800|miniupnpd: restore nftables mappings after firewall and WAN updates
-027ad73e|github-actions[bot]|Mon Nov 23 10:55:41 2026 +0000|ci: sync upstream packages
+96130207|github-actions[bot]|Tue Dec 1 19:34:29 2026 +0000|ci: sync upstream packages
+8624a19a|coolsnowwolf|Sun Nov 29 16:36:52 2026 +0800|pon: add GPON mode for H3C HM2004-DU
+3ffc1b19|coolsnowwolf|Sun Nov 29 03:10:43 2026 +0800|ovpn-backports: select EIP93 hybrid AES-GCM on AN7581
+8ecc559f|coolsnowwolf|Sun Nov 29 00:36:58 2026 +0800|pon: display BSP PPE status and bound flows in FTTR
+e8526a06|coolsnowwolf|Sat Nov 28 23:40:39 2026 +0800|pon: add FTTR controller and LuCI packages
+17867576|EngineerLuo|Sat Nov 28 21:30:54 2026 +0800|airoha-xpon: avoid taking TX locks during deferred probe
+5048116c|coolsnowwolf|Sat Nov 28 21:25:49 2026 +0800|airoha: recover EPON burst TX after repeated MPCP timeouts
+038d15db|github-actions[bot]|Sat Nov 28 10:38:09 2026 +0000|ci: sync upstream packages
+7f1e8c1a|github-actions[bot]|Fri Nov 27 11:01:01 2026 +0000|ci: sync upstream packages
+5cdc9fe8|coolsnowwolf|Fri Nov 27 16:30:29 2026 +0800|openvpn: support optional Qualcomm NSS data channel acceleration
+416f91a3|coolsnowwolf|Fri Nov 27 13:53:25 2026 +0800|Merge pull request #1159 from sKyissKy/feat/rust-auto-host-and-ondemand-llvm
+a79405c9|sKyissKy|Fri Nov 20 00:30:49 2026 +0800|rust: auto-detect compatible host LLVM and build missing backends on demand
 </details>
