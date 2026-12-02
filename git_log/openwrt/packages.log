@@ -1,25 +1,20 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/59b79c524e81159aa13fe5bfb12edb97d2002268...a127207d35bbc03d43ece1a9e6fcba22065c9f53)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/70792587c1d0e22d0be73cc64b8fb1e2cd4722c9...59b79c524e81159aa13fe5bfb12edb97d2002268)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a127207d3|Valère Morin|Sat Nov 28 11:20:03 2026 +0100|ddns-scripts: add nomadns.net provider
-9255496c1|Sandro Jäckel|Tue Nov 17 16:53:29 2026 +0100|tailscale: update to 1.104.6
-df68d815c|Josef Schlehofer|Sun Nov 29 09:50:31 2026 +0100|weechat: update to 4.10.5
-37b72e5f2|Jorge Gallegos|Wed Jun 10 10:33:34 2026 -0700|ddns-scripts: add support for query type in busybox nslookup
-d5a69cde3|Jorge Gallegos|Tue Jun 9 12:29:45 2026 -0700|ddns-scripts: add DNSimple DNS provider and bump to v2.8.6
-6735879bc|Eric Fahlgren|Thu Nov 26 14:20:34 2026 -0800|owut: update to 2026.11.26
-9b4a08616|Tom Sommer|Fri Oct 23 12:34:30 2026 +0200|ddns-scripts: switch simply.com to ddns.simply.com
-b170bb6e7|Josef Schlehofer|Wed Nov 11 13:40:42 2026 +0100|ddns-scripts: apply HTTPS settings to https:// URLs
-97393bb10|Josef Schlehofer|Wed Nov 11 10:50:56 2026 +0100|ddns-scripts: use HTTPS for providers that support it
-4e5e663d1|Josef Schlehofer|Wed Nov 11 09:39:18 2026 +0100|ddns-scripts: use HTTPS for providers that redirect to it
-dd9747e19|Andy Chiang|Sat Nov 7 11:20:57 2026 +0700|ddns-scripts: update to 2.8.5
-0e3605ed2|Andy Chiang|Sat Nov 7 10:58:43 2026 +0700|ddns-scripts: use retry interval on error 127
-896c944ca|Andy Chiang|Sat Nov 7 11:10:37 2026 +0700|ddns-scripts: fix debug log for interface IP
-a9067e04c|Dieter Softwaresonnenschein|Tue Oct 13 20:29:54 2026 +0200|ddns-scripts: add netcup.com-v2 service
-1ad0a1a85|Lasse Hanschen|Thu Sep 24 21:48:30 2026 +0200|ddns-scripts: add ionos.com dyndns provider
-
-
+59b79c524|George Sapkin|Tue Nov 24 14:16:30 2026 +0200|yt-dlp: bump to 2026.11.23
+56d8e76e2|Kirpal Singh|Fri Nov 20 15:51:23 2026 +0530|zerotier: build without MIPS16
+53c6ace87|George Sapkin|Thu Nov 19 20:03:34 2026 +0200|adguardhome: bump to 1.0.0
+bc6d9fddc|George Sapkin|Thu Nov 19 20:41:32 2026 +0200|adguardhome: normalize Makefile
+741d854b4|George Sapkin|Thu Nov 19 20:12:32 2026 +0200|adguardhome: drop inactive maintainer
+1470d878a|Dirk Brenken|Sun Nov 22 20:06:29 2026 +0100|adblock: release 4.5.10-1
+faedd483e|Josef Schlehofer|Wed Sep 23 00:57:01 2026 +0200|syslog-ng: use CMake instead of autotools
+98a61de47|Sander van Deijck|Fri Oct 30 15:31:05 2026 +0100|syslog-ng: drop unused libdbi dependency
+32514adde|Ray Wang|Fri Nov 13 21:16:20 2026 +0800|hev-socks5-tunnel: update to 2.20.0
+46bea15a5|Ray Wang|Wed Nov 11 21:06:22 2026 +0800|hev-socks5-tproxy: update to 2.14.0
+fcf581f85|Ray Wang|Wed Nov 11 21:04:50 2026 +0800|fsh: update to 4.12.0
+36bcf38e0|Noah Meyerhans|Sat Nov 21 11:13:34 2026 -0500|bind: bump to 9.20.31
 </details>
