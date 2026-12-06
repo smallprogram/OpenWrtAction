@@ -1,0 +1,11 @@
+<details> <summary> <b>luci-theme-7dollar new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/itsmaiGe/luci-theme-7dollar/compare/4c66e8e6099cd2426cfd75e6878ece6c3362dab5...a6f3414b5fb639b03653b6f2871c360ede6a5dfa)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+a6f3414|github-actions[bot]|Wed Dec 2 15:38:44 2026 +0000|dist: luci-theme-7dollar-1.0.21-r1.apk
+3e24858|itsmaiGe|Wed Dec 2 23:38:22 2026 +0800|1.0.21
+3ec9fd0|itsmaiGe|Tue Dec 1 14:25:27 2026 +0800|Tooltips: boxes that hold a table (nlbwmon host details) grow to fit it and use colors readable on the dark box; long plain lines wrap instead of running past the edge (#27)
+</details>

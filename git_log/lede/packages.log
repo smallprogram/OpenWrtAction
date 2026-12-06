@@ -1,20 +1,19 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/7a3926f03f9a9c156610c0ace0739c14561ea3a6...961302074eae86ecd03766b1dbaa6e1d43f42f82)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/961302074eae86ecd03766b1dbaa6e1d43f42f82...fbed2a223f49ebde0808b59ce7a31583322d94e8)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-96130207|github-actions[bot]|Tue Dec 1 19:34:29 2026 +0000|ci: sync upstream packages
-8624a19a|coolsnowwolf|Sun Nov 29 16:36:52 2026 +0800|pon: add GPON mode for H3C HM2004-DU
-3ffc1b19|coolsnowwolf|Sun Nov 29 03:10:43 2026 +0800|ovpn-backports: select EIP93 hybrid AES-GCM on AN7581
-8ecc559f|coolsnowwolf|Sun Nov 29 00:36:58 2026 +0800|pon: display BSP PPE status and bound flows in FTTR
-e8526a06|coolsnowwolf|Sat Nov 28 23:40:39 2026 +0800|pon: add FTTR controller and LuCI packages
-17867576|EngineerLuo|Sat Nov 28 21:30:54 2026 +0800|airoha-xpon: avoid taking TX locks during deferred probe
-5048116c|coolsnowwolf|Sat Nov 28 21:25:49 2026 +0800|airoha: recover EPON burst TX after repeated MPCP timeouts
-038d15db|github-actions[bot]|Sat Nov 28 10:38:09 2026 +0000|ci: sync upstream packages
-7f1e8c1a|github-actions[bot]|Fri Nov 27 11:01:01 2026 +0000|ci: sync upstream packages
-5cdc9fe8|coolsnowwolf|Fri Nov 27 16:30:29 2026 +0800|openvpn: support optional Qualcomm NSS data channel acceleration
-416f91a3|coolsnowwolf|Fri Nov 27 13:53:25 2026 +0800|Merge pull request #1159 from sKyissKy/feat/rust-auto-host-and-ondemand-llvm
-a79405c9|sKyissKy|Fri Nov 20 00:30:49 2026 +0800|rust: auto-detect compatible host LLVM and build missing backends on demand
+fbed2a22|github-actions[bot]|Sun Dec 6 10:35:06 2026 +0000|ci: sync upstream packages
+4a5a75b8|rowanchen-com|Sun Dec 6 15:29:48 2026 +0800|airoha-xpon: bound EPON TX recovery deferral and fix recovery edge cases
+b27dd6ff|coolsnowwolf|Sun Dec 6 15:55:16 2026 +0800|pon: move the setup wizard into the packages feed
+57fb2058|coolsnowwolf|Sat Dec 5 21:43:24 2026 +0800|pon: add GPON support for Gemtek XG2010G UBI
+017e1463|coolsnowwolf|Sat Dec 5 21:06:04 2026 +0800|luci-app-pon: support read-only hardware identity sources
+8ea75905|github-actions[bot]|Sat Dec 5 10:55:30 2026 +0000|ci: sync upstream packages
+3f823771|coolsnowwolf|Sat Dec 5 16:25:19 2026 +0800|Merge pull request #1161 from Internet1235/rust
+b25dc405|coolsnowwolf|Sat Dec 5 16:25:02 2026 +0800|Merge pull request #1160 from Internet1235/golang
+34db896a|coolsnowwolf|Sat Dec 5 16:23:00 2026 +0800|Revert "pon: add GPON mode for H3C HM2004-DU"
+55062144|Internet1235|Wed Dec 2 12:51:41 2026 +0800|rust: update to 1.100.1
+a683bbb4|Internet1235|Wed Dec 2 00:14:39 2026 +0800|golang: update to 1.27.4
 </details>

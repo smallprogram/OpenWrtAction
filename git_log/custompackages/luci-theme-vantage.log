@@ -1,21 +1,14 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/fd2440318ed295b9979094f83dc96c91c7ea72dc...b166c48591ca333d488d36a906d79ef69959ca8f)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/b166c48591ca333d488d36a906d79ef69959ca8f...ad03ef833f2b2c9c449d4aee4c108980fd33bed0)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-b166c48|anothaDev|Tue Dec 1 20:42:52 2026 +0100|Release manifest for v1.3.0 (#193)
-4fa90b3|anothaDev|Tue Dec 1 20:20:02 2026 +0100|Release 1.3.0: a Tailscale tile add-on, a UPnP tile, clients grouped by network, client rates every 2 s, Qualcomm station counters (#192)
-e66f0fd|anothaDev|Tue Dec 1 20:10:47 2026 +0100|1.3.0 batch: a Tailscale tile add-on, a UPnP tile, networks that lead to their ports, clients grouped by network (#191)
-ac668ad|milkman|Wed Dec 2 02:10:56 2026 +0900|Count Wi-Fi client traffic on Qualcomm qcawificfg80211 radios (#182)
-101514e|anothaDev|Tue Dec 1 17:59:11 2026 +0100|Release manifest for v1.2.3 (#190)
-332cc2f|anothaDev|Tue Dec 1 17:42:00 2026 +0100|Release 1.2.3: the uplink by its switch port on swconfig switches, wired devices without a bridge, a fixed-width font of the theme's own (#189)
-c9f0780|anothaDev|Tue Dec 1 17:28:44 2026 +0100|Theme: a fixed-width font of its own (#186), a description with controls stays whole (#184) (#187)
-ff30507|anothaDev|Mon Nov 30 19:36:25 2026 +0100|Uplink by its switch port on swconfig switches (#166), wired hosts without a bridge (#178) (#183)
-a2e2eec|anothaDev|Fri Nov 27 15:47:30 2026 +0100|Release manifest for v1.2.2 (#181)
-0d39c7c|anothaDev|Fri Nov 27 15:26:21 2026 +0100|Release 1.2.2: an access point's own addresses on a wire with several VLANs, mesh peers, no pairing beside a listener with its own command, IPv6 in the firewall overview (#180)
-685934a|anothaDev|Fri Nov 27 15:18:13 2026 +0100|Project review: no pairing beside an SSH listener with its own command, IPv6 in the firewall overview, a silent device is not Live, signing in a job of its own (#179)
-85b66db|anothaDev|Fri Nov 27 07:41:38 2026 +0100|Review before 1.2.2: mesh peers leave every client count, a short card reaches down to the wide one under it (#177)
-17d46e2|anothaDev|Thu Nov 26 20:54:38 2026 +0200|After 1.2.1: an access point leaves out the other VLANs of its uplink's wire, its own address stands, mesh peers are no clients (#176)
+ad03ef8|anothaDev|Fri Dec 4 19:55:46 2026 +0100|Release manifest for v1.3.1 (#202)
+b8af314|anothaDev|Fri Dec 4 19:39:19 2026 +0100|Release 1.3.1: port names and details, Tailscale routes of other devices, System Log scroll on phones, fixes (#201)
+3738615|anothaDev|Fri Dec 4 19:30:19 2026 +0100|1.3.1: fixes from the release review (#200)
+f1f4d2c|anothaDev|Thu Dec 3 18:53:58 2026 +0100|System Log on phones: the buttons work without field-sizing too (#195) (#198)
+0b75cae|anothaDev|Thu Dec 3 07:55:43 2026 +0100|1.3.1 batch: name a port from the dashboard, Tailscale routes of other devices, System Log scroll on phones (#197)
+dcfbead|Avi|Thu Dec 3 11:57:15 2026 +0530|Name the port an access point is plugged into (#196)
 </details>

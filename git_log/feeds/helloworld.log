@@ -1,25 +1,13 @@
 <details> <summary> <b>helloworld new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/2abdc9aa9e19607774dc9789709212b70b8607c6...156163fa9369b684aec255266c5c0d2d252f9337)  
+#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/156163fa9369b684aec255266c5c0d2d252f9337...a79c1b9bc48439bf18ddf1f78a0a531d8b675d40)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-156163f|coolsnowwolf|Mon Nov 30 23:38:31 2026 +0800|ci: include dns2tcp, ipt2socks and lua-neturl in releases
-76293b4|coolsnowwolf|Mon Nov 30 23:19:50 2026 +0800|luci-app-ssr-plus: quiet nftables checks and drop package probes
-4f7eaaf|zxlhhyccc|Fri Nov 27 22:09:53 2026 +0800|luci-app-ssr-plus: adjust Mihomo node alias naming.
-1616f98|zxlhhyccc|Fri Nov 27 21:58:57 2026 +0800|luci-app-ssr-plus: fix(shadow-tls): normalize SIP003 plugin_opts across LuCI and ss parser
-a8ae1e4|zxl hhyccc|Sun Nov 22 21:07:29 2026 +0800|mihomo: update to 1.19.34
-16e0554|coolsnowwolf|Sun Nov 22 20:26:40 2026 +0800|luci-app-ssr-plus: silence routine rules status checks
-5c43a70|zxlhhyccc|Sun Nov 22 20:14:05 2026 +0800|luci-app-ssr-plus: replace unavailable GitHub proxy mirrors
-e2cfe66|zxlhhyccc|Sun Nov 22 14:50:49 2026 +0800|luci-app-ssr-plus: fix component page dispatch
-8134e2f|zxlhhyccc|Sat Nov 21 14:38:02 2026 +0800|luci-app-ssr-plus: add IDN domain handling in gfw2ipset
-260ff84|zxlhhyccc|Sat Nov 21 14:34:03 2026 +0800|luci-app-ssr-plus: fix Makefile dependency drift
-67449c6|coolsnowwolf|Fri Nov 20 12:17:48 2026 +0800|luci-app-ssr-plus: guard runtime selections when the package is disabled
-e825742|coolsnowwolf|Tue Nov 17 21:07:24 2026 +0800|luci-app-ssr-plus: select coreutils for timeout dependency
-c9525e6|coolsnowwolf|Tue Nov 17 13:19:22 2026 +0800|luci-app-ssr-plus: bump version to v198.5
-fa29e87|coolsnowwolf|Tue Nov 17 13:18:18 2026 +0800|xray-core: allow Cronet archive linker flag in cgo
-6fbc9f5|coolsnowwolf|Fri Nov 13 11:16:43 2026 +0800|luci-app-ssr-plus: default to Xray and require timeout for all cores
-
-
+a79c1b9|zxlhhyccc|Sun Dec 6 20:48:43 2026 +0800|luci-app-ssr-plus: add IPv6 proxy support for ip6tables
+aee2f1b|coolsnowwolf|Sun Dec 6 12:16:32 2026 +0800|luci-app-ssr-plus: bump version to v198.6
+5e19ddf|zxlhhyccc|Sun Dec 6 00:51:57 2026 +0800|luci-app-ssr-plus: feat(sub): build Clash subscription conversion URLs in build_convert_url
+f8fe308|zxl hhyccc|Thu Dec 3 20:10:14 2026 +0800|v2ray-plugin: update to 5.57.0
+e2ed892|coolsnowwolf|Thu Dec 3 00:03:31 2026 +0800|tuic-client: update to 2.1.0 to restore source downloads
 </details>

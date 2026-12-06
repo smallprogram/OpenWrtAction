@@ -1,12 +1,25 @@
 <details> <summary> <b>openwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/b96479146011e778e634a4fb6dd27d1573aead4a...1ae48a30b49e7bce0b4df7b0b3982ab5b2adbe11)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/1ae48a30b49e7bce0b4df7b0b3982ab5b2adbe11...2518b6b01b5eee484690fe32c9cc498475c052c6)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-1ae48a30b4|Maxim Anisimov|Mon Oct 19 21:13:36 2026 +0300|Revert "mediatek: filogic: kn-1812: enable xsphy node"
-dfee17e0a4|Tyrel M. McQueen|Thu Nov 26 08:19:20 2026 -0500|dnsmasq: cherrypick upstream to fix CVEs/vulns (2)
-11548fa6eb|Tyrel M. McQueen|Thu Oct 22 17:01:15 2026 -0400|dnsmasq: cherrypick upstream to fix CVEs/vulns
-9f4d9b905a|Josef Schlehofer|Wed Oct 28 09:03:46 2026 +0100|build: create CONTROL before writing files-sha256sum
+2518b6b01b|Yalei Zang|Fri Nov 20 17:23:22 2026 +0800|airoha: fix TX fragment loop handling
+162cec8702|Chris van Oijen|Sun Oct 11 00:46:53 2026 +0200|ipq40xx: include TP-Link Deco M5 board data
+30ab457be5|Bee Cadorna|Wed Jan 8 16:30:05 2025 -0600|ipq40xx: add support for TP-Link Deco-M5
+f149b8a5e0|Matt Eaton|Thu Aug 20 11:02:26 2026 +0200|kernel: add kmod-leds-lp5521
+eef4b2926b|Rogan Lynch|Sun Oct 25 14:45:16 2026 -0700|ucode: mark source file handles close-on-exec
+c2fa79b5df|Tianling Shen|Thu Oct 29 10:03:10 2026 +0800|kselftests-bpf: prevent target flags leaking through SAN_LDFLAGS
+0b9f10475c|Josef Schlehofer|Mon Nov 23 01:25:29 2026 +0100|base-files: sysupgrade: keep changed apk conffiles with -o
+41a55be17a|Petr Wozniak|Tue Nov 24 07:44:02 2026 +0100|ramips: eip93: fix AEAD setkey template lookup on 6.12
+b69603ae27|Richard Huynh|Thu Apr 16 21:40:53 2026 +1000|wifi-scripts: add EHT beamforming options to hostapd config
+44094dc1f8|Julius Bairaktaris|Sat Oct 3 21:23:43 2026 +0200|zlib: drop the ARM inflate patches
+0a9b1f1e04|Shiji Yang|Fri Dec 19 23:59:05 2025 +0800|zlib: update to 1.3.2
+787ba3705c|Andreas Ziegler|Wed Nov 25 01:20:33 2026 +0100|dsl-vrx200-firmware-xdsl: extract tarballs with --no-same-owner
+0eea3a7100|Paul Spooren|Sun Nov 1 12:47:06 2026 +0100|kernel: pcnet32: load module at boot
+7e373e4622|Yanase Yuki|Sat Oct 10 15:39:49 2026 +0900|libevent2: update to 2.1.13
+a262c82c74|Josef Schlehofer|Sat Nov 28 14:59:30 2026 +0100|libiwinfo: update to Git HEAD (2026-11-28)
+
+
 </details>

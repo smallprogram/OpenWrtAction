@@ -1,12 +1,15 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/bc7f99dd449ac05543d8bbbd42b21ddb33c70cae...dc66310547ae96ff36a80c6df404f6bb7a1af6a4)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/dc66310547ae96ff36a80c6df404f6bb7a1af6a4...4d966b61c4dcc86db32c983a6ac1656b8be9f2f3)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-dc6631054|Miles Poupart|Sat Nov 28 22:00:14 2026 +0800|gettext-full: use gnu2x for GCC 13 compatibility (#14316)
-01d4261e2|coolsnowwolf|Fri Nov 27 16:49:07 2026 +0800|armsr: refresh armv8 patches for Linux 6.18.65
-fe39619ef|coolsnowwolf|Fri Nov 27 14:00:47 2026 +0800|openssl: sync with OpenWrt 3.5.9 and enable riscv64 assembly
-990c2a9b3|coolsnowwolf|Fri Nov 27 13:55:39 2026 +0800|openssl: allow TLS startup when devcrypto is unavailable
+4d966b61c|Jay Pokale|Sun Dec 6 09:34:21 2026 +0530|chore: fix typos in comments (#14324)
+16b8b6e67|coolsnowwolf|Sat Dec 5 18:04:04 2026 +0800|kernel: backport CVE-2026-139281 to Linux 5.4
+86d5cc9e1|coolsnowwolf|Sat Dec 5 18:04:04 2026 +0800|kernel: bump 5.10 to 5.10.276 and 5.15 to 5.15.227
+cd2addbfd|coolsnowwolf|Thu Dec 3 15:20:45 2026 +0800|mac80211: fix cfg80211 build with netns-scoped WEXT flush
+53bb709d7|coolsnowwolf|Thu Dec 3 00:15:10 2026 +0800|kernel: bump 7.3 to 7.3.7
+55f937b0c|coolsnowwolf|Thu Dec 3 00:15:10 2026 +0800|kernel: bump 6.18 to 6.18.66
+c36e3f072|coolsnowwolf|Thu Dec 3 00:15:10 2026 +0800|kernel: bump 6.12 to 6.12.120
 </details>

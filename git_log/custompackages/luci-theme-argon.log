@@ -1,9 +1,10 @@
 <details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/5d6a6e8b86ea9aee0f3cbb9637f9140414153a45...8897bca0da72cc56adc3099d33851da144adfe63)  
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/8897bca0da72cc56adc3099d33851da144adfe63...f3dfefb71b3790c28e372dd392adb152ae87e2a3)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-8897bca|jerrykuku|Tue Dec 1 09:42:03 2026 +0000|fix(theme): stabilize sidebar layout and restore default highlights
+f3dfefb|jerrykuku|Thu Dec 3 04:06:21 2026 +0000|fix(theme): restore spacing before legacy CBI form actions
+92a1dc1|jerrykuku|Thu Dec 3 03:59:42 2026 +0000|fix(theme): restore white labels on default primary buttons
 </details>

@@ -1,25 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/59b79c524e81159aa13fe5bfb12edb97d2002268...a127207d35bbc03d43ece1a9e6fcba22065c9f53)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/a127207d35bbc03d43ece1a9e6fcba22065c9f53...e3de1a4f4b5cf75b69a614c32c92c84b3f09973d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a127207d3|Valère Morin|Sat Nov 28 11:20:03 2026 +0100|ddns-scripts: add nomadns.net provider
-9255496c1|Sandro Jäckel|Tue Nov 17 16:53:29 2026 +0100|tailscale: update to 1.104.6
-df68d815c|Josef Schlehofer|Sun Nov 29 09:50:31 2026 +0100|weechat: update to 4.10.5
-37b72e5f2|Jorge Gallegos|Wed Jun 10 10:33:34 2026 -0700|ddns-scripts: add support for query type in busybox nslookup
-d5a69cde3|Jorge Gallegos|Tue Jun 9 12:29:45 2026 -0700|ddns-scripts: add DNSimple DNS provider and bump to v2.8.6
-6735879bc|Eric Fahlgren|Thu Nov 26 14:20:34 2026 -0800|owut: update to 2026.11.26
-9b4a08616|Tom Sommer|Fri Oct 23 12:34:30 2026 +0200|ddns-scripts: switch simply.com to ddns.simply.com
-b170bb6e7|Josef Schlehofer|Wed Nov 11 13:40:42 2026 +0100|ddns-scripts: apply HTTPS settings to https:// URLs
-97393bb10|Josef Schlehofer|Wed Nov 11 10:50:56 2026 +0100|ddns-scripts: use HTTPS for providers that support it
-4e5e663d1|Josef Schlehofer|Wed Nov 11 09:39:18 2026 +0100|ddns-scripts: use HTTPS for providers that redirect to it
-dd9747e19|Andy Chiang|Sat Nov 7 11:20:57 2026 +0700|ddns-scripts: update to 2.8.5
-0e3605ed2|Andy Chiang|Sat Nov 7 10:58:43 2026 +0700|ddns-scripts: use retry interval on error 127
-896c944ca|Andy Chiang|Sat Nov 7 11:10:37 2026 +0700|ddns-scripts: fix debug log for interface IP
-a9067e04c|Dieter Softwaresonnenschein|Tue Oct 13 20:29:54 2026 +0200|ddns-scripts: add netcup.com-v2 service
-1ad0a1a85|Lasse Hanschen|Thu Sep 24 21:48:30 2026 +0200|ddns-scripts: add ionos.com dyndns provider
+e3de1a4f4|Remi Gacogne|Mon Nov 30 12:00:27 2026 +0100|dnsdist: update to 2.0.12
+b899cbb76|Nishant Sharma|Fri Dec 4 11:18:50 2026 +0530|udpspeeder: fix remote buffer overflow
+d4218171e|Rick Kirsti|Mon Nov 30 09:43:06 2026 -0500|smartdns: update to version 48.5
+f29bea133|Chris Swan|Tue Nov 24 17:06:56 2026 +0000|csshnpd: bump to c1.2.1 release
+0ab6ede35|Michael Jeanson|Wed Nov 25 13:28:53 2026 -0500|haproxy: update to v3.2.28
+05a233c32|Remi Gacogne|Mon Nov 30 12:11:10 2026 +0100|pdns: update to 4.9.20
+0f65be2a5|Andreas Redmer|Mon Nov 30 09:46:00 2026 +0100|tor: update to 0.4.9.18 stable
+3a1244288|Christian Glombek|Sat Jul 25 21:42:09 2026 +0200|openthread-br: use OpenThread's internal mDNS
+1e0614690|Christian Glombek|Sat Jul 25 16:47:53 2026 +0200|openthread-br: make the REST API listen address configurable
+665b871d4|Christian Glombek|Wed Sep 2 06:26:36 2026 +0200|openthread-br: update to 2026.10.0
+2aae3f68b|Stijn Tintel|Fri Feb 6 14:22:23 2026 +0200|openthread-br: create state dir before starting
+62bb1315c|Stijn Tintel|Sat Jan 3 16:15:27 2026 +0200|openthread-br: fix luci-app-openthread
+1727e36d1|Stijn Tintel|Sat Jan 3 16:14:30 2026 +0200|openthread-br: fix LuCI icons
+34836eb0e|John Audia|Sat Dec 5 10:26:00 2026 +0200|tree: update to 2.3.1
+e3504b2c4|Josef Schlehofer|Fri Dec 4 00:38:16 2026 +0100|django: update to 6.0.11
 
 
 </details>

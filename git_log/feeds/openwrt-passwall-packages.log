@@ -1,14 +1,11 @@
 <details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/a7e65d1d5d624f4b7910ba738ba7045fc2f534ce...f28b775478a55e041d4316f9298707988fdfe6d7)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/f28b775478a55e041d4316f9298707988fdfe6d7...009e8168cbbe1262f6cb65a385a28c9b1d82ae66)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-f28b775|David Mandy|Wed Dec 2 01:11:52 2026 +0800|sing-box: update to 1.14.7 (#790)
-248d0b4|David Mandy|Sun Nov 29 23:58:22 2026 +0800|v2ray-plugin: update to 5.57.0 (#789)
-1ad2270|David Mandy|Sat Nov 28 16:05:46 2026 +0800|sing-box: update to 1.14.6 (#788)
-f941f17|David Mandy|Fri Nov 27 13:42:58 2026 +0800|sing-box: update to 1.14.5 (#786)
-7978232|David Mandy|Fri Nov 27 13:42:37 2026 +0800|v2ray-geoip: update to 202611260018 (#787)
-e027d1b|David Mandy|Fri Nov 27 13:42:15 2026 +0800|v2ray-geosite: update to 202611262204 (#785)
+009e816|David Mandy|Sun Dec 6 15:29:00 2026 +0800|sing-box: update to 1.14.8 (#793)
+0b1a42a|David Mandy|Sun Dec 6 15:01:48 2026 +0800|v2ray-geoip: update to 202612030025 (#792)
+16aca4c|David Mandy|Sun Dec 6 15:01:26 2026 +0800|v2ray-geosite: update to 202612052203 (#791)
 </details>

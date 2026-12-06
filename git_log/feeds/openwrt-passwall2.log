@@ -1,16 +1,10 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/ba02b03c91d7f7ec515583af048f171b1302f58b...73964c0cc6e7adddfa96a728515c5a7eb936dd0c)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/73964c0cc6e7adddfa96a728515c5a7eb936dd0c...07d5968bea8a984a79bb744b8d1540ce3bfafbc1)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-73964c0|lwbwrt|Tue Dec 1 23:10:38 2026 +0800|luci: bump 26.12.1
-2d6c9a4|lwbwrt|Tue Dec 1 22:16:32 2026 +0800|luci: Avoid Tailscale fwmark conflicts
-2f4773b|lwbwrt|Mon Nov 30 20:37:36 2026 +0800|luci: add masque xmux in xray
-47d9e28|A-BO|Fri Nov 27 23:32:35 2026 +0800|luci: adjust
-4ab3291|A-BO|Fri Nov 27 22:22:25 2026 +0800|luci: fix sing-box DNS resolver selection for dynamic ECH
-0573fd3|A-BO|Fri Nov 27 20:52:45 2026 +0800|luci: batch firewall cleanup for nftables and iptables
-17939d1|A-BO|Fri Nov 27 20:47:20 2026 +0800|luci: optimize
-c8c1c67|Gypsophila|Fri Nov 27 00:51:53 2026 +0800|luci: detect built-in transparent proxy support (#1363)
+07d5968|lwbwrt|Wed Dec 2 23:55:46 2026 +0800|luci: support custom GitHub proxy URLs
+14ba4ea|lwbwrt|Wed Dec 2 23:51:46 2026 +0800|luci: add GitHub proxy support to rule updates
 </details>

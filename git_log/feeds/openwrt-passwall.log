@@ -1,20 +1,10 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/6d4b5671769c480382014f2eb7a77690cc8738c2...7b42a315d8cf94790cc2f6cac0db530f2ad6e453)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/7b42a315d8cf94790cc2f6cac0db530f2ad6e453...74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-7b42a315|lwbwrt|Tue Dec 1 23:09:29 2026 +0800|luci: bump 26.12.1
-149c63cd|lwbwrt|Tue Dec 1 22:45:41 2026 +0800|luci: fix redundant TCP DNS proxy rules for sing-box and Xray
-99847261|lwbwrt|Tue Dec 1 22:15:00 2026 +0800|luci: Avoid Tailscale fwmark conflicts
-d89ae2ef|lwbwrt|Mon Nov 30 20:32:46 2026 +0800|luci: add masque xmux in xray
-447fc037|lwbwrt|Sun Nov 29 21:06:11 2026 +0800|luci: improve rule list save redirect
-e3c9174d|uwei|Sun Nov 29 18:33:33 2026 +0800|luci: fix SS-Rust IPv6 TProxy listener address (#4527)
-9f703eb0|A-BO|Sat Nov 28 18:09:25 2026 +0800|luci: skip a redundant dnsmasq restart when restarting PassWall
-617506b1|A-BO|Fri Nov 27 23:31:54 2026 +0800|luci: adjust
-3882b667|A-BO|Fri Nov 27 21:41:52 2026 +0800|luci: fix sing-box DNS resolver selection for dynamic ECH
-8f501e65|A-BO|Fri Nov 27 20:44:37 2026 +0800|luci: batch firewall cleanup for nftables and iptables
-92d42c44|A-BO|Fri Nov 27 20:42:16 2026 +0800|luci: optimize
-6dc121ea|A-BO|Fri Nov 27 00:53:05 2026 +0800|luci: detect built-in transparent proxy support
+74103b6b|lwbwrt|Wed Dec 2 23:39:01 2026 +0800|luci: support custom GitHub proxy URLs
+bd52ae76|lwbwrt|Wed Dec 2 23:18:57 2026 +0800|luci: add GitHub proxy support to rule updates
 </details>
