@@ -1,19 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/961302074eae86ecd03766b1dbaa6e1d43f42f82...fbed2a223f49ebde0808b59ce7a31583322d94e8)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/fbed2a223f49ebde0808b59ce7a31583322d94e8...4b544593f6a21f09b6343dc3585506a02ff34772)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-fbed2a22|github-actions[bot]|Sun Dec 6 10:35:06 2026 +0000|ci: sync upstream packages
-4a5a75b8|rowanchen-com|Sun Dec 6 15:29:48 2026 +0800|airoha-xpon: bound EPON TX recovery deferral and fix recovery edge cases
-b27dd6ff|coolsnowwolf|Sun Dec 6 15:55:16 2026 +0800|pon: move the setup wizard into the packages feed
-57fb2058|coolsnowwolf|Sat Dec 5 21:43:24 2026 +0800|pon: add GPON support for Gemtek XG2010G UBI
-017e1463|coolsnowwolf|Sat Dec 5 21:06:04 2026 +0800|luci-app-pon: support read-only hardware identity sources
-8ea75905|github-actions[bot]|Sat Dec 5 10:55:30 2026 +0000|ci: sync upstream packages
-3f823771|coolsnowwolf|Sat Dec 5 16:25:19 2026 +0800|Merge pull request #1161 from Internet1235/rust
-b25dc405|coolsnowwolf|Sat Dec 5 16:25:02 2026 +0800|Merge pull request #1160 from Internet1235/golang
-34db896a|coolsnowwolf|Sat Dec 5 16:23:00 2026 +0800|Revert "pon: add GPON mode for H3C HM2004-DU"
-55062144|Internet1235|Wed Dec 2 12:51:41 2026 +0800|rust: update to 1.100.1
-a683bbb4|Internet1235|Wed Dec 2 00:14:39 2026 +0800|golang: update to 1.27.4
+4b544593|coolsnowwolf|Fri Dec 11 09:50:48 2026 +0800|rust: raise default bootstrap parallelism to 16
+29b594d4|coolsnowwolf|Fri Dec 11 01:15:59 2026 +0800|rust: bound bootstrap build parallelism
+d8a8e3c3|coolsnowwolf|Thu Dec 10 21:08:11 2026 +0800|packages: fix GCC 16 builds on x86_64
+d7d3c175|coolsnowwolf|Thu Dec 10 19:44:06 2026 +0800|coremark: allow rebuilding the benchmark
+7c330ad5|coolsnowwolf|Thu Dec 10 19:42:28 2026 +0800|packages: fix versions for APK packaging
+91fa4c4b|coolsnowwolf|Thu Dec 10 13:28:05 2026 +0800|airoha-xpon: recover AN7581 XG-PON RX MBI overrun storms
+cdd2a5ca|github-actions[bot]|Wed Dec 9 15:05:50 2026 +0000|ci: sync upstream packages
+e24c1bf2|coolsnowwolf|Wed Dec 9 00:08:50 2026 +0800|fttr: verify only TX and FEC in GPON control readback
+83176def|coolsnowwolf|Tue Dec 8 22:43:56 2026 +0800|fttr: automatically enable legacy routed offload on active ONU ports
+caad560e|coolsnowwolf|Tue Dec 8 22:43:56 2026 +0800|h3c-fmcs: support routed FTTR offload with the Linux 5.4 flowtable
+7ee254c6|coolsnowwolf|Tue Dec 8 11:49:55 2026 +0800|Merge pull request #1165 from aiqingyi/fix/zte-mesh-packet-filter
+01486fc8|aiqingyi|Tue Dec 8 11:15:42 2026 +0800|zte-mesh: filter unrelated traffic before enrollment reads
+9eeec32b|coolsnowwolf|Tue Dec 8 10:21:29 2026 +0800|Merge pull request #1163 from aiqingyi/fix/zte-fttr-mesh-provisioning
+f44206cc|aiqingyi|Tue Dec 8 10:10:36 2026 +0800|pon: integrate ZTE Mesh provisioning with FTTR setup
+041e6e6e|aiqingyi|Tue Dec 8 10:10:36 2026 +0800|zte-mesh: package a pinned controller for AArch64 FTTR
+
+
 </details>

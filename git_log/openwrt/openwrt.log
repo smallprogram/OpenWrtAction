@@ -1,25 +1,25 @@
 <details> <summary> <b>openwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/1ae48a30b49e7bce0b4df7b0b3982ab5b2adbe11...2518b6b01b5eee484690fe32c9cc498475c052c6)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/2518b6b01b5eee484690fe32c9cc498475c052c6...ebdd32233083eec876ee2d7a48e1839aee5ef426)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-2518b6b01b|Yalei Zang|Fri Nov 20 17:23:22 2026 +0800|airoha: fix TX fragment loop handling
-162cec8702|Chris van Oijen|Sun Oct 11 00:46:53 2026 +0200|ipq40xx: include TP-Link Deco M5 board data
-30ab457be5|Bee Cadorna|Wed Jan 8 16:30:05 2025 -0600|ipq40xx: add support for TP-Link Deco-M5
-f149b8a5e0|Matt Eaton|Thu Aug 20 11:02:26 2026 +0200|kernel: add kmod-leds-lp5521
-eef4b2926b|Rogan Lynch|Sun Oct 25 14:45:16 2026 -0700|ucode: mark source file handles close-on-exec
-c2fa79b5df|Tianling Shen|Thu Oct 29 10:03:10 2026 +0800|kselftests-bpf: prevent target flags leaking through SAN_LDFLAGS
-0b9f10475c|Josef Schlehofer|Mon Nov 23 01:25:29 2026 +0100|base-files: sysupgrade: keep changed apk conffiles with -o
-41a55be17a|Petr Wozniak|Tue Nov 24 07:44:02 2026 +0100|ramips: eip93: fix AEAD setkey template lookup on 6.12
-b69603ae27|Richard Huynh|Thu Apr 16 21:40:53 2026 +1000|wifi-scripts: add EHT beamforming options to hostapd config
-44094dc1f8|Julius Bairaktaris|Sat Oct 3 21:23:43 2026 +0200|zlib: drop the ARM inflate patches
-0a9b1f1e04|Shiji Yang|Fri Dec 19 23:59:05 2025 +0800|zlib: update to 1.3.2
-787ba3705c|Andreas Ziegler|Wed Nov 25 01:20:33 2026 +0100|dsl-vrx200-firmware-xdsl: extract tarballs with --no-same-owner
-0eea3a7100|Paul Spooren|Sun Nov 1 12:47:06 2026 +0100|kernel: pcnet32: load module at boot
-7e373e4622|Yanase Yuki|Sat Oct 10 15:39:49 2026 +0900|libevent2: update to 2.1.13
-a262c82c74|Josef Schlehofer|Sat Nov 28 14:59:30 2026 +0100|libiwinfo: update to Git HEAD (2026-11-28)
+ebdd322330|Alfonso Gamboa|Thu Dec 3 13:39:14 2026 -0800|airoha: an7581: wire Serdes ports to the SCU PHY provider
+5f5a3805f9|Christian Marangi|Tue Dec 1 23:30:34 2026 +0100|airoha: an7581: replace USB patch with upstream version
+d80caea873|Christoph Krapp|Wed Dec 2 21:36:44 2026 +0100|ramips: fix compatible of Wavlink WL-WN531G3-A2
+6a86e76c4d|Hauke Mehrtens|Thu Dec 10 03:05:04 2026 +0100|dropbear: fix authentication checks for root
+d8db73cb91|Hauke Mehrtens|Thu Dec 10 02:53:42 2026 +0100|dropbear: update to 2026.95
+c2b6e7b2c0|Hannu Nyman|Sun Dec 6 17:25:17 2026 +0200|dropbear: enable P-384 by default and prefer it over P-256
+2426823322|Florian Eckert|Wed Aug 12 08:00:23 2026 +0200|dropbear: enable ECDSA by default for backward compatibility
+450a695517|Konstantin Demin|Mon Aug 3 14:00:35 2026 +0300|dropbear: bump to 2026.94
+7682f27726|Julius Bairaktaris|Sun Aug 2 00:20:49 2026 +0200|dropbear: drop obsolete rsa-sha2-256 pubkey patch
+4fc8df49f6|Konstantin Demin|Thu Jul 9 14:07:20 2026 +0300|dropbear: bump to 2026.92
+bc3c7dab5b|Konstantin Demin|Tue May 19 16:38:13 2026 +0300|dropbear: bump to 2026.91
+6f0f5cfefb|Alexander Vickberg|Wed Oct 28 01:52:15 2026 +0000|kernel: qca8k: make MAC_PWR_SEL configurable from DT
+35d7dda864|Guilherme Cardoso|Wed Oct 28 01:52:14 2026 +0000|ipq806x: set qca8k MAC_PWR_SEL per board
+d8d5096142|Alexander Vickberg|Wed Oct 28 01:52:14 2026 +0000|ipq806x: restore pre-DSA RGMII RX delay
+4abcf4d374|Guilherme Cardoso|Wed Oct 28 01:52:14 2026 +0000|kernel: qca8k: document MAC_PWR_SEL voltage flags
 
 
 </details>

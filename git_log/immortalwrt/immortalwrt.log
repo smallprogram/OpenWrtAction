@@ -1,18 +1,25 @@
 <details> <summary> <b>immortalwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/b1088b5661bf257b3e89f8537df906a67b8e7289...7e9c221aed5a738a24d2665dc80184a84c9ec595)  
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/7e9c221aed5a738a24d2665dc80184a84c9ec595...718b8893212cf03a14e027f77668804df3d1949c)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-7e9c221aed|Tianling Shen|Thu Dec 3 14:45:33 2026 +0800|Merge Official Source
-1ae48a30b4|Maxim Anisimov|Mon Oct 19 21:13:36 2026 +0300|Revert "mediatek: filogic: kn-1812: enable xsphy node"
-dfee17e0a4|Tyrel M. McQueen|Thu Nov 26 08:19:20 2026 -0500|dnsmasq: cherrypick upstream to fix CVEs/vulns (2)
-11548fa6eb|Tyrel M. McQueen|Thu Oct 22 17:01:15 2026 -0400|dnsmasq: cherrypick upstream to fix CVEs/vulns
-9f4d9b905a|Josef Schlehofer|Wed Oct 28 09:03:46 2026 +0100|build: create CONTROL before writing files-sha256sum
-b964791460|Martin Pecka|Mon Nov 2 00:53:24 2026 +0100|ppp: fix default config
-d4c036a9f3|Martin Pecka|Fri Jul 24 03:27:41 2026 +0200|ppp: update MPPE options in PPTP configuration
-081ea0bddb|Zhixuan WU|Thu Oct 22 19:34:51 2026 -0700|ipq40xx: fix sysupgrade images for Netgear Orbi
-a3c635d34d|Zhengping Zhang|Tue Nov 24 13:51:03 2026 +0800|airoha: fix watchdog zero clock frequency (CVE-2026-68356)
-b14822aecc|Zhengping Zhang|Tue Nov 24 13:51:03 2026 +0800|airoha: fix MDIO regmap error handling (CVE-2025-68187)
+718b889321|Tianling Shen|Thu Dec 10 10:38:23 2026 +0800|Merge Official Source
+d71f610f42|Omar Avelar|Tue Apr 7 08:12:51 2026 -0600|wifi-scripts: restore noscan for sta/adhoc/mesh
+b2eb85af4b|Shiji Yang|Tue Sep 29 20:36:10 2026 +0800|wifi-scripts: fix handling for 0 dBm TX power setting
+ed5b7f0f21|Paul Maruhn|Sun Sep 20 19:52:51 2026 +0200|ath79: support for TP-Link Festa F52-Outdoor v1
+1dcca5a2c9|Paul Maruhn|Sun Sep 20 19:45:10 2026 +0200|ath79: refactor eap225-outdoor-v3.dts for resuse
+51ad8721ba|Hauke Mehrtens|Mon Dec 7 01:35:37 2026 +0100|tools: firmware-utils: update to Git HEAD (2026-12-07)
+2763d7f9ca|Daniel Golle|Fri Oct 9 16:03:54 2026 +0100|tools: firmware-utils: add mkrkboot and mkhsfls
+804dc0a6d8|Paul Spooren|Thu Oct 1 10:40:43 2026 +0200|tools: firmware-utils: update to Git HEAD (2026-09-30)
+ed14e78987|Luiz Angelo Daros de Luca|Tue Jul 14 15:46:16 2026 -0300|tools: firmware-utils: update to Git HEAD (2026-07-30)
+ff330e7546|Jonas Jelonek|Sat Jun 27 11:13:32 2026 +0000|tools: firmware-utils: update to Git HEAD (2026-07-19)
+db7fb03751|Jonas Jelonek|Mon May 4 17:36:06 2026 +0000|firmware-utils: update to Git HEAD (2026-05-04)
+896fbadbc9|Jonas Jelonek|Thu Apr 9 22:18:16 2026 +0000|firmware-utils: update to Git HEAD (2026-04-09)
+5b958f8646|Christian Marangi|Tue Dec 1 22:28:06 2026 +0100|airoha: replace all the clk patches with upstream version
+4cf71fbc63|Tianling Shen|Tue Dec 8 10:05:14 2026 +0800|Merge Official Source
+3ba977cd0d|Jo-Philipp Wich|Tue Dec 8 01:22:51 2026 +0100|ucode: close source files after their compilation
+
+
 </details>

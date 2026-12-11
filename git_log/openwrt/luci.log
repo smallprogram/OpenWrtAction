@@ -1,25 +1,17 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/a3a5e96149f527eebdb40e7ef50d7f78ce27e2f2...397a3fe3ec07ed6a9c7860fbd3acaffd7682ef33)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/397a3fe3ec07ed6a9c7860fbd3acaffd7682ef33...d84362e69a11d369ec13ab94b799489d069bdb6a)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-397a3fe3ec|Hannu Nyman|Sat Dec 5 22:07:23 2026 +0200|treewide: backport i18n translations from master
-79805f8d89|Martin Schiller|Mon Nov 30 06:52:59 2026 +0000|luci-app-travelmate: do not check the EAP password like a WPA key
-da232b70b3|Martin Schiller|Mon Nov 30 12:49:57 2026 +0000|luci-app-travelmate: do not store default settings of new uplinks
-e6b8afecb0|Martin Schiller|Thu Nov 26 14:20:32 2026 +0000|luci-app-travelmate: always store the EAP method of uplinks
-09d3a42445|Martin Schiller|Thu Nov 26 14:20:31 2026 +0000|luci-app-travelmate: default the authentication like wifi-scripts
-9b76cb9279|Martin Schiller|Thu Nov 26 12:55:13 2026 +0000|luci-app-travelmate: adopt stations configured on the wireless page
-33d1f9bfef|Martin Schiller|Thu Nov 26 12:53:54 2026 +0000|luci-app-travelmate: use the offered cipher for scanned uplinks
-b4741e7fd5|Martin Schiller|Thu Nov 26 12:53:37 2026 +0000|luci-app-travelmate: keep unknown encryption values of uplinks
-71822e3ace|Ivan Kvashonkin|Thu Dec 3 19:01:23 2026 +0200|luci-theme-footstrap: sync with release 0.14.22
-f47fdd484c|Denis Iusupov|Thu Dec 3 19:01:10 2026 +0200|themes: add .ifacebox-descr class for interface descriptions
-1efc111d2e|Ivan Kvashonkin|Thu Dec 3 19:00:54 2026 +0200|luci-theme-footstrap: follow the browser font size
-55b62278d5|Ivan Kvashonkin|Thu Dec 3 19:00:40 2026 +0200|luci-theme-footstrap: add glass cards and tabbed settings
-353c95d376|Ivan Kvashonkin|Thu Dec 3 19:00:26 2026 +0200|luci-theme-footstrap: fix tables, dialogs and scroll hold
-2a54d68439|Ivan Kvashonkin|Thu Dec 3 19:00:11 2026 +0200|luci-theme-footstrap: drop exec grants from the acl
-d7cbfff65c|Ivan Kvashonkin|Thu Dec 3 18:59:59 2026 +0200|luci-theme-footstrap: fix router, menu, select and uploads
-
-
+d84362e69a|Maxim Skokov|Sat Jun 27 09:31:49 2026 +0300|luci-app-babeld: remove dead load() referencing deleted babeld.js
+beae2460a7|Florian Eckert|Mon Nov 23 08:31:14 2026 +0000|luci-app-mwan3: allow saving /etc/mwan3.user with write ACL
+0b64dcb4f2|Florian Eckert|Mon Nov 23 07:29:10 2026 +0000|luci-app-mwan3: remove unused ACL entries
+2f6a7b959c|Florian Eckert|Mon Nov 23 07:18:26 2026 +0000|luci-app-mwan3: allow stat of tracking tools with read ACL
+a71cdf7a5a|Florian Eckert|Mon Nov 23 07:18:19 2026 +0000|luci-app-mwan3: allow diagnostics with read-only status ACL
+6b0d191886|Florian Eckert|Mon Nov 23 07:36:09 2026 +0000|luci-app-mwan3: allow reading /etc/mwan3.user with read ACL
+ac304d3d0b|Florian Eckert|Mon Nov 23 06:58:48 2026 +0000|luci-app-mwan3: move mwan3 ifup/ifdown exec to write ACL
+2ba5d69403|Sandiep Sondagar|Wed Jul 8 14:43:43 2026 +0530|luci-app-mwan3: fix Rules view ACL permissions safely
+4f77bb2323|Florian Eckert|Tue Jun 9 13:36:41 2026 +0200|luci-app-mwan3: fix ACL status diag page
 </details>

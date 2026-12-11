@@ -1,15 +1,19 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/dc66310547ae96ff36a80c6df404f6bb7a1af6a4...4d966b61c4dcc86db32c983a6ac1656b8be9f2f3)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/4d966b61c4dcc86db32c983a6ac1656b8be9f2f3...4c99a1b508c75ce41237f5826bc4a7f43b583b07)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-4d966b61c|Jay Pokale|Sun Dec 6 09:34:21 2026 +0530|chore: fix typos in comments (#14324)
-16b8b6e67|coolsnowwolf|Sat Dec 5 18:04:04 2026 +0800|kernel: backport CVE-2026-139281 to Linux 5.4
-86d5cc9e1|coolsnowwolf|Sat Dec 5 18:04:04 2026 +0800|kernel: bump 5.10 to 5.10.276 and 5.15 to 5.15.227
-cd2addbfd|coolsnowwolf|Thu Dec 3 15:20:45 2026 +0800|mac80211: fix cfg80211 build with netns-scoped WEXT flush
-53bb709d7|coolsnowwolf|Thu Dec 3 00:15:10 2026 +0800|kernel: bump 7.3 to 7.3.7
-55f937b0c|coolsnowwolf|Thu Dec 3 00:15:10 2026 +0800|kernel: bump 6.18 to 6.18.66
-c36e3f072|coolsnowwolf|Thu Dec 3 00:15:10 2026 +0800|kernel: bump 6.12 to 6.12.120
+4c99a1b50|coolsnowwolf|Fri Dec 11 10:08:18 2026 +0800|hostapd: use the APK version for hostapd-common dependencies
+d56e7fec3|coolsnowwolf|Thu Dec 10 21:08:11 2026 +0800|toolchain: add optional GCC 16.2.0 support
+be05fcc90|coolsnowwolf|Thu Dec 10 20:33:08 2026 +0800|apk: use Tencent Cloud OpenWrt 25.12.6 repositories
+a97620fcf|coolsnowwolf|Thu Dec 10 19:42:28 2026 +0800|build: use apk-openssl as the default package manager
+d66300c9d|coolsnowwolf|Wed Dec 9 10:46:46 2026 +0800|ramips: reduce kernel size for CR660x images
+066181b61|coolsnowwolf|Wed Dec 9 01:10:06 2026 +0800|kernel: bump 7.3 to 7.3.8
+ba564f9a9|coolsnowwolf|Wed Dec 9 01:10:06 2026 +0800|kernel: bump 6.18 to 6.18.67
+05849f29a|coolsnowwolf|Wed Dec 9 01:10:06 2026 +0800|kernel: bump 6.12 to 6.12.121
+c6d97e8d4|coolsnowwolf|Wed Dec 9 01:10:06 2026 +0800|kernel: bump 6.6 to 6.6.164
+24702b733|coolsnowwolf|Wed Dec 9 01:10:06 2026 +0800|kernel: bump 6.1 to 6.1.194
+1ee62c85a|coolsnowwolf|Wed Dec 9 00:55:04 2026 +0800|ath79: restore C301 Ethernet and integrated Wi-Fi probe
 </details>

@@ -1,0 +1,25 @@
+<details> <summary> <b>luci new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/luci/compare/289da3f6a822befafe96cf2142215219db9f42ae...4b4ebd805036409f37529d20c604cd795fa762b8)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+4b4ebd8050|Tianling Shen|Mon Dec 7 16:49:19 2026 +0800|Merge Official Source
+397a3fe3ec|Hannu Nyman|Sat Dec 5 22:07:23 2026 +0200|treewide: backport i18n translations from master
+79805f8d89|Martin Schiller|Mon Nov 30 06:52:59 2026 +0000|luci-app-travelmate: do not check the EAP password like a WPA key
+da232b70b3|Martin Schiller|Mon Nov 30 12:49:57 2026 +0000|luci-app-travelmate: do not store default settings of new uplinks
+e6b8afecb0|Martin Schiller|Thu Nov 26 14:20:32 2026 +0000|luci-app-travelmate: always store the EAP method of uplinks
+09d3a42445|Martin Schiller|Thu Nov 26 14:20:31 2026 +0000|luci-app-travelmate: default the authentication like wifi-scripts
+9b76cb9279|Martin Schiller|Thu Nov 26 12:55:13 2026 +0000|luci-app-travelmate: adopt stations configured on the wireless page
+33d1f9bfef|Martin Schiller|Thu Nov 26 12:53:54 2026 +0000|luci-app-travelmate: use the offered cipher for scanned uplinks
+b4741e7fd5|Martin Schiller|Thu Nov 26 12:53:37 2026 +0000|luci-app-travelmate: keep unknown encryption values of uplinks
+71822e3ace|Ivan Kvashonkin|Thu Dec 3 19:01:23 2026 +0200|luci-theme-footstrap: sync with release 0.14.22
+f47fdd484c|Denis Iusupov|Thu Dec 3 19:01:10 2026 +0200|themes: add .ifacebox-descr class for interface descriptions
+1efc111d2e|Ivan Kvashonkin|Thu Dec 3 19:00:54 2026 +0200|luci-theme-footstrap: follow the browser font size
+55b62278d5|Ivan Kvashonkin|Thu Dec 3 19:00:40 2026 +0200|luci-theme-footstrap: add glass cards and tabbed settings
+353c95d376|Ivan Kvashonkin|Thu Dec 3 19:00:26 2026 +0200|luci-theme-footstrap: fix tables, dialogs and scroll hold
+2a54d68439|Ivan Kvashonkin|Thu Dec 3 19:00:11 2026 +0200|luci-theme-footstrap: drop exec grants from the acl
+
+
+</details>

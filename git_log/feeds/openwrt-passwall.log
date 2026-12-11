@@ -1,10 +1,11 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/7b42a315d8cf94790cc2f6cac0db530f2ad6e453...74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e...799bda6099787b38b7978e959b98128ef2695978)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-74103b6b|lwbwrt|Wed Dec 2 23:39:01 2026 +0800|luci: support custom GitHub proxy URLs
-bd52ae76|lwbwrt|Wed Dec 2 23:18:57 2026 +0800|luci: add GitHub proxy support to rule updates
+799bda60|David Mandy|Thu Dec 10 23:14:07 2026 +0800|luci:  move LAN auto direct option to Forwarding Settings
+9024cd96|David Mandy|Thu Dec 10 20:32:54 2026 +0800|luci: add option to toggle LAN IP auto direct
+1eb5502b|lwbwrt|Tue Dec 8 21:44:36 2026 +0800|luci: migrate Xray mux settings to Multiplex
 </details>

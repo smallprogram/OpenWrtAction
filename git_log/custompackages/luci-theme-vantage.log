@@ -1,14 +1,16 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/b166c48591ca333d488d36a906d79ef69959ca8f...ad03ef833f2b2c9c449d4aee4c108980fd33bed0)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/ad03ef833f2b2c9c449d4aee4c108980fd33bed0...982c3d487d71ac749015230035dbce679856bc2a)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-ad03ef8|anothaDev|Fri Dec 4 19:55:46 2026 +0100|Release manifest for v1.3.1 (#202)
-b8af314|anothaDev|Fri Dec 4 19:39:19 2026 +0100|Release 1.3.1: port names and details, Tailscale routes of other devices, System Log scroll on phones, fixes (#201)
-3738615|anothaDev|Fri Dec 4 19:30:19 2026 +0100|1.3.1: fixes from the release review (#200)
-f1f4d2c|anothaDev|Thu Dec 3 18:53:58 2026 +0100|System Log on phones: the buttons work without field-sizing too (#195) (#198)
-0b75cae|anothaDev|Thu Dec 3 07:55:43 2026 +0100|1.3.1 batch: name a port from the dashboard, Tailscale routes of other devices, System Log scroll on phones (#197)
-dcfbead|Avi|Thu Dec 3 11:57:15 2026 +0530|Name the port an access point is plugged into (#196)
+982c3d4|anothaDev|Fri Dec 11 14:55:18 2026 +0100|1.3.4 batch: access points in a row, Top talkers, VLAN filter, UPnP tile, dashboard modules (#231)
+26491ce|anothaDev|Tue Dec 8 20:30:41 2026 +0100|Release manifest for v1.3.3 (#227)
+10ce03d|anothaDev|Tue Dec 8 20:16:23 2026 +0100|Release 1.3.3: Text size, iStoreOS palettes, this device's addresses, vendor-driver clients, fixes (#222)
+933c627|anothaDev|Tue Dec 8 12:29:17 2026 +0100|Text sizes follow the browser's font size setting (#208) (#212)
+7d29dc3|anothaDev|Tue Dec 8 11:31:13 2026 +0100|Release manifest for v1.3.2 (#211)
+b02b435|anothaDev|Tue Dec 8 11:11:30 2026 +0100|Release 1.3.2: fixes from the release review, and the version (#210)
+9988faf|Avi|Tue Dec 8 14:01:42 2026 +0530|Solid top and bottom bars on iPhones and iPads, for Safari 26's own bars (#199)
+c17fd6b|anothaDev|Mon Dec 7 12:03:23 2026 +0100|1.3.2 batch: Top talkers with paired access points' clients (#204), table headers in an app's own scroller (#206), UPnP tile on an error reply (#205) (#207)
 </details>

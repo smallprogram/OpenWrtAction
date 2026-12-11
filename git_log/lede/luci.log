@@ -1,12 +1,20 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/09f020bce48b73dd28fecd163f6123038738e116...4b6d3d3bd79c5bc3a056db56dd5715561af1c779)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/4b6d3d3bd79c5bc3a056db56dd5715561af1c779...5ffdc33cb359454173975ce3934175ec475d14e3)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-4b6d3d3bd7|coolsnowwolf|Sun Dec 6 22:06:47 2026 +0800|luci-mod-status: show unavailable station rates
-5c084a5406|coolsnowwolf|Sun Dec 6 01:45:21 2026 +0800|luci-app-firewall: expose BCM Fullcone NAT6 mode
-c288e6e067|github-actions[bot]|Thu Dec 3 00:29:30 2026 +0000|ci: sync upstream luci applications
-399759f0d8|coolsnowwolf|Wed Dec 2 23:54:46 2026 +0800|luci-app-hqos: detect QWRT accelerator packages during scans
+5ffdc33cb3|coolsnowwolf|Fri Dec 11 10:52:10 2026 +0800|luci-mod-network: restore wireless interface role labels
+bc0d6b867d|github-actions[bot]|Thu Dec 10 16:52:48 2026 +0000|ci: sync upstream luci applications
+cec9590295|coolsnowwolf|Fri Dec 11 00:16:23 2026 +0800|luci-mod-network: migrate QWRT switch and rtwifi fixes
+14fa4bf23d|github-actions[bot]|Thu Dec 10 13:14:05 2026 +0000|ci: sync upstream luci applications
+5b00e9d27e|coolsnowwolf|Thu Dec 10 21:13:31 2026 +0800|ci: refresh the Nikki version cache patch
+22c7084e63|coolsnowwolf|Thu Dec 10 15:51:10 2026 +0800|luci-mod-network: hide MLO on unsupported MediaTek radios
+32654e149c|coolsnowwolf|Thu Dec 10 12:32:10 2026 +0800|luci-mod-network: translate the MLO member bitrate label
+9ea6827dd4|Hhhhhh|Thu Dec 10 12:29:28 2026 +0800|luci-mod-network: support MediaTek Wi-Fi 7 MLO without changing other stacks (#421)
+28944efbcc|coolsnowwolf|Thu Dec 10 10:04:41 2026 +0800|luci-mod-status: show configured MTWIFI7 PHY rates
+6ea17e7241|coolsnowwolf|Wed Dec 9 17:41:25 2026 +0800|luci-mod-status: show SFP icons and hide DSA conduits
+aa40a0548a|coolsnowwolf|Tue Dec 8 10:48:54 2026 +0800|luci-mod-system: enable the NTP server when redirecting requests
+959a9306fd|coolsnowwolf|Mon Dec 7 02:41:44 2026 +0800|luci-theme-design: render sidebar before background checks
 </details>

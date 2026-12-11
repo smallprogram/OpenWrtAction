@@ -1,0 +1,25 @@
+<details> <summary> <b>packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/packages/compare/3f37537ae8f410bd300852330a0e540d71c70a95...549197cb3be7e3c6ebd9bed6fe3723bdb8ab5e7e)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+549197cb3|Josef Schlehofer|Thu Nov 5 11:31:24 2026 +0100|rust: update to 1.96.1
+6b09dd82a|Tianling Shen|Thu Dec 10 10:36:44 2026 +0800|Merge Official Source
+9e2f5d8e5|Sandro Jäckel|Thu Dec 3 23:43:22 2026 +0100|tailscale: update to 1.106.4
+edfb777ba|Alex Rybonka|Sat Dec 5 08:59:58 2026 +0100|cloudflared: update to 2026.12.0
+3bed5f073|Tianling Shen|Wed Nov 11 11:26:26 2026 +0800|cloudflared: update to 2026.10.7
+f7b1b40e5|Sander van Deijck|Thu Dec 3 02:39:14 2026 +0100|openvpn: update to 2.7.10
+e3d8a5ae9|Sander van Deijck|Thu Dec 3 02:36:56 2026 +0100|ovpn-dco: update to 7.3.0.2026111400
+9c3a7de8b|Ming Di Leom|Tue Dec 1 08:16:12 2026 +0000|kitty-terminfo: update to 0.51.1
+090a1c77f|Thibaut VARÈNE|Sun Nov 29 18:54:29 2026 +0100|uspot: update to Git HEAD (2026-11-29)
+40d6f1daa|Dirk Brenken|Mon Dec 7 17:12:24 2026 +0100|banip: fix the log term handling of the log monitor
+c0b9fa485|Josef Schlehofer|Fri Dec 4 00:52:17 2026 +0100|postgresql: update to 17.12
+1284362de|Ivan Pavlov|Fri Dec 4 22:06:01 2026 +0300|xz: update to 5.8.5
+063d21391|Josef Schlehofer|Sun Sep 27 21:50:50 2026 +0200|xz: update to 5.8.4
+db6ef8af8|Josef Schlehofer|Sun Dec 6 12:27:52 2026 +0100|perl: update to 5.40.5
+cc66d9673|Dirk Brenken|Sun Dec 6 16:50:17 2026 +0100|banip: flush conntrack entries of IPs blocked by the log monitor
+
+
+</details>

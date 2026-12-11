@@ -1,25 +1,21 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/a127207d35bbc03d43ece1a9e6fcba22065c9f53...e3de1a4f4b5cf75b69a614c32c92c84b3f09973d)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/e3de1a4f4b5cf75b69a614c32c92c84b3f09973d...9e2f5d8e57f12a79ca90cd40d38452047fcb4e40)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-e3de1a4f4|Remi Gacogne|Mon Nov 30 12:00:27 2026 +0100|dnsdist: update to 2.0.12
-b899cbb76|Nishant Sharma|Fri Dec 4 11:18:50 2026 +0530|udpspeeder: fix remote buffer overflow
-d4218171e|Rick Kirsti|Mon Nov 30 09:43:06 2026 -0500|smartdns: update to version 48.5
-f29bea133|Chris Swan|Tue Nov 24 17:06:56 2026 +0000|csshnpd: bump to c1.2.1 release
-0ab6ede35|Michael Jeanson|Wed Nov 25 13:28:53 2026 -0500|haproxy: update to v3.2.28
-05a233c32|Remi Gacogne|Mon Nov 30 12:11:10 2026 +0100|pdns: update to 4.9.20
-0f65be2a5|Andreas Redmer|Mon Nov 30 09:46:00 2026 +0100|tor: update to 0.4.9.18 stable
-3a1244288|Christian Glombek|Sat Jul 25 21:42:09 2026 +0200|openthread-br: use OpenThread's internal mDNS
-1e0614690|Christian Glombek|Sat Jul 25 16:47:53 2026 +0200|openthread-br: make the REST API listen address configurable
-665b871d4|Christian Glombek|Wed Sep 2 06:26:36 2026 +0200|openthread-br: update to 2026.10.0
-2aae3f68b|Stijn Tintel|Fri Feb 6 14:22:23 2026 +0200|openthread-br: create state dir before starting
-62bb1315c|Stijn Tintel|Sat Jan 3 16:15:27 2026 +0200|openthread-br: fix luci-app-openthread
-1727e36d1|Stijn Tintel|Sat Jan 3 16:14:30 2026 +0200|openthread-br: fix LuCI icons
-34836eb0e|John Audia|Sat Dec 5 10:26:00 2026 +0200|tree: update to 2.3.1
-e3504b2c4|Josef Schlehofer|Fri Dec 4 00:38:16 2026 +0100|django: update to 6.0.11
-
-
+9e2f5d8e5|Sandro Jäckel|Thu Dec 3 23:43:22 2026 +0100|tailscale: update to 1.106.4
+edfb777ba|Alex Rybonka|Sat Dec 5 08:59:58 2026 +0100|cloudflared: update to 2026.12.0
+3bed5f073|Tianling Shen|Wed Nov 11 11:26:26 2026 +0800|cloudflared: update to 2026.10.7
+f7b1b40e5|Sander van Deijck|Thu Dec 3 02:39:14 2026 +0100|openvpn: update to 2.7.10
+e3d8a5ae9|Sander van Deijck|Thu Dec 3 02:36:56 2026 +0100|ovpn-dco: update to 7.3.0.2026111400
+9c3a7de8b|Ming Di Leom|Tue Dec 1 08:16:12 2026 +0000|kitty-terminfo: update to 0.51.1
+090a1c77f|Thibaut VARÈNE|Sun Nov 29 18:54:29 2026 +0100|uspot: update to Git HEAD (2026-11-29)
+40d6f1daa|Dirk Brenken|Mon Dec 7 17:12:24 2026 +0100|banip: fix the log term handling of the log monitor
+c0b9fa485|Josef Schlehofer|Fri Dec 4 00:52:17 2026 +0100|postgresql: update to 17.12
+1284362de|Ivan Pavlov|Fri Dec 4 22:06:01 2026 +0300|xz: update to 5.8.5
+063d21391|Josef Schlehofer|Sun Sep 27 21:50:50 2026 +0200|xz: update to 5.8.4
+db6ef8af8|Josef Schlehofer|Sun Dec 6 12:27:52 2026 +0100|perl: update to 5.40.5
+cc66d9673|Dirk Brenken|Sun Dec 6 16:50:17 2026 +0100|banip: flush conntrack entries of IPs blocked by the log monitor
 </details>

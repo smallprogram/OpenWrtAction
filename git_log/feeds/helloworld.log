@@ -1,13 +1,17 @@
 <details> <summary> <b>helloworld new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/156163fa9369b684aec255266c5c0d2d252f9337...a79c1b9bc48439bf18ddf1f78a0a531d8b675d40)  
+#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/a79c1b9bc48439bf18ddf1f78a0a531d8b675d40...82851899f9f67e565bac86017b6ca4b3fcaebeef)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a79c1b9|zxlhhyccc|Sun Dec 6 20:48:43 2026 +0800|luci-app-ssr-plus: add IPv6 proxy support for ip6tables
-aee2f1b|coolsnowwolf|Sun Dec 6 12:16:32 2026 +0800|luci-app-ssr-plus: bump version to v198.6
-5e19ddf|zxlhhyccc|Sun Dec 6 00:51:57 2026 +0800|luci-app-ssr-plus: feat(sub): build Clash subscription conversion URLs in build_convert_url
-f8fe308|zxl hhyccc|Thu Dec 3 20:10:14 2026 +0800|v2ray-plugin: update to 5.57.0
-e2ed892|coolsnowwolf|Thu Dec 3 00:03:31 2026 +0800|tuic-client: update to 2.1.0 to restore source downloads
+82851899|zxl hhyccc|Thu Dec 10 19:58:07 2026 +0800|Merge pull request #2102 from angryyogurt/fix-concurrent-restart-and-chinaipset
+95563ee5|zxlhhyccc|Wed Dec 9 23:55:52 2026 +0800|ci: Upgrade Node.js from 20 to 24.
+66d350be|zxlhhyccc|Wed Dec 9 22:03:55 2026 +0800|luci-app-ssr-plus: fix(xray): correct legacy mux placement and unify mux handling
+ed07002a|GreenOwl|Mon Dec 7 18:22:11 2026 +0800|luci-app-ssr-plus: fix concurrent restart race and chinaipset reload
+a42a911f|zxlhhyccc|Tue Dec 8 23:12:16 2026 +0800|luci-app-ssr-plus: fix(ipv6): clean up leftover ipsets on stop
+9b489df4|zxlhhyccc|Tue Dec 8 00:07:56 2026 +0800|luci-app-ssr-plus: feat(xray): move multiplex to outbound settings for newer Xray
+f06a6b80|zxlhhyccc|Tue Dec 8 00:03:49 2026 +0800|luci-app-ssr-plus: feat(xray): support flattened outbound format for vmess/vless
+b719f627|zxlhhyccc|Sun Dec 6 20:48:43 2026 +0800|luci-app-ssr-plus: add IPv6 proxy support for ip6tables
+a79c1b9b|zxlhhyccc|Sun Dec 6 20:48:43 2026 +0800|luci-app-ssr-plus: add IPv6 proxy support for ip6tables
 </details>

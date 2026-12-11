@@ -1,13 +1,19 @@
 <details> <summary> <b>luci-theme-carbon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/61d1fd0947714cf2f64031d288fecd98d488a357...2554e848ea5a6f6baa24945f425870ca2d3df328)  
+#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/2554e848ea5a6f6baa24945f425870ca2d3df328...a65c3a75c9db68d7dabb62a1e9b34a0fb730e846)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-2554e84|mrjoechen|Fri Dec 4 18:15:47 2026 +0800|test: click the toolbar title to dismiss the language menu
-a6059e8|mrjoechen|Fri Dec 4 18:04:55 2026 +0800|test: recover OpenWrt 23.05 opkg dependencies from the archive
-54cd84a|mrjoechen|Fri Dec 4 17:42:57 2026 +0800|chore: release v1.2.2
-ee17b6c|mrjoechen|Wed Dec 2 18:03:16 2026 +0800|fix: use the Carbon icon for unmapped plugin menus
-88adf47|Joe Chen|Wed Dec 2 15:54:22 2026 +0800|Add star history section to README
+a65c3a7|mrjoechen|Fri Dec 11 11:20:42 2026 +0800|fix: preserve bottom padding for expanded installation log in settings card
+4c3fc78|mrjoechen|Wed Dec 9 11:06:51 2026 +0800|fix: align Carbon theme settings page with content width setting (#31)
+700b585|mrjoechen|Tue Dec 8 23:32:16 2026 +0800|chore: release v1.2.4
+781fe1f|mrjoechen|Tue Dec 8 23:50:17 2026 +0800|test: retry OpenWrt feed downloads and use 23.05 archive in integration tests
+b75512d|mrjoechen|Tue Dec 8 22:06:57 2026 +0800|feat: format temperature sensor names for readability (#20)
+2ef81b8|mrjoechen|Tue Dec 8 21:49:25 2026 +0800|fix: stabilize Safari sidebar scrolling and preserve scroll position (#32)
+242fc3a|mrjoechen|Tue Dec 8 21:48:46 2026 +0800|feat: unify content width across pages and add full-width setting (#31)
+53011b9|mrjoechen|Mon Dec 7 20:52:14 2026 +0800|chore: release v1.2.3
+396ba76|mrjoechen|Mon Dec 7 12:59:21 2026 +0800|Merge remote-tracking branch 'origin/main'
+45c57a1|mrjoechen|Mon Dec 7 12:55:30 2026 +0800|fix: support tagged apk world dependencies in offline installs
+876bd6e|pupuking|Mon Dec 7 12:47:20 2026 +0800|fix(topology): do not count lease-only devices as clients (#30)
 </details>
