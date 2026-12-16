@@ -1,25 +1,25 @@
 <details> <summary> <b>openwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/2518b6b01b5eee484690fe32c9cc498475c052c6...ebdd32233083eec876ee2d7a48e1839aee5ef426)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/ebdd32233083eec876ee2d7a48e1839aee5ef426...9cb3f1e6711f77fae2e28d17058b18d99a7e2791)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-ebdd322330|Alfonso Gamboa|Thu Dec 3 13:39:14 2026 -0800|airoha: an7581: wire Serdes ports to the SCU PHY provider
-5f5a3805f9|Christian Marangi|Tue Dec 1 23:30:34 2026 +0100|airoha: an7581: replace USB patch with upstream version
-d80caea873|Christoph Krapp|Wed Dec 2 21:36:44 2026 +0100|ramips: fix compatible of Wavlink WL-WN531G3-A2
-6a86e76c4d|Hauke Mehrtens|Thu Dec 10 03:05:04 2026 +0100|dropbear: fix authentication checks for root
-d8db73cb91|Hauke Mehrtens|Thu Dec 10 02:53:42 2026 +0100|dropbear: update to 2026.95
-c2b6e7b2c0|Hannu Nyman|Sun Dec 6 17:25:17 2026 +0200|dropbear: enable P-384 by default and prefer it over P-256
-2426823322|Florian Eckert|Wed Aug 12 08:00:23 2026 +0200|dropbear: enable ECDSA by default for backward compatibility
-450a695517|Konstantin Demin|Mon Aug 3 14:00:35 2026 +0300|dropbear: bump to 2026.94
-7682f27726|Julius Bairaktaris|Sun Aug 2 00:20:49 2026 +0200|dropbear: drop obsolete rsa-sha2-256 pubkey patch
-4fc8df49f6|Konstantin Demin|Thu Jul 9 14:07:20 2026 +0300|dropbear: bump to 2026.92
-bc3c7dab5b|Konstantin Demin|Tue May 19 16:38:13 2026 +0300|dropbear: bump to 2026.91
-6f0f5cfefb|Alexander Vickberg|Wed Oct 28 01:52:15 2026 +0000|kernel: qca8k: make MAC_PWR_SEL configurable from DT
-35d7dda864|Guilherme Cardoso|Wed Oct 28 01:52:14 2026 +0000|ipq806x: set qca8k MAC_PWR_SEL per board
-d8d5096142|Alexander Vickberg|Wed Oct 28 01:52:14 2026 +0000|ipq806x: restore pre-DSA RGMII RX delay
-4abcf4d374|Guilherme Cardoso|Wed Oct 28 01:52:14 2026 +0000|kernel: qca8k: document MAC_PWR_SEL voltage flags
+9cb3f1e671|Nora Schiffer|Fri Nov 20 18:32:20 2026 +0100|build: do not ignore apk del errors
+784dbe9ffa|Nora Schiffer|Fri Nov 20 18:00:01 2026 +0100|build: do not attempt to `apk del` unknown packages
+23a6749c40|Nora Schiffer|Fri Nov 20 17:56:50 2026 +0100|build: move --no-scripts argument out of apk_target definition
+68790b7291|Shiji Yang|Sun Nov 1 10:20:41 2026 +0800|kernel: net: bridge: fix ARP proxy MAC comparison
+e09f8599f5|Steve Meek|Tue Oct 13 17:35:03 2026 +0100|umbim: register the network's DNS servers as peer DNS
+5ecb032727|Grische|Mon Oct 5 13:59:48 2026 +0200|build: skip Linksys factory image padding without PAGESIZE
+079aad3708|Martin Schiller|Tue Dec 15 12:59:05 2026 +0100|kernel: bump 6.12 to 6.12.122
+d16ede2d5b|Rafal Boni|Sun Aug 16 17:53:38 2026 -0400|ipq806x: mr52: mux bit-banged mdio pins to gpio function
+f25da4e2f1|Yalei Zang|Thu Dec 10 17:18:46 2026 +0800|airoha: use Airoha I2C compatible for AN7581 and AN7583
+ea3b040bd7|Christian Marangi|Wed Dec 9 22:07:42 2026 +0100|airoha: backport i2c patch merged upstream
+2fa1fee6cd|Hauke Mehrtens|Wed Dec 16 03:01:18 2026 +0100|Revert "build: add additional apk tags"
+7f9fa5fa0f|Hauke Mehrtens|Wed Dec 16 02:28:26 2026 +0100|ustream-ssl: cherry pick security fixes
+b0bd558202|Hauke Mehrtens|Wed Dec 16 02:04:00 2026 +0100|libiwinfo: update to Git HEAD (2026-12-16)
+c59a4adf9b|Aleksander Jan Bajkowski|Wed Dec 9 00:15:39 2026 +0100|libiwinfo: update to Git HEAD (2026-12-08)
+c75a580f4d|Hauke Mehrtens|Tue Dec 15 02:06:26 2026 +0100|nat46: update to Git HEAD (2026-12-14)
 
 
 </details>

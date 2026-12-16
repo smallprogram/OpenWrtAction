@@ -1,10 +1,15 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/07d5968bea8a984a79bb744b8d1540ce3bfafbc1...bc90b12dd2ca54b956b207973cddb75aa1b79def)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/bc90b12dd2ca54b956b207973cddb75aa1b79def...16297c037ff35ef8e3e2295aafeb33276234c383)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-bc90b12|handsomeji|Wed Dec 9 19:54:57 2026 +0800|luci: add `uid` `gid` bypass proxy option
-0c4c3b5|lwbwrt|Tue Dec 8 22:49:02 2026 +0800|luci: migrate Xray mux settings to Multiplex
+16297c0|lwbwrt|Wed Dec 16 20:08:49 2026 +0800|luci: optimize batch node deletion and socks configuration removal
+6c11926|lwbwrt|Wed Dec 16 00:11:52 2026 +0800|luci: Refresh direct sets when LAN CIDRs change
+d680506|lwbwrt|Tue Dec 15 22:59:13 2026 +0800|luci: Reuse parseURL for subscription links
+f1d6aab|lwbwrt|Sun Dec 13 23:18:31 2026 +0800|luci: mux is compatible with older versions of xray
+8ccf3d5|lwbwrt|Sun Dec 13 18:12:53 2026 +0800|luci: Fix node list Save & Apply feedback
+929d6ea|lwbwrt|Sun Dec 13 17:47:24 2026 +0800|luci: add QUIC sniff fallback rule in sing-box
+ff44db7|lwbwrt|Sat Dec 12 17:34:01 2026 +0800|luci: add maxRTT to Xray leastLoad balancer
 </details>

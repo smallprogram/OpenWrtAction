@@ -1,25 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/fbed2a223f49ebde0808b59ce7a31583322d94e8...4b544593f6a21f09b6343dc3585506a02ff34772)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/4b544593f6a21f09b6343dc3585506a02ff34772...20d498af7f522de39ef361e67411b53710742b44)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-4b544593|coolsnowwolf|Fri Dec 11 09:50:48 2026 +0800|rust: raise default bootstrap parallelism to 16
-29b594d4|coolsnowwolf|Fri Dec 11 01:15:59 2026 +0800|rust: bound bootstrap build parallelism
-d8a8e3c3|coolsnowwolf|Thu Dec 10 21:08:11 2026 +0800|packages: fix GCC 16 builds on x86_64
-d7d3c175|coolsnowwolf|Thu Dec 10 19:44:06 2026 +0800|coremark: allow rebuilding the benchmark
-7c330ad5|coolsnowwolf|Thu Dec 10 19:42:28 2026 +0800|packages: fix versions for APK packaging
-91fa4c4b|coolsnowwolf|Thu Dec 10 13:28:05 2026 +0800|airoha-xpon: recover AN7581 XG-PON RX MBI overrun storms
-cdd2a5ca|github-actions[bot]|Wed Dec 9 15:05:50 2026 +0000|ci: sync upstream packages
-e24c1bf2|coolsnowwolf|Wed Dec 9 00:08:50 2026 +0800|fttr: verify only TX and FEC in GPON control readback
-83176def|coolsnowwolf|Tue Dec 8 22:43:56 2026 +0800|fttr: automatically enable legacy routed offload on active ONU ports
-caad560e|coolsnowwolf|Tue Dec 8 22:43:56 2026 +0800|h3c-fmcs: support routed FTTR offload with the Linux 5.4 flowtable
-7ee254c6|coolsnowwolf|Tue Dec 8 11:49:55 2026 +0800|Merge pull request #1165 from aiqingyi/fix/zte-mesh-packet-filter
-01486fc8|aiqingyi|Tue Dec 8 11:15:42 2026 +0800|zte-mesh: filter unrelated traffic before enrollment reads
-9eeec32b|coolsnowwolf|Tue Dec 8 10:21:29 2026 +0800|Merge pull request #1163 from aiqingyi/fix/zte-fttr-mesh-provisioning
-f44206cc|aiqingyi|Tue Dec 8 10:10:36 2026 +0800|pon: integrate ZTE Mesh provisioning with FTTR setup
-041e6e6e|aiqingyi|Tue Dec 8 10:10:36 2026 +0800|zte-mesh: package a pinned controller for AArch64 FTTR
+20d498af|coolsnowwolf|Wed Dec 16 18:45:33 2026 +0800|mihomo, xray-core: sync LoongArch64 packaging fix from helloworld
+cba7036b|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|librespeed-common: import OpenWrt package for LuCI integration
+b583176d|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|weechat: import OpenWrt package for LuCI integration
+befbfc71|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|shunt: import OpenWrt package for LuCI integration
+4aec8aec|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|bird-babel-collector: import OpenWrt package for LuCI integration
+1db4216e|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|ustreamer: import OpenWrt package for LuCI integration
+2e747a05|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|tailscale: update to 1.106.5 and default to nftables
+8c2a2b88|coolsnowwolf|Wed Dec 16 02:00:21 2026 +0800|openvpn: limit the BSP patch sets and release bumps to AN7581 Linux 5.4
+920031ff|coolsnowwolf|Wed Dec 16 01:55:26 2026 +0800|ovpn-dco: connect AN7581 AES-GCM peers to the PPE virtual port
+c8b1f69a|coolsnowwolf|Wed Dec 16 01:55:26 2026 +0800|openvpn: wake DCO for deferred key promotion
+e8415a24|coolsnowwolf|Tue Dec 15 12:01:24 2026 +0800|openvpn: report DCO support for built-in ovpn drivers
+1f8bb571|coolsnowwolf|Tue Dec 15 12:01:24 2026 +0800|openvpn: select the in-tree ovpn driver on newer kernels
+780a8fbf|coolsnowwolf|Mon Dec 14 21:58:01 2026 +0800|fttr: guard the Airoha PPE dependency and select rpcd for ZTE mesh
+ecb5e917|coolsnowwolf|Mon Dec 14 01:20:38 2026 +0800|luci-app-fttr-setup: link sub-router IP addresses to their HTTP UI
+0e16365f|coolsnowwolf|Mon Dec 14 01:20:38 2026 +0800|fttr-zte-mesh: recover stalled G1612 bridges on HM2004-DU
 
 
 </details>

@@ -1,12 +1,15 @@
 <details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/f3dfefb71b3790c28e372dd392adb152ae87e2a3...18aebbe2a76f1047a8fd5d1ff26bf7c0e7eb834d)  
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/18aebbe2a76f1047a8fd5d1ff26bf7c0e7eb834d...0968f7ab22571b45ab28b3950b566740dc303062)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-18aebbe|jerrykuku|Wed Dec 9 05:22:20 2026 +0000|fix(theme): restore white text and icons on accent backgrounds
-e570cb3|github-actions[bot]|Tue Dec 8 19:36:58 2026 +0800|docs: sync release notes for v3.2.1
-2d62d7f|jerrykuku|Tue Dec 8 11:16:42 2026 +0000|release: v3.2.1
-bd41b59|jerrykuku|Tue Dec 8 11:11:00 2026 +0000|fix(theme): correct content focus outline and SSR status spacing
+0968f7a|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(connections): keep the scroll position during table refreshes
+0426835|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(login): restore the regular hostname weight and color
+e321802|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(forms): distinguish disabled fields and placeholder hints
+a21343e|jerrykuku|Mon Dec 14 08:58:57 2026 +0000|fix(theme): show hyphens in hostnames
+f93808a|github-actions[bot]|Mon Dec 14 15:28:50 2026 +0800|docs: sync release notes for v3.2.2
+435760b|jerrykuku|Mon Dec 14 07:01:58 2026 +0000|release: v3.2.2
+53cee83|jerrykuku|Mon Dec 14 06:50:15 2026 +0000|fix(overview): keep NSS readings visible on narrow screens
 </details>

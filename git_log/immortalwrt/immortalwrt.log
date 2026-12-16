@@ -1,25 +1,25 @@
 <details> <summary> <b>immortalwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/7e9c221aed5a738a24d2665dc80184a84c9ec595...718b8893212cf03a14e027f77668804df3d1949c)  
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/718b8893212cf03a14e027f77668804df3d1949c...8801380bef723c416a802c27d1d7fd09a87167bf)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-718b889321|Tianling Shen|Thu Dec 10 10:38:23 2026 +0800|Merge Official Source
-d71f610f42|Omar Avelar|Tue Apr 7 08:12:51 2026 -0600|wifi-scripts: restore noscan for sta/adhoc/mesh
-b2eb85af4b|Shiji Yang|Tue Sep 29 20:36:10 2026 +0800|wifi-scripts: fix handling for 0 dBm TX power setting
-ed5b7f0f21|Paul Maruhn|Sun Sep 20 19:52:51 2026 +0200|ath79: support for TP-Link Festa F52-Outdoor v1
-1dcca5a2c9|Paul Maruhn|Sun Sep 20 19:45:10 2026 +0200|ath79: refactor eap225-outdoor-v3.dts for resuse
-51ad8721ba|Hauke Mehrtens|Mon Dec 7 01:35:37 2026 +0100|tools: firmware-utils: update to Git HEAD (2026-12-07)
-2763d7f9ca|Daniel Golle|Fri Oct 9 16:03:54 2026 +0100|tools: firmware-utils: add mkrkboot and mkhsfls
-804dc0a6d8|Paul Spooren|Thu Oct 1 10:40:43 2026 +0200|tools: firmware-utils: update to Git HEAD (2026-09-30)
-ed14e78987|Luiz Angelo Daros de Luca|Tue Jul 14 15:46:16 2026 -0300|tools: firmware-utils: update to Git HEAD (2026-07-30)
-ff330e7546|Jonas Jelonek|Sat Jun 27 11:13:32 2026 +0000|tools: firmware-utils: update to Git HEAD (2026-07-19)
-db7fb03751|Jonas Jelonek|Mon May 4 17:36:06 2026 +0000|firmware-utils: update to Git HEAD (2026-05-04)
-896fbadbc9|Jonas Jelonek|Thu Apr 9 22:18:16 2026 +0000|firmware-utils: update to Git HEAD (2026-04-09)
-5b958f8646|Christian Marangi|Tue Dec 1 22:28:06 2026 +0100|airoha: replace all the clk patches with upstream version
-4cf71fbc63|Tianling Shen|Tue Dec 8 10:05:14 2026 +0800|Merge Official Source
-3ba977cd0d|Jo-Philipp Wich|Tue Dec 8 01:22:51 2026 +0100|ucode: close source files after their compilation
+8801380bef|Tianling Shen|Fri Dec 11 11:11:37 2026 +0800|odhcp6c: refresh bindings after on-link prefix changes
+aff0c070a1|Tianling Shen|Tue Dec 15 10:25:50 2026 +0800|Merge Official Source
+efb7da7b6c|Marc Strämke|Mon Jun 29 17:01:10 2026 +0200|kernel: backport mt7530 VLAN fixes from v7.1
+66585a82c5|John Audia|Tue Dec 1 13:15:24 2026 -0500|openssl: update to 3.5.10
+03fcbcadaf|Tyrel M. McQueen|Fri Dec 11 22:28:41 2026 -0500|dnsmasq: cherrypick upstream to fix CVEs/vulns (3)
+ca1f530fcf|Rosen Penev|Sat Dec 5 20:42:41 2026 -0800|apm821xx: fix ndfc ECC correction byte order
+2781973f34|George Sapkin|Fri Jan 23 20:07:53 2026 +0200|imagebuilder: fix parsing ABI for apk packages
+1155ab7daa|Sander van Deijck|Mon Nov 2 21:31:39 2026 +0000|build: fix doubled feed path in package source
+c296984a82|Sander van Deijck|Sun Nov 1 18:17:32 2026 +0000|build: publish Packages.manifest for apk repositories
+8f55ddb593|Florian Eckert|Tue Sep 30 14:47:38 2025 +0200|build: add additional apk tags
+5c385de1c6|Daniel Huici|Tue Dec 8 17:46:44 2026 -0500|bmips: sercomm: use the relocate loader for the kernel
+abeb37aa3b|Shi Jiayang|Tue Oct 27 08:13:00 2026 +0100|net: mediatek: retire only the expired bridge subflow
+84fbcc3b83|Rafal Boni|Fri Dec 11 15:01:21 2026 -0500|ipq806x: mr42/mr52: power the TLC59108 LED controller
+b8e9f5fbd8|Josef Schlehofer|Fri Dec 4 00:43:38 2026 +0100|busybox: backport udhcpc, nslookup, tar and awk fixes
+20a90b487b|Josef Schlehofer|Fri Dec 4 00:44:45 2026 +0100|busybox: backport tar fixes from 1.38.0
 
 
 </details>

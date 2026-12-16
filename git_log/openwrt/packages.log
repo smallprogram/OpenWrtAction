@@ -1,21 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/e3de1a4f4b5cf75b69a614c32c92c84b3f09973d...9e2f5d8e57f12a79ca90cd40d38452047fcb4e40)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/9e2f5d8e57f12a79ca90cd40d38452047fcb4e40...5608f4d6ada6f431788e06d14422cd7956dc5ad0)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-9e2f5d8e5|Sandro Jäckel|Thu Dec 3 23:43:22 2026 +0100|tailscale: update to 1.106.4
-edfb777ba|Alex Rybonka|Sat Dec 5 08:59:58 2026 +0100|cloudflared: update to 2026.12.0
-3bed5f073|Tianling Shen|Wed Nov 11 11:26:26 2026 +0800|cloudflared: update to 2026.10.7
-f7b1b40e5|Sander van Deijck|Thu Dec 3 02:39:14 2026 +0100|openvpn: update to 2.7.10
-e3d8a5ae9|Sander van Deijck|Thu Dec 3 02:36:56 2026 +0100|ovpn-dco: update to 7.3.0.2026111400
-9c3a7de8b|Ming Di Leom|Tue Dec 1 08:16:12 2026 +0000|kitty-terminfo: update to 0.51.1
-090a1c77f|Thibaut VARÈNE|Sun Nov 29 18:54:29 2026 +0100|uspot: update to Git HEAD (2026-11-29)
-40d6f1daa|Dirk Brenken|Mon Dec 7 17:12:24 2026 +0100|banip: fix the log term handling of the log monitor
-c0b9fa485|Josef Schlehofer|Fri Dec 4 00:52:17 2026 +0100|postgresql: update to 17.12
-1284362de|Ivan Pavlov|Fri Dec 4 22:06:01 2026 +0300|xz: update to 5.8.5
-063d21391|Josef Schlehofer|Sun Sep 27 21:50:50 2026 +0200|xz: update to 5.8.4
-db6ef8af8|Josef Schlehofer|Sun Dec 6 12:27:52 2026 +0100|perl: update to 5.40.5
-cc66d9673|Dirk Brenken|Sun Dec 6 16:50:17 2026 +0100|banip: flush conntrack entries of IPs blocked by the log monitor
+5608f4d6a|Josef Schlehofer|Mon Dec 14 20:40:05 2026 +0200|weechat: update to 4.10.6
+bcb94f0fb|Petr Štetiar|Tue Dec 15 08:08:44 2026 +0100|expat: update to 2.11.0
+00a427cf0|Andreas Redmer|Mon Nov 30 19:28:35 2026 +0100|expat: update to 2.8.5
+1b5b465b8|TeleostNaCl Dai|Sat Dec 5 11:56:20 2026 +0800|mosquitto: fix mosquitto package hash
+4cda710dd|Hector Espert|Tue Jun 2 10:31:03 2026 +0200|boinc: fix can't open /proc/stat
+99130d78e|Hector Espert|Sat May 23 22:35:07 2026 +0200|boinc: resolve openwrt release
+e4d7f9592|Bram Schellen|Sun Nov 29 11:59:34 2026 +0000|dawn: update to 2026-11-28
+3c02a6184|Nick Hainke|Wed Nov 11 03:58:43 2026 +0100|dawn: update to 2026-11-11
+40286ea39|Hannu Nyman|Sat Dec 12 21:15:29 2026 +0200|collectd: update to 5.12.1
+e78589569|Mikhail Gusarov|Sun Nov 1 14:24:10 2026 +0100|collectd: fix plugin configuration filenames
+fec7885c9|Mikhail Gusarov|Sat Dec 12 21:13:50 2026 +0200|collect: add missing configuration options to collectd df plugin config
+9f3561e94|Jo-Philipp Wich|Wed Dec 9 18:12:56 2026 +0100|treewide: remove myself as maintainer
+f4a2ee327|George Sapkin|Fri Dec 11 18:13:31 2026 +0200|treewide: bump Go packages to be rebuilt
+b850de63f|George Sapkin|Fri Dec 11 17:52:00 2026 +0200|golang: add package README
+d33fa56ad|George Sapkin|Thu Dec 10 15:38:33 2026 +0200|golang: add package release bump script
+
+
 </details>

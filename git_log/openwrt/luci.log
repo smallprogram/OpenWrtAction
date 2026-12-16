@@ -1,17 +1,9 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/397a3fe3ec07ed6a9c7860fbd3acaffd7682ef33...d84362e69a11d369ec13ab94b799489d069bdb6a)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/d84362e69a11d369ec13ab94b799489d069bdb6a...a82301f7a96de8fa1e0ec120e63d83d0657477dc)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-d84362e69a|Maxim Skokov|Sat Jun 27 09:31:49 2026 +0300|luci-app-babeld: remove dead load() referencing deleted babeld.js
-beae2460a7|Florian Eckert|Mon Nov 23 08:31:14 2026 +0000|luci-app-mwan3: allow saving /etc/mwan3.user with write ACL
-0b64dcb4f2|Florian Eckert|Mon Nov 23 07:29:10 2026 +0000|luci-app-mwan3: remove unused ACL entries
-2f6a7b959c|Florian Eckert|Mon Nov 23 07:18:26 2026 +0000|luci-app-mwan3: allow stat of tracking tools with read ACL
-a71cdf7a5a|Florian Eckert|Mon Nov 23 07:18:19 2026 +0000|luci-app-mwan3: allow diagnostics with read-only status ACL
-6b0d191886|Florian Eckert|Mon Nov 23 07:36:09 2026 +0000|luci-app-mwan3: allow reading /etc/mwan3.user with read ACL
-ac304d3d0b|Florian Eckert|Mon Nov 23 06:58:48 2026 +0000|luci-app-mwan3: move mwan3 ifup/ifdown exec to write ACL
-2ba5d69403|Sandiep Sondagar|Wed Jul 8 14:43:43 2026 +0530|luci-app-mwan3: fix Rules view ACL permissions safely
-4f77bb2323|Florian Eckert|Tue Jun 9 13:36:41 2026 +0200|luci-app-mwan3: fix ACL status diag page
+a82301f7a9|Tikhon Ostapenko|Thu Nov 19 09:20:56 2026 +0000|luci-app-acme: fix issue date for symlinked certificates
 </details>

@@ -1,9 +1,0 @@
-<details> <summary> <b>luci-theme-aurora new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/eamonxg/luci-theme-aurora/compare/298dbcc74ddf820923a51285fb0826d429e5d7ca...1e0488f3e521e965a18e6ee7735085f01dd07019)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-1e0488f|Eamon Xiong|Wed Dec 9 12:04:43 2026 +0800|fix: load cbi.js unconditionally for LuCI bootstrap
-</details>
