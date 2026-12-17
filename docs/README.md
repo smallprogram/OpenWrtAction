@@ -227,6 +227,7 @@ CONFIG_PACKAGE_luci-app-vantage=y
 CONFIG_PACKAGE_luci-app-vantage-aps=y
 CONFIG_PACKAGE_luci-app-vantage-tailscale=y
 CONFIG_PACKAGE_luci-app-vantage-traffic=y
+CONFIG_PACKAGE_luci-app-vantage-updater=y
 CONFIG_PACKAGE_luci-theme-vantage=y
 ```
 
