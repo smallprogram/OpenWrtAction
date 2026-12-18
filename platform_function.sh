@@ -378,6 +378,7 @@ Func_Defconfig(){
 
     cp -a /home/${user_name}/${openwrt_dir}/.config /home/${user_name}/${log_folder_name}/${folder_name}/.config_old
     # echo -e "\nCONFIG_ALL=y" >> .config
+
     # echo -e "\nCONFIG_ALL_NONSHARED=y" >> .config
 
     Func_LogMessage "开始执行make defconfig!" "Start to execute make defconfig!"
@@ -394,6 +395,10 @@ Func_Defconfig(){
     cp -a /home/${user_name}/${openwrt_dir}/.config /home/${user_name}/${log_folder_name}/${folder_name}/.config_new
     diff /home/${user_name}/${log_folder_name}/${folder_name}/.config_old /home/${user_name}/${log_folder_name}/${folder_name}/.config_new -y -W 200 >/home/${user_name}/${log_folder_name}/${folder_name}/.config_diff
 
+    if [ -n "$is_only_update_source" ]; then
+        Func_LogSuccess "make defconfig 执行完成，已选择仅更新源码，不进行编译" "make defconfig completed. Only update source code was selected, skipping compilation"
+        exit 0
+    fi
 }
 
 # make Compile Base (Tools, Toolchain, Kernel, LongTime Packages)

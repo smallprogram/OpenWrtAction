@@ -158,6 +158,19 @@ else
     sleep 1s
 fi
 echo
+Func_LogMessage "是否仅更新源码不编译？默认否，输入任意值为是（执行到 Func_Defconfig 之后停止）" "Update source code only without compiling? Default is No. Enter any value for Yes (stops after Func_Defconfig)"
+Func_LogMessage "将会在$timer秒后自动选择默认值" "The default value will be automatically selected after $timer seconds"
+read -t $timer isOnlyUpdate
+if [ -n "$isOnlyUpdate" ]; then
+    Func_LogMessage "仅更新源码，不编译" "Only update source code, no compilation"
+    is_only_update_source='true'
+    sleep 1s
+else
+    Func_LogMessage "默认正常编译" "Compile normally by default"
+    is_only_update_source=''
+    sleep 1s
+fi
+echo
 Func_LogMessage "是否展示编译时间戳，默认不显示，如果显示可能会造成编译日志卡顿，但不会影响正常编译速度。" "Whether to display the compilation timestamp. It is not displayed by default. If it is displayed, it may cause compilation log jams, but it will not affect the normal compilation speed."
 Func_LogMessage "将会在$timer秒后自动选择默认值" "The default value will be automatically selected after $timer seconds"
 read -t $timer isShowTime
