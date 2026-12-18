@@ -637,7 +637,7 @@ jobs:
           PLATFORM_NAME=$(echo "${{ matrix.source_code_platform }}-${{ matrix.platform }}" | tr '[:upper:]' '[:lower:]')
           IMAGE_NAME="ghcr.io/smallprogram/openwrt-base-cache-$PLATFORM_NAME:latest"
 
-          docker build -t $IMAGE_NAME .
+          docker build --provenance=false --sbom=false -t $IMAGE_NAME .
           docker push $IMAGE_NAME
           echo "✅ 分块多层缓存推送完毕！"
 
