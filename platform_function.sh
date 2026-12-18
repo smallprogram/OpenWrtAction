@@ -373,7 +373,14 @@ Func_Defconfig(){
     if [ "$inject_from_source" = "true" ]; then
         Func_LogMessage "开始将OpenwrtAction中config文件夹下的${config_name}注入源码中..." "Start to inject ${config_name} under the config folder in OpenwrtAction into source code..."
         sleep 2s
-        cp -a "$(Get_Config_Path "${openwrt_dir_front}" "${config_name}")" "/home/${user_name}/${openwrt_dir}/.config"
+        local seed_path
+        seed_path=$(Get_Seed_Path "${openwrt_dir_front}" "${config_name}")
+        if [ "$is_use_seed" = "true" ] && [ -f "$seed_path" ]; then
+            Func_LogMessage "使用对应的seed生成全新的config..." "Generate a brand-new config from the matching seed..."
+            cp -a "$seed_path" "/home/${user_name}/${openwrt_dir}/.config"
+        else
+            cp -a "$(Get_Config_Path "${openwrt_dir_front}" "${config_name}")" "/home/${user_name}/${openwrt_dir}/.config"
+        fi
     else
         Func_LogMessage "跳过配置注入，直接使用现有配置。" "Skipping config injection, using existing configuration."
     fi
@@ -387,6 +394,17 @@ Func_Defconfig(){
     sleep 1s
     rm -rf tmp/
     make defconfig | tee -a /home/${user_name}/${log_folder_name}/${folder_name}/Func_Main3_make_defconfig-git_log.log
+
+    # 用seed生成的config经过defconfig后，更新仓库中的现有config
+    if [ "$is_use_seed" = "true" ] && [ "$inject_from_source" = "true" ]; then
+        cp -a /home/${user_name}/${openwrt_dir}/.config "$(Get_Config_Path "${openwrt_dir_front}" "${config_name}")"
+        if [ -n "$(git -C /home/${user_name}/OpenWrtAction status -s)" ]; then
+            git -C /home/${user_name}/OpenWrtAction add .
+            git -C /home/${user_name}/OpenWrtAction commit -m "update $config_name from seed by local bash"
+            git -C /home/${user_name}/OpenWrtAction push origin
+            Func_LogSuccess "已将seed生成的config同步回OpenwrtAction" "The config generated from seed has been synchronized back to OpenwrtAction"
+        fi
+    fi
 
     # 判定变量${openwrt_dir_front}等于openwrt，如果是openwrt则执行diy-part4.sh脚本，安装rustdesk-server
     if [ "${openwrt_dir_front}" == "openwrt" ]; then
@@ -805,6 +823,14 @@ Func_Main() {
         done
 
         if [[ $num == 1 ]]; then
+            Func_LogMessage "是否使用对应的seed生成全新的config？默认否(沿用现有config)，输入任意值为是" "Generate a brand-new config from the matching seed? Default is No (use the existing config), enter any value for Yes"
+            Func_LogMessage "将会在$timer秒后自动选择默认值" "The default value will be automatically selected after $timer seconds"
+            read -t $timer isUseSeed
+            if [ -n "$isUseSeed" ]; then
+                is_use_seed='true'
+            else
+                is_use_seed=''
+            fi
             Func_Compile_Firmware "true"
         fi
 
@@ -987,7 +1013,7 @@ Func_Main() {
         done
         seed_template=$(Get_Seed_Template "${openwrt_dir_front}")
         if [[ $is_add_seed == 1 ]]; then
-            cat "${seed_template}" >> .config
+            Strip_Target_Settings "${seed_template}" >> .config
             make defconfig
         fi
         

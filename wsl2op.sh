@@ -75,6 +75,8 @@ owa_branch=main
 is_first_compile=0
 # 是否Make Clean & Make DirClean
 is_clean_compile=$2
+# 是否用seed生成全新的config（编译前交互选择），空为沿用现有config
+is_use_seed=''
 # 是否单线程编译
 is_single_compile=$3
 #清理超过多少天的日志文件

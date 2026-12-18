@@ -17,18 +17,16 @@ for i in "${selected_platforms[@]}"; do
     echo $i
     config_path=$(Get_Config_Path "$source_code_platform" "$i")
     seed_path=$(Get_Seed_Path "$source_code_platform" "$i")
-    [ -e "$config_path" ] && cp -a "$config_path" openwrt/.config
-    cd openwrt
-    if [[ "$Is_Copy_Seeds" == "true" ]]; then
+    if [[ "$Is_Copy_Seeds" == "true" && -f "$seed_path" ]]; then
       echo ""
-      echo "copy seed for $i platform....."
-      if [ -f "$seed_path" ]; then
-        cat "$seed_path" >> .config
-      else
-        echo "seed not found for $i: $seed_path"
-      fi
+      echo "generate new .config from seed for $i platform....."
+      cp -a "$seed_path" openwrt/.config
       echo ""
+    else
+      [[ "$Is_Copy_Seeds" == "true" ]] && echo "seed not found for $i: $seed_path, use existing config"
+      [ -e "$config_path" ] && cp -a "$config_path" openwrt/.config
     fi
+    cd openwrt
     echo ""
     echo "make defconfig for $i platform....."
     echo "result:"
