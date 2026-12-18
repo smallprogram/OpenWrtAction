@@ -246,7 +246,9 @@ jobs:
       - name: Load Configuration
         if: steps.matrix_status.outputs.status != 'success'
         run: |
-          [ -e ${{ matrix.value.CONFIGS }}/${{ matrix.platform }}.config ] && cp -r ${{ matrix.value.CONFIGS }}/${{ matrix.platform }}.config openwrt/.config
+          source $GITHUB_WORKSPACE/compile_script/config_path.sh
+          config_path=$(Get_Config_Path "${{ matrix.source_code_platform }}" "${{ matrix.platform }}")
+          [ -e "$config_path" ] && cp -r "$config_path" openwrt/.config
           cd openwrt
           make defconfig
 

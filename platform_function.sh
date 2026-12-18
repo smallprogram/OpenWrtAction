@@ -10,6 +10,8 @@
 # File: wsl2op_function.sh
 # Description: WSL automatically compiles Openwrt script code
 
+source "$(dirname "${BASH_SOURCE[0]}")/compile_script/config_path.sh"
+
 Func_LogMessage() {
     Begin="\033[1;96m"
     End="\033[0m"
@@ -371,7 +373,7 @@ Func_Defconfig(){
     if [ "$inject_from_source" = "true" ]; then
         Func_LogMessage "开始将OpenwrtAction中config文件夹下的${config_name}注入源码中..." "Start to inject ${config_name} under the config folder in OpenwrtAction into source code..."
         sleep 2s
-        cp -a "/home/${user_name}/OpenWrtAction/$config_dir/${config_name}" "/home/${user_name}/${openwrt_dir}/.config"
+        cp -a "$(Get_Config_Path "${openwrt_dir_front}" "${config_name}")" "/home/${user_name}/${openwrt_dir}/.config"
     else
         Func_LogMessage "跳过配置注入，直接使用现有配置。" "Skipping config injection, using existing configuration."
     fi
@@ -835,7 +837,7 @@ Func_Main() {
             Func_LogMessage "开始将OpenwrtAction中config文件夹下的${config_name}注入源码中...." "Start to inject ${config_name} under the config folder in OpenwrtAction into source code..."
             sleep 2s
             echo
-            cp -a /home/${user_name}/OpenWrtAction/$config_dir/${config_name} /home/${user_name}/${openwrt_dir}/.config
+            cp -a "$(Get_Config_Path "${openwrt_dir_front}" "${config_name}")" /home/${user_name}/${openwrt_dir}/.config
 
             
 
@@ -884,7 +886,7 @@ Func_Main() {
             done
 
             if [[ $is_push_config == 1 ]]; then
-                cp -a /home/${user_name}/${openwrt_dir}/.config /home/${user_name}/OpenWrtAction/$config_dir/${config_name}
+                cp -a /home/${user_name}/${openwrt_dir}/.config "$(Get_Config_Path "${openwrt_dir_front}" "${config_name}")"
                 cd /home/${user_name}/OpenWrtAction
                 if [ -n "$(git status -s)" ]; then
                     git add .
@@ -934,7 +936,7 @@ Func_Main() {
             fi
         fi
     else
-        Func_LogMessage "请输入新的Config文件名，请以xxx.config命名，例如xiaomi3.config" "Please enter the new Config file name, please name it after xxx.config, for example xiaomi3.config"
+        Func_LogMessage "请输入新配置的临时名称(仅用于源码文件夹命名，保存时config会按 BOARD/SUBTARGET/PROFILE.config 自动归档)，例如xiaomi3.config" "Please enter a temporary name for the new config (only used for the source folder name; the config is saved as BOARD/SUBTARGET/PROFILE.config), for example xiaomi3.config"
         read newConfigName
         for conf in ${config_list[*]}; do
             if [[ $newConfigName = $conf ]]; then
@@ -983,18 +985,21 @@ Func_Main() {
                 Func_LogSuccess "使用默认值" "Use default"
             fi
         done
+        seed_template=$(Get_Seed_Template "${openwrt_dir_front}")
         if [[ $is_add_seed == 1 ]]; then
-            cat ../OpenWrtAction/config/seed/${openwrt_dir_front}_seed.config >> .config
+            cat "${seed_template}" >> .config
             make defconfig
         fi
         
 
 
-        cp -a .config ../OpenWrtAction/config/${openwrt_dir_front}_config/${config_name}
-        if [ -n "$(git status -s)" ]; then
-            git add .
-            git commit -m "add $config_name from local bash"
-            git push origin
+        # 按 BOARD/SUBTARGET/PROFILE 归档 config 与 seed，之后 config_name 即为 <PROFILE>.config
+        new_config_path=$(Register_New_Config "${openwrt_dir_front}" .config "${seed_template}") || exit 1
+        config_name=$(basename "$new_config_path")
+        if [ -n "$(git -C /home/${user_name}/OpenWrtAction status -s)" ]; then
+            git -C /home/${user_name}/OpenWrtAction add .
+            git -C /home/${user_name}/OpenWrtAction commit -m "add $config_name from local bash"
+            git -C /home/${user_name}/OpenWrtAction push origin
             Func_LogSuccess "已将新配置的config同步回OpenwrtAction" "The newly configured config has been synchronized back to OpenwrtAction"
             sleep 2s
         fi

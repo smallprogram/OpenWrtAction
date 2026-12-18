@@ -2,9 +2,9 @@
 
 release_tag=$1
 source_code_platform=$2
-config=$3
 
 source $GITHUB_WORKSPACE/compile_script/platforms.sh
+source $GITHUB_WORKSPACE/compile_script/config_path.sh
 
 # echo "[![](https://img.shields.io/github/downloads/smallprogram/OpenWrtAction/$release_tag/total?style=flat-square)](https://github.com/smallprogram/MyAction)">> release.txt
 # echo ""
@@ -36,10 +36,10 @@ fi
 
 for platform in "${selected_platforms[@]}"; do
     # Construct the path to the .config file
-    config_file="$GITHUB_WORKSPACE/$config/$platform.config"
+    config_file=$(Get_Config_Path "$source_code_platform" "$platform")
 
     # Extract the CONFIG_TARGET_BOARD value
-    if [[ -f $config_file ]]; then
+    if [[ -n "$config_file" && -f "$config_file" ]]; then
         target_board=$(grep 'CONFIG_TARGET_BOARD=' "$config_file" | awk -F '=' '{print $2}' | tr -d '"')
     else
         echo "Config file for $platform not found."

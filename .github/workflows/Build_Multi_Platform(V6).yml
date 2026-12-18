@@ -132,7 +132,7 @@ jobs:
         run: |
           chmod +x compile_script/step01_make_defconfig.sh
           cd openwrt
-          $GITHUB_WORKSPACE/compile_script/step01_make_defconfig.sh "${{ matrix.source_code_platform }}" "${{ matrix.value.CONFIGS }}"
+          $GITHUB_WORKSPACE/compile_script/step01_make_defconfig.sh "${{ matrix.source_code_platform }}"
 
 
       - name: Merge and push changes with "theirs" strategy
@@ -215,7 +215,7 @@ jobs:
         id: tag
         run: |
           chmod +x compile_script/step02_generate_release_tag.sh
-          $GITHUB_WORKSPACE/compile_script/step02_generate_release_tag.sh "${{ needs.job_init.outputs.output_release_tag }}" "${{ matrix.source_code_platform }}" "${{ matrix.value.CONFIGS }}"
+          $GITHUB_WORKSPACE/compile_script/step02_generate_release_tag.sh "${{ needs.job_init.outputs.output_release_tag }}" "${{ matrix.source_code_platform }}"
       
       - name: Upload Release Tag To Artifact
         uses: actions/upload-artifact@v7
@@ -432,7 +432,9 @@ jobs:
       - name: Load Configuration
         if: steps.matrix_status.outputs.status != 'success'
         run: |
-          [ -e ${{ matrix.value.CONFIGS }}/${{ matrix.platform }}.config ] && cp -r ${{ matrix.value.CONFIGS }}/${{ matrix.platform }}.config openwrt/.config
+          source $GITHUB_WORKSPACE/compile_script/config_path.sh
+          config_path=$(Get_Config_Path "${{ matrix.source_code_platform }}" "${{ matrix.platform }}")
+          [ -e "$config_path" ] && cp -r "$config_path" openwrt/.config
           cd openwrt
           make defconfig
           

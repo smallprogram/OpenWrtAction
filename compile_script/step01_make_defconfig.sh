@@ -1,8 +1,8 @@
 #!/bin/bash
 source $GITHUB_WORKSPACE/compile_script/platforms.sh
+source $GITHUB_WORKSPACE/compile_script/config_path.sh
 source_code_platform=$1
-CONFIGS=$2
-Is_Copy_Seeds=$3
+Is_Copy_Seeds=$2
 
 if [[ "$source_code_platform" == "openwrt" ]]; then
   selected_platforms=("${openwrt_platforms[@]}")
@@ -15,12 +15,18 @@ fi
 cd ..
 for i in "${selected_platforms[@]}"; do
     echo $i
-    [ -e $CONFIGS/$i.config ] && cp -a $CONFIGS/$i.config openwrt/.config
+    config_path=$(Get_Config_Path "$source_code_platform" "$i")
+    seed_path=$(Get_Seed_Path "$source_code_platform" "$i")
+    [ -e "$config_path" ] && cp -a "$config_path" openwrt/.config
     cd openwrt
     if [[ "$Is_Copy_Seeds" == "true" ]]; then
       echo ""
       echo "copy seed for $i platform....."
-      cat $GITHUB_WORKSPACE/config/seed/${source_code_platform}_seed.config >> .config
+      if [ -f "$seed_path" ]; then
+        cat "$seed_path" >> .config
+      else
+        echo "seed not found for $i: $seed_path"
+      fi
       echo ""
     fi
     echo ""
@@ -29,7 +35,7 @@ for i in "${selected_platforms[@]}"; do
     make defconfig
     echo ""
     cd ..
-    cp -a openwrt/.config $CONFIGS/$i.config
+    [ -n "$config_path" ] && cp -a openwrt/.config "$config_path"
 done
 cd openwrt
 rm -rf .config
