@@ -491,7 +491,7 @@ jobs:
             if ls op_cache_raw_* 1> /dev/null 2>&1; then
                echo "==== 按顺序合并分块并还原到 OpenWrt ===="
                # 直接 cat 合并，极其清爽
-               cat op_cache_raw_* | tar -I "zstd -T0" -xf - -C /workdir/openwrt/
+               cat op_cache_raw_* | tar -I zstd -xf - -C /workdir/openwrt/
                
                rm -f /workdir/cache_exported.tar /workdir/op_cache_raw_*
                echo "✅ 缓存合并恢复完成！"
