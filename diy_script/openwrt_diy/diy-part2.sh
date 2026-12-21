@@ -80,8 +80,7 @@ inject_feed() {
 
 # 1. 注入基础依赖包
 inject_feed "https://github.com/openwrt/packages.git" "feeds/packages/lang" \
-    "lang/golang" \
-    "lang/rust"
+    "lang/golang"
 
 # inject_feed "https://github.com/openwrt/luci.git" "feeds/luci/modules" \
 #     "modules/luci-mod-dashboard"

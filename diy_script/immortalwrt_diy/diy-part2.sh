@@ -80,8 +80,7 @@ inject_feed() {
 
 # 1. 注入基础依赖包
 inject_feed "https://github.com/openwrt/packages.git" "feeds/packages/lang" \
-    "lang/golang" \
-    "lang/rust"
+    "lang/golang"
 
 # ssrp需要的依赖包
 inject_feed "https://github.com/coolsnowwolf/packages.git" "feeds/packages/net" \
