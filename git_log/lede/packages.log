@@ -1,25 +1,17 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/4b544593f6a21f09b6343dc3585506a02ff34772...20d498af7f522de39ef361e67411b53710742b44)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/20d498af7f522de39ef361e67411b53710742b44...8d4b14a1381df8cb2b1abe2189482650d98df3c1)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-20d498af|coolsnowwolf|Wed Dec 16 18:45:33 2026 +0800|mihomo, xray-core: sync LoongArch64 packaging fix from helloworld
-cba7036b|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|librespeed-common: import OpenWrt package for LuCI integration
-b583176d|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|weechat: import OpenWrt package for LuCI integration
-befbfc71|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|shunt: import OpenWrt package for LuCI integration
-4aec8aec|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|bird-babel-collector: import OpenWrt package for LuCI integration
-1db4216e|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|ustreamer: import OpenWrt package for LuCI integration
-2e747a05|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|tailscale: update to 1.106.5 and default to nftables
-8c2a2b88|coolsnowwolf|Wed Dec 16 02:00:21 2026 +0800|openvpn: limit the BSP patch sets and release bumps to AN7581 Linux 5.4
-920031ff|coolsnowwolf|Wed Dec 16 01:55:26 2026 +0800|ovpn-dco: connect AN7581 AES-GCM peers to the PPE virtual port
-c8b1f69a|coolsnowwolf|Wed Dec 16 01:55:26 2026 +0800|openvpn: wake DCO for deferred key promotion
-e8415a24|coolsnowwolf|Tue Dec 15 12:01:24 2026 +0800|openvpn: report DCO support for built-in ovpn drivers
-1f8bb571|coolsnowwolf|Tue Dec 15 12:01:24 2026 +0800|openvpn: select the in-tree ovpn driver on newer kernels
-780a8fbf|coolsnowwolf|Mon Dec 14 21:58:01 2026 +0800|fttr: guard the Airoha PPE dependency and select rpcd for ZTE mesh
-ecb5e917|coolsnowwolf|Mon Dec 14 01:20:38 2026 +0800|luci-app-fttr-setup: link sub-router IP addresses to their HTTP UI
-0e16365f|coolsnowwolf|Mon Dec 14 01:20:38 2026 +0800|fttr-zte-mesh: recover stalled G1612 bridges on HM2004-DU
-
-
+8d4b14a1|github-actions[bot]|Mon Dec 21 09:12:17 2026 +0000|ci: sync upstream packages
+aee39188|coolsnowwolf|Sun Dec 20 00:43:37 2026 +0800|strongswan: scan for the Airoha ESP offload module before depending on it
+96f77011|coolsnowwolf|Fri Dec 18 16:50:28 2026 +0800|ksmbd-tools: rebuild when the kernel module dependency changes
+8ebf4339|github-actions[bot]|Fri Dec 18 08:29:41 2026 +0000|ci: sync upstream packages
+18e366cb|coolsnowwolf|Fri Dec 18 15:55:47 2026 +0800|i2c-tools: only build selected SMBus bindings and handle rebuilds
+deaa5b40|coolsnowwolf|Fri Dec 18 14:26:22 2026 +0800|airoha-pon-frontends: enable AN7583 and parse HG5580A UX3363 calibration
+cf59974f|coolsnowwolf|Thu Dec 17 21:02:27 2026 +0800|uugamebooster: use H3C NX30Pro v14.14.4 on aarch64
+a05dc0e0|coolsnowwolf|Wed Dec 16 23:43:35 2026 +0800|strongswan: support the swanctl UCI schema and explicit configuration migration
+5a8d18ba|coolsnowwolf|Wed Dec 16 23:41:26 2026 +0800|strongswan: select the AN7581 IPsec client and ESP dependencies
 </details>

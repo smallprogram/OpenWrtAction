@@ -1,10 +1,10 @@
 <details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/21737c8705fee0f8deaf95acc024fce5038b68cd...aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d...c64fa3fe4454989e709855d18fd2a4392351fdf5)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-aa4d4d7|David Mandy|Wed Dec 16 13:28:44 2026 +0800|hysteria: update to 2.14.1 (#798)
-c3dc849|David Mandy|Sun Dec 13 22:28:41 2026 +0800|smartdns-webui: update to aff2643 (#797)
+c64fa3f|David Mandy|Mon Dec 21 17:36:44 2026 +0800|Ensure compatibility with upstream Rust settings. Incorporate changes from the official upstream repository: https://github.com/openwrt/packages/commit/3a9f8b5d422b2f1f9913b1f4411b22cb9fd12cb4 Signed-off-by: David Mandy <smallprogramzhusir@gmail.com>
+bebbcc2|David Mandy|Fri Dec 18 23:00:03 2026 +0800|sing-box: update to 1.14.10 (#799)
 </details>

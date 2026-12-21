@@ -1,18 +1,16 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/799bda6099787b38b7978e959b98128ef2695978...ffe4bee6b55c9b020f9b6180b74b14414a9899d7)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/ffe4bee6b55c9b020f9b6180b74b14414a9899d7...ed2cd8f461e1b120384430ebd9b7d6f10979b5fc)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-ffe4bee6|lwbwrt|Wed Dec 16 20:00:56 2026 +0800|luci: optimize batch node deletion and socks configuration removal
-907646b8|lwbwrt|Wed Dec 16 00:27:34 2026 +0800|luci: Refresh lan sets when LAN CIDRs change
-0b112136|lwbwrt|Tue Dec 15 22:48:49 2026 +0800|luci: Reuse parseURL for subscription links
-e4b4564e|lwbwrt|Sun Dec 13 23:21:47 2026 +0800|luci: bump 26.12.13
-4d5088a2|lwbwrt|Sun Dec 13 23:15:25 2026 +0800|luci: mux is compatible with older versions of xray
-44d7e44f|lwbwrt|Sun Dec 13 22:45:12 2026 +0800|luci: add proxy mode presets to global and ACL settings
-aa423a89|lwbwrt|Sun Dec 13 18:11:28 2026 +0800|luci: Fix node list Save & Apply feedback
-9b67d242|lwbwrt|Sun Dec 13 17:46:21 2026 +0800|luci: add QUIC sniff fallback rule in sing-box
-743a3666|wybb|Sat Dec 12 17:50:35 2026 +0800|luci: Improve DNS dynamic nftset update performance (#4530)
-4c8de81e|lwb1978|Fri Dec 11 23:04:10 2026 +0800|luci: add maxRTT to Xray leastLoad balancer
+ed2cd8f4|lwbwrt|Mon Dec 21 19:53:34 2026 +0800|luci: respect theme layout for component update rows
+a84a571f|YourLi|Sun Dec 20 23:39:16 2026 +0800|luci: fix node selector responsive width collapse and multivalue height overflow
+14260baa|lwbwrt|Sat Dec 19 23:57:25 2026 +0800|luci: add shunt node tips to FAQ
+e8429cab|lwbwrt|Sat Dec 19 15:31:02 2026 +0800|luci: adjust DNS handling when using shunt nodes
+311ca339|YourLi|Fri Dec 18 20:47:42 2026 +0800|luci: pin dropdown search bar and scope scrollbar to node list
+3eb36ed7|Terry Tang|Thu Dec 17 21:16:31 2026 +0800|luci: add XUDP policy for multiplex in Xray (#4538)
+397fd538|lwbwrt|Thu Dec 17 18:48:52 2026 +0800|luci: optimize
+bb0a007a|lwbwrt|Wed Dec 16 23:45:10 2026 +0800|luci: show PassWall resource usage on homepage
 </details>

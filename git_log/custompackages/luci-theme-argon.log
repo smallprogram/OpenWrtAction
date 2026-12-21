@@ -1,15 +1,16 @@
 <details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/18aebbe2a76f1047a8fd5d1ff26bf7c0e7eb834d...0968f7ab22571b45ab28b3950b566740dc303062)  
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/0968f7ab22571b45ab28b3950b566740dc303062...1573ce14868617ae678427ebf08f9d6a3c231bc3)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-0968f7a|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(connections): keep the scroll position during table refreshes
-0426835|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(login): restore the regular hostname weight and color
-e321802|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(forms): distinguish disabled fields and placeholder hints
-a21343e|jerrykuku|Mon Dec 14 08:58:57 2026 +0000|fix(theme): show hyphens in hostnames
-f93808a|github-actions[bot]|Mon Dec 14 15:28:50 2026 +0800|docs: sync release notes for v3.2.2
-435760b|jerrykuku|Mon Dec 14 07:01:58 2026 +0000|release: v3.2.2
-53cee83|jerrykuku|Mon Dec 14 06:50:15 2026 +0000|fix(overview): keep NSS readings visible on narrow screens
+1573ce1|jerrykuku|Mon Dec 21 09:31:26 2026 +0000|fix(cache): include LuCI package updates in module and translation versions
+326d348|jerrykuku|Mon Dec 21 09:27:16 2026 +0000|fix(firewall): use readable labels on custom zone badges
+6ca12b3|jerrykuku|Mon Dec 21 09:26:41 2026 +0000|fix(interfaces): keep labels dark on custom zone backgrounds
+0ab0932|jerrykuku|Mon Dec 21 09:20:42 2026 +0000|fix(sidebar): fit long hostnames to the available width
+06f2fb6|jerrykuku|Mon Dec 21 09:01:00 2026 +0000|fix(updates): support BusyBox flock when checking for updates
+c2fed14|jerrykuku|Mon Dec 21 08:53:02 2026 +0000|feat(theme): add proportional corner radius presets with live preview
+151be71|jerrykuku|Mon Dec 21 08:36:03 2026 +0000|fix(theme): preserve the selected accent color behind white text
+527946f|jerrykuku|Mon Dec 21 08:30:49 2026 +0000|fix(login): use regular text and the theme color for light mode hostnames
 </details>

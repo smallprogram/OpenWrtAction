@@ -1,25 +1,25 @@
 <details> <summary> <b>openwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/ebdd32233083eec876ee2d7a48e1839aee5ef426...9cb3f1e6711f77fae2e28d17058b18d99a7e2791)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/9cb3f1e6711f77fae2e28d17058b18d99a7e2791...28b2ec11ef18b9db015c31c58c1f1b9693b3ed73)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-9cb3f1e671|Nora Schiffer|Fri Nov 20 18:32:20 2026 +0100|build: do not ignore apk del errors
-784dbe9ffa|Nora Schiffer|Fri Nov 20 18:00:01 2026 +0100|build: do not attempt to `apk del` unknown packages
-23a6749c40|Nora Schiffer|Fri Nov 20 17:56:50 2026 +0100|build: move --no-scripts argument out of apk_target definition
-68790b7291|Shiji Yang|Sun Nov 1 10:20:41 2026 +0800|kernel: net: bridge: fix ARP proxy MAC comparison
-e09f8599f5|Steve Meek|Tue Oct 13 17:35:03 2026 +0100|umbim: register the network's DNS servers as peer DNS
-5ecb032727|Grische|Mon Oct 5 13:59:48 2026 +0200|build: skip Linksys factory image padding without PAGESIZE
-079aad3708|Martin Schiller|Tue Dec 15 12:59:05 2026 +0100|kernel: bump 6.12 to 6.12.122
-d16ede2d5b|Rafal Boni|Sun Aug 16 17:53:38 2026 -0400|ipq806x: mr52: mux bit-banged mdio pins to gpio function
-f25da4e2f1|Yalei Zang|Thu Dec 10 17:18:46 2026 +0800|airoha: use Airoha I2C compatible for AN7581 and AN7583
-ea3b040bd7|Christian Marangi|Wed Dec 9 22:07:42 2026 +0100|airoha: backport i2c patch merged upstream
-2fa1fee6cd|Hauke Mehrtens|Wed Dec 16 03:01:18 2026 +0100|Revert "build: add additional apk tags"
-7f9fa5fa0f|Hauke Mehrtens|Wed Dec 16 02:28:26 2026 +0100|ustream-ssl: cherry pick security fixes
-b0bd558202|Hauke Mehrtens|Wed Dec 16 02:04:00 2026 +0100|libiwinfo: update to Git HEAD (2026-12-16)
-c59a4adf9b|Aleksander Jan Bajkowski|Wed Dec 9 00:15:39 2026 +0100|libiwinfo: update to Git HEAD (2026-12-08)
-c75a580f4d|Hauke Mehrtens|Tue Dec 15 02:06:26 2026 +0100|nat46: update to Git HEAD (2026-12-14)
+28b2ec11ef|Hauke Mehrtens|Sat Dec 19 19:15:39 2026 +0100|OpenWrt v25.12.7: revert to branch defaults
+9b2171e9c4|Hauke Mehrtens|Sat Dec 19 19:15:37 2026 +0100|OpenWrt v25.12.7: adjust config defaults
+be3d18fc70|Hauke Mehrtens|Sat Dec 19 00:14:02 2026 +0100|hostapd: prune associations only after authorization again
+9f21875447|Hauke Mehrtens|Sat Dec 19 00:24:09 2026 +0100|mt76: mt7915: take other entries of a station out of the RX search
+5e9772e8dd|JinGen Lim|Thu Dec 17 21:46:51 2026 +0800|ipq806x: fap-421e: fix rgmii2 pinmux
+413295af27|Rosen Penev|Sun Sep 27 20:27:17 2026 -0700|ipq806x: fix Fortinet FAP-421E LAN1 not transmitting
+b5d9aadbde|Ronald Ouyang|Tue Nov 3 17:08:21 2026 -0800|wifi-scripts: fix: proxy ARP is incorrectly applied for WDS clients
+6f0284357a|Yalei Zang|Fri Oct 9 21:57:16 2026 +0800|airoha: introduce device tree overlay support for AN7583
+eb31bdcf06|Yalei Zang|Mon Sep 21 21:55:14 2026 +0800|airoha: introduce device tree overlay support for AN7581
+e91f4cd34a|Yalei Zang|Fri Sep 18 16:26:30 2026 +0800|airoha: enable device tree overlay support
+35a8ebccf4|Yalei Zang|Tue Aug 25 16:01:27 2026 +0800|uboot-airoha: enable OF_LIBFDT_OVERLAY support
+bfcd088626|Daniel Schwierzeck|Tue Jun 2 13:59:56 2026 +0200|airoha: add pinctrl fixes for AN7581 and AN7583
+d7f09e232a|Daniel Schwierzeck|Tue Jun 30 14:56:16 2026 +0200|airoha: an7583: remove SFP nodes from SoC DTSI
+5463fa301f|Daniel Schwierzeck|Tue Jul 7 17:35:17 2026 +0200|airoha: an7581: add airoha,chip-scu phandle to scuclk node
+3ba033d351|Vitaliy Sochnev|Sun Sep 20 21:17:45 2026 +0300|airoha: an7583: add TRNG node to the SoC dtsi
 
 
 </details>

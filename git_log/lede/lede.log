@@ -1,25 +1,25 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/4c99a1b508c75ce41237f5826bc4a7f43b583b07...a8bf70a491e0287da513a1c787e6659b3dd479fd)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/a8bf70a491e0287da513a1c787e6659b3dd479fd...a5ab9ccd3c01114400e35e2027885c84d05d96f8)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a8bf70a49|coolsnowwolf|Wed Dec 16 21:02:00 2026 +0800|scripts: support a boot script in QSDK factory FIT images
-c41a60376|coolsnowwolf|Wed Dec 16 21:01:56 2026 +0800|qualcommbe: optimize IPQ53xx kernels for size by default
-8d7cf3205|coolsnowwolf|Wed Dec 16 20:20:11 2026 +0800|mediatek: use the UBI SPI-NAND preloader for BPi-R3
-3c7e97567|coolsnowwolf|Wed Dec 16 19:46:51 2026 +0800|ci: fit the IPQ95xx RDP433 image into its firmware partition
-200d2d81c|coolsnowwolf|Wed Dec 16 19:42:48 2026 +0800|ipq806x: enforce VR2600v image size and fit the UniFi AC HD firmware
-dd882ec9c|coolsnowwolf|Wed Dec 16 19:25:21 2026 +0800|ramips: fit MT7621 CI firmware and reject incomplete sysupgrade images
-f83a311e0|coolsnowwolf|Wed Dec 16 19:07:16 2026 +0800|ipq40xx: keep CI images within flash limits and skip oversized profiles
-97cb75234|coolsnowwolf|Wed Dec 16 18:59:27 2026 +0800|bcm53xx: provide NU801 and enable the K3 display in multi-profile builds
-947734db1|coolsnowwolf|Wed Dec 16 18:58:36 2026 +0800|qualcommax: fix RAX120v2 fan module and disable oversized RT-AX89X profile
-af14c9777|tianzhisun|Wed Dec 16 18:52:56 2026 +0800|qca-nss-ecm: register ucitrack reloads and honor LuCI disabled mode (#14347)
-da88fbffd|tianzhisun|Wed Dec 16 18:52:28 2026 +0800|qualcommax: ipq807x: allow QCA8081 reset recovery on Aliyun AP8220 (#14346)
-4f5c5e466|coolsnowwolf|Wed Dec 16 18:51:36 2026 +0800|ipq806x: restore the Aruba AP-32x image build inputs
-d0b1cca30|coolsnowwolf|Wed Dec 16 18:51:31 2026 +0800|mvebu: package yafut for MikroTik RB5009 profiles
-400c8363d|coolsnowwolf|Wed Dec 16 18:51:24 2026 +0800|utils: add the Bluetooth UART service for IPQ95xx
-8b5488a6b|coolsnowwolf|Wed Dec 16 18:51:18 2026 +0800|uboot-envtools: build dumpimage when selected by a device
+a5ab9ccd3|coolsnowwolf|Mon Dec 21 15:19:31 2026 +0800|ci: cache ZTE host tools and toolchain before firmware compilation
+6638be68d|coolsnowwolf|Mon Dec 21 15:19:31 2026 +0800|zte: enable the LuCI firmware slot manager and translations for SR7420
+860d93edf|binge8|Mon Dec 21 12:36:55 2026 +0800|kernel: fix kmod-lib-xor packaging for xor-neon-arm64.ko (#14370)
+ecbe30a4b|coolsnowwolf|Mon Dec 21 12:34:42 2026 +0800|zte: sync ZWRT board support, wireless offload and Mesh updates
+b42f68093|coolsnowwolf|Sun Dec 20 04:37:07 2026 +0800|ci: reuse toolchains after firmware-only target changes
+a16cb130c|coolsnowwolf|Sun Dec 20 03:15:35 2026 +0800|zte: fix NAND sysupgrade tar validation on SG350H and related boards
+5c4612066|coolsnowwolf|Sun Dec 20 01:28:04 2026 +0800|ci: check ZTE upgrade images against each device's image list
+c080abcc6|coolsnowwolf|Sun Dec 20 00:10:30 2026 +0800|Merge pull request #14359 from milkman-wang
+e88b1b318|coolsnowwolf|Sun Dec 20 00:06:38 2026 +0800|kernel: bump 7.3 to 7.3.10 and refresh execmem patch
+3c42601f8|coolsnowwolf|Sun Dec 20 00:06:38 2026 +0800|kernel: bump LTS releases to 6.1.196, 6.6.166, 6.12.123 and 6.18.69
+3e3c1b14e|coolsnowwolf|Sun Dec 20 00:02:18 2026 +0800|zte: fix G7615 XG-PON bring-up and sync ZWRT updates
+ac2557e29|milkman-wang|Sun Dec 20 00:15:44 2026 +0900|qca-nss-drv: avoid the NSS firmware short TX fragment copy
+8e941fa73|milkman-wang|Sun Dec 20 00:15:44 2026 +0900|qca-nss-dp: no hardware GSO for IPv6 with extension headers
+3ff819fe2|coolsnowwolf|Sat Dec 19 22:05:55 2026 +0800|ci: reuse host tools and cross toolchains from firmware releases
+56a7f8905|高|Sat Dec 19 21:19:32 2026 +0800|zte-iptv: use fw4 chain-pre directory instead of chain-prepend (#14356)
 
 
 </details>

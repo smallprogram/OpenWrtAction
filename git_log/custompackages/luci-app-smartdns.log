@@ -1,0 +1,11 @@
+<details> <summary> <b>luci-app-smartdns new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/pymumu/luci-app-smartdns/compare/8f0c70281189fbdc1cd102bc134c1f6cac3a4640...b98e23898f0d8b4432ae6a0a79e26ecc9b3ed555)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+b98e238|lwbwrt|Thu Dec 17 20:04:26 2026 +0800|bump 48.5
+aa95762|lwbwrt|Thu Dec 17 19:53:36 2026 +0800|luci: one page with tabs, status bar and an Open Web UI button
+83cf08b|lwbwrt|Thu Dec 17 19:17:59 2026 +0800|Remove hostname datatype for SNI name option
+</details>

@@ -1,25 +1,25 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/5ffdc33cb359454173975ce3934175ec475d14e3...8e2d11895f8150b89f28663ee7d10b80d1181210)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/8e2d11895f8150b89f28663ee7d10b80d1181210...358b2c2ce6050c67b1cf9f85653fd7fda0971a23)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-8e2d11895f|coolsnowwolf|Wed Dec 16 22:02:18 2026 +0800|luci-app-design-config: follow system appearance and default to ShadowsocksR
-2493878974|Florian Eckert|Tue Oct 27 13:26:38 2026 +0000|luci-base: add FileUploadList widget and form option
-b745077d20|github-actions[bot]|Wed Dec 16 13:29:13 2026 +0000|ci: sync upstream luci applications
-209d54d004|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-qos: retire duplicate view in favor of qos-legacy
-2642608c57|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-weechat: avoid recursive dependency on the virtual package
-4514429e8b|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-strongswan-swanctl: sync upstream and select strongSwan automatically
-9e9e5bbb22|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-tailscale-community: sync with OpenWrt master
-b30e376fd8|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-weechat: import from OpenWrt LuCI master
-93f4a514ec|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-ustreamer: import from OpenWrt LuCI master
-65403a5094|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-shunt: import from OpenWrt LuCI master
-c2212d1045|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-sfp-info: import from OpenWrt LuCI master
-2288590e2d|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-qosify: import from OpenWrt LuCI master
-2088816858|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-qos-legacy: import from OpenWrt LuCI master
-87bf9e30a0|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-librespeed: import from OpenWrt LuCI master
-98c6d025a1|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-bird-babel: import from OpenWrt LuCI master
+358b2c2ce6|github-actions[bot]|Mon Dec 21 08:55:57 2026 +0000|ci: sync upstream luci applications
+ccd0567bdc|coolsnowwolf|Mon Dec 21 13:13:24 2026 +0800|luci-mod-network: allow up to 65535 DNS cache entries
+d3dd8c45d1|coolsnowwolf|Sun Dec 20 21:49:10 2026 +0800|luci-app-ddns: show username for script-based providers
+7990ed5262|coolsnowwolf|Sun Dec 20 21:43:59 2026 +0800|luci-app-hqos: support per-client NSS and PPE shaping on IPQ60xx
+c6d8068ff3|coolsnowwolf|Sun Dec 20 18:05:46 2026 +0800|luci-theme-design: move mode switch before refresh and redraw system icon
+e46a7c6885|github-actions[bot]|Sun Dec 20 08:11:22 2026 +0000|ci: sync upstream luci applications
+6479f98f4d|sKyissKy|Sat Dec 19 22:21:54 2026 +0800|luci-theme-design: integrate settings and color mode switching (#437)
+267afb0547|StarField Xu|Sat Dec 19 22:21:11 2026 +0800|luci-mod-network, luci-mod-status: resolve Wi-Fi client details via MLD address (#438)
+6ddfe65047|github-actions[bot]|Sat Dec 19 07:55:37 2026 +0000|ci: sync upstream luci applications
+f0fb7d9ad7|coolsnowwolf|Sat Dec 19 01:03:08 2026 +0800|luci-proto-openvpnc: keep domain-specific DNS servers out of global resolution
+649c6cea87|coolsnowwolf|Fri Dec 18 23:02:12 2026 +0800|luci-mod-network: fix IPv4 suggestions for static DHCP leases
+461f33c950|github-actions[bot]|Fri Dec 18 08:16:34 2026 +0000|ci: sync upstream luci applications
+d03d151b59|coolsnowwolf|Fri Dec 18 10:36:20 2026 +0800|luci-base: detect hardware flow offload across ZX279133 boards and translate zone policies
+6db553d8db|coolsnowwolf|Fri Dec 18 10:21:57 2026 +0800|luci-base: show NPU and Flow counts on ZX279133 boards
+fccd0b163a|Fall Fall|Fri Dec 18 10:18:17 2026 +0800|luci-base: prevent concurrent uhttpd workers from sharing a ubus socket
 
 
 </details>

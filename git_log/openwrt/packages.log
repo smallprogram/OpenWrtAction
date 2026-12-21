@@ -1,25 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/9e2f5d8e57f12a79ca90cd40d38452047fcb4e40...5608f4d6ada6f431788e06d14422cd7956dc5ad0)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/5608f4d6ada6f431788e06d14422cd7956dc5ad0...f2ace2d129a2c762adc5cb21deae7f4130ba243e)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-5608f4d6a|Josef Schlehofer|Mon Dec 14 20:40:05 2026 +0200|weechat: update to 4.10.6
-bcb94f0fb|Petr Štetiar|Tue Dec 15 08:08:44 2026 +0100|expat: update to 2.11.0
-00a427cf0|Andreas Redmer|Mon Nov 30 19:28:35 2026 +0100|expat: update to 2.8.5
-1b5b465b8|TeleostNaCl Dai|Sat Dec 5 11:56:20 2026 +0800|mosquitto: fix mosquitto package hash
-4cda710dd|Hector Espert|Tue Jun 2 10:31:03 2026 +0200|boinc: fix can't open /proc/stat
-99130d78e|Hector Espert|Sat May 23 22:35:07 2026 +0200|boinc: resolve openwrt release
-e4d7f9592|Bram Schellen|Sun Nov 29 11:59:34 2026 +0000|dawn: update to 2026-11-28
-3c02a6184|Nick Hainke|Wed Nov 11 03:58:43 2026 +0100|dawn: update to 2026-11-11
-40286ea39|Hannu Nyman|Sat Dec 12 21:15:29 2026 +0200|collectd: update to 5.12.1
-e78589569|Mikhail Gusarov|Sun Nov 1 14:24:10 2026 +0100|collectd: fix plugin configuration filenames
-fec7885c9|Mikhail Gusarov|Sat Dec 12 21:13:50 2026 +0200|collect: add missing configuration options to collectd df plugin config
-9f3561e94|Jo-Philipp Wich|Wed Dec 9 18:12:56 2026 +0100|treewide: remove myself as maintainer
-f4a2ee327|George Sapkin|Fri Dec 11 18:13:31 2026 +0200|treewide: bump Go packages to be rebuilt
-b850de63f|George Sapkin|Fri Dec 11 17:52:00 2026 +0200|golang: add package README
-d33fa56ad|George Sapkin|Thu Dec 10 15:38:33 2026 +0200|golang: add package release bump script
+f2ace2d12|Alex Rybonka|Thu Dec 17 19:15:52 2026 +0100|cloudflared: update to 2026.12.2
+259093947|Tyrel M. McQueen|Fri Dec 11 23:10:02 2026 -0500|unbound: update to 1.26.3
+fa813daec|George Sapkin|Mon Dec 7 21:11:09 2026 +0200|adguardhome: bump to 1.0.2
+68f46d5b7|Hauke Mehrtens|Thu Dec 17 22:13:50 2026 +0100|usteer: update to Git HEAD (2026-12-16)
+eda9e3345|Jan Froch|Sun Jun 21 21:12:18 2026 +0200|usteer: update to Git HEAD (2026-05-19)
+5fb0cce29|Stan Grishin|Fri Dec 11 00:07:38 2026 +0000|pbr: update to 1.2.4-4
+754ff75de|Stan Grishin|Mon Nov 9 23:55:32 2026 +0000|pbr: update to 1.2.4-2
+acc6ba0d0|Michael Heimpold|Thu Dec 17 18:39:20 2026 +0100|php8: update to 8.4.29
+9d4dd541f|Ray Wang|Fri Dec 18 00:18:51 2026 +0800|hev-socks5-server: update to 2.15.0
+e3f8990d8|Josef Schlehofer|Thu Dec 10 22:59:58 2026 +0200|ddns-scripts: check lookup_host and dns_server in the LuCI helper
+f65e2d10a|Florian Eckert|Fri Dec 11 08:55:10 2026 +0000|ddns-scripts: validate registered IP before assignment
+1cd9b4ae7|Hannu Nyman|Fri Dec 18 08:21:53 2026 +0200|nano: update to 9.4
+6d50ddb64|Josef Schlehofer|Fri Dec 18 08:20:44 2026 +0200|nano: add missing CONFLICTS between variants
+7b97c3fcc|Hannu Nyman|Fri Dec 18 08:20:34 2026 +0200|nano: enable uci syntax highlighting by default
+868c80ad0|Florian Maurer|Wed Dec 9 13:35:36 2026 +0100|uradvd: add adv_link_mtu and pref64 UCI options
 
 
 </details>
