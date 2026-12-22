@@ -1,9 +1,0 @@
-<details> <summary> <b>packages new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/8d4b14a1381df8cb2b1abe2189482650d98df3c1...07641dc2c2b810b197d7949ad0b494b0f50dbcd2)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-07641dc2|coolsnowwolf|Tue Dec 22 03:46:09 2026 +0800|xray-core, mihomo: accelerate AES-GCM with the ZX279133 SEC engine
-</details>
