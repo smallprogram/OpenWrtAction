@@ -1,0 +1,9 @@
+<details> <summary> <b>openwrt-bandix-plus new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/timsaya/openwrt-bandix-plus/compare/fba9704300f2900451e00a1645e11b1f179204b8...9ca0ac2876b58722fd9db68bdcf518da85ece48f)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+9ca0ac2|David Mandy|Tue Dec 22 00:31:29 2026 +0800|Ensure compatibility with upstream Rust settings. Incorporate changes from the official upstream repository: openwrt/packages@3a9f8b5
+</details>

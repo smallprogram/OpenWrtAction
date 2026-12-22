@@ -1,17 +1,9 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/20d498af7f522de39ef361e67411b53710742b44...8d4b14a1381df8cb2b1abe2189482650d98df3c1)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/8d4b14a1381df8cb2b1abe2189482650d98df3c1...07641dc2c2b810b197d7949ad0b494b0f50dbcd2)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-8d4b14a1|github-actions[bot]|Mon Dec 21 09:12:17 2026 +0000|ci: sync upstream packages
-aee39188|coolsnowwolf|Sun Dec 20 00:43:37 2026 +0800|strongswan: scan for the Airoha ESP offload module before depending on it
-96f77011|coolsnowwolf|Fri Dec 18 16:50:28 2026 +0800|ksmbd-tools: rebuild when the kernel module dependency changes
-8ebf4339|github-actions[bot]|Fri Dec 18 08:29:41 2026 +0000|ci: sync upstream packages
-18e366cb|coolsnowwolf|Fri Dec 18 15:55:47 2026 +0800|i2c-tools: only build selected SMBus bindings and handle rebuilds
-deaa5b40|coolsnowwolf|Fri Dec 18 14:26:22 2026 +0800|airoha-pon-frontends: enable AN7583 and parse HG5580A UX3363 calibration
-cf59974f|coolsnowwolf|Thu Dec 17 21:02:27 2026 +0800|uugamebooster: use H3C NX30Pro v14.14.4 on aarch64
-a05dc0e0|coolsnowwolf|Wed Dec 16 23:43:35 2026 +0800|strongswan: support the swanctl UCI schema and explicit configuration migration
-5a8d18ba|coolsnowwolf|Wed Dec 16 23:41:26 2026 +0800|strongswan: select the AN7581 IPsec client and ESP dependencies
+07641dc2|coolsnowwolf|Tue Dec 22 03:46:09 2026 +0800|xray-core, mihomo: accelerate AES-GCM with the ZX279133 SEC engine
 </details>

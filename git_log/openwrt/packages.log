@@ -1,25 +1,11 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/5608f4d6ada6f431788e06d14422cd7956dc5ad0...f2ace2d129a2c762adc5cb21deae7f4130ba243e)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/f2ace2d129a2c762adc5cb21deae7f4130ba243e...3f99037d1a0bccb30adcf0e134bacd91b73c8f0d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-f2ace2d12|Alex Rybonka|Thu Dec 17 19:15:52 2026 +0100|cloudflared: update to 2026.12.2
-259093947|Tyrel M. McQueen|Fri Dec 11 23:10:02 2026 -0500|unbound: update to 1.26.3
-fa813daec|George Sapkin|Mon Dec 7 21:11:09 2026 +0200|adguardhome: bump to 1.0.2
-68f46d5b7|Hauke Mehrtens|Thu Dec 17 22:13:50 2026 +0100|usteer: update to Git HEAD (2026-12-16)
-eda9e3345|Jan Froch|Sun Jun 21 21:12:18 2026 +0200|usteer: update to Git HEAD (2026-05-19)
-5fb0cce29|Stan Grishin|Fri Dec 11 00:07:38 2026 +0000|pbr: update to 1.2.4-4
-754ff75de|Stan Grishin|Mon Nov 9 23:55:32 2026 +0000|pbr: update to 1.2.4-2
-acc6ba0d0|Michael Heimpold|Thu Dec 17 18:39:20 2026 +0100|php8: update to 8.4.29
-9d4dd541f|Ray Wang|Fri Dec 18 00:18:51 2026 +0800|hev-socks5-server: update to 2.15.0
-e3f8990d8|Josef Schlehofer|Thu Dec 10 22:59:58 2026 +0200|ddns-scripts: check lookup_host and dns_server in the LuCI helper
-f65e2d10a|Florian Eckert|Fri Dec 11 08:55:10 2026 +0000|ddns-scripts: validate registered IP before assignment
-1cd9b4ae7|Hannu Nyman|Fri Dec 18 08:21:53 2026 +0200|nano: update to 9.4
-6d50ddb64|Josef Schlehofer|Fri Dec 18 08:20:44 2026 +0200|nano: add missing CONFLICTS between variants
-7b97c3fcc|Hannu Nyman|Fri Dec 18 08:20:34 2026 +0200|nano: enable uci syntax highlighting by default
-868c80ad0|Florian Maurer|Wed Dec 9 13:35:36 2026 +0100|uradvd: add adv_link_mtu and pref64 UCI options
-
-
+3f99037d1|John Audia|Mon Dec 21 12:16:16 2026 +0000|snort3: fix manual mode startup in init script
+a7efdd458|John Audia|Tue Dec 8 06:14:56 2026 -0500|snort3: update to 3.13.3.0
+ffc41f75e|Josef Schlehofer|Mon Dec 21 11:15:41 2026 +0100|dbus: create /etc/dbus-1/system.d
 </details>

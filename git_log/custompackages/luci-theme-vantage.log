@@ -1,25 +1,10 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/5d1c3fe18518de4db8fa5ddbfd7d7d217ff09067...11453959917cfeff98972171352b6e59e8f43d18)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/11453959917cfeff98972171352b6e59e8f43d18...bc6492367e510845c7c5278069b066e361eb7038)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-1145395|anothaDev|Mon Dec 21 12:24:02 2026 +0200|Reduce dashboard polling with Low-power router enabled (#331)
-0f4d0be|anothaDev|Mon Dec 21 12:15:17 2026 +0200|Clear stale dashboard traffic rates after counter resets (#330)
-df4d577|anothaDev|Mon Dec 21 10:08:45 2026 +0200|Align PassWall component update buttons with LuCI form fields (#336)
-1505b11|colornone|Mon Dec 21 15:54:47 2026 +0800|Check all apk sources before upgrading Vantage packages (#333)
-94995f0|anothaDev|Sun Dec 20 12:24:03 2026 +0200|Pin the Vantage 1.4.1 package checksums (#329)
-9cb645c|anothaDev|Sun Dec 20 12:07:56 2026 +0200|Prepare Vantage 1.4.1 (#328)
-bebdb03|anothaDev|Sun Dec 20 11:51:32 2026 +0200|Add an interactive Vantage demo and installer to GitHub Pages (#327)
-7d83d8d|Eldhose|Sun Dec 20 12:33:15 2026 +0530|Customize: choose which provider tiles show (#315)
-f216235|anothaDev|Sat Dec 19 18:16:59 2026 +0200|Avoid lockout advice on a masquerading management LAN (#322)
-b7ce8aa|anothaDev|Sat Dec 19 18:08:06 2026 +0200|Guide contributors from a reproducible report to a focused PR (#323)
-d29cb4c|anothaDev|Sat Dec 19 17:58:40 2026 +0200|Resolve PR impact base from the merge commit first parent (#326)
-5b12143|dependabot[bot]|Sat Dec 19 17:47:33 2026 +0200|Bump the github-actions group with 5 updates (#325)
-1b333c8|anothaDev|Sat Dec 19 14:04:10 2026 +0200|Show PR impact and group weekly GitHub Actions updates (#324)
-396fd5f|anothaDev|Sat Dec 19 00:07:13 2026 +0200|Pin both SDK builds for Vantage 1.4.0 (#317)
-4500c4a|anothaDev|Fri Dec 18 23:54:59 2026 +0200|Prepare Vantage 1.4.0 for both supported OpenWrt releases (#316)
-
-
+bc64923|RChefo|Tue Dec 22 08:15:35 2026 +0200|Explain client icons and demo tiles in dashboard troubleshooting (#340)
+a0fadf6|Freddy Lin|Tue Dec 22 14:03:39 2026 +0800|Add Traditional Chinese translations for all six packages (#338)
 </details>

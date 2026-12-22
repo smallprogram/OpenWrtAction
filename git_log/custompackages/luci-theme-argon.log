@@ -1,16 +1,10 @@
 <details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/0968f7ab22571b45ab28b3950b566740dc303062...1573ce14868617ae678427ebf08f9d6a3c231bc3)  
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/1573ce14868617ae678427ebf08f9d6a3c231bc3...4aa87c5ca628822924b5ad5764cc490f131a38e3)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-1573ce1|jerrykuku|Mon Dec 21 09:31:26 2026 +0000|fix(cache): include LuCI package updates in module and translation versions
-326d348|jerrykuku|Mon Dec 21 09:27:16 2026 +0000|fix(firewall): use readable labels on custom zone badges
-6ca12b3|jerrykuku|Mon Dec 21 09:26:41 2026 +0000|fix(interfaces): keep labels dark on custom zone backgrounds
-0ab0932|jerrykuku|Mon Dec 21 09:20:42 2026 +0000|fix(sidebar): fit long hostnames to the available width
-06f2fb6|jerrykuku|Mon Dec 21 09:01:00 2026 +0000|fix(updates): support BusyBox flock when checking for updates
-c2fed14|jerrykuku|Mon Dec 21 08:53:02 2026 +0000|feat(theme): add proportional corner radius presets with live preview
-151be71|jerrykuku|Mon Dec 21 08:36:03 2026 +0000|fix(theme): preserve the selected accent color behind white text
-527946f|jerrykuku|Mon Dec 21 08:30:49 2026 +0000|fix(login): use regular text and the theme color for light mode hostnames
+4aa87c5|jerrykuku|Tue Dec 22 07:11:59 2026 +0000|fix(theme): prevent mobile browsers from auto-darkening light mode
+9535430|jerrykuku|Tue Dec 22 07:11:59 2026 +0000|test(updates): isolate JSON namespaces across concurrent RPC shells
 </details>

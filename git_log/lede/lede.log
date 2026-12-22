@@ -1,25 +1,14 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/a8bf70a491e0287da513a1c787e6659b3dd479fd...a5ab9ccd3c01114400e35e2027885c84d05d96f8)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/a5ab9ccd3c01114400e35e2027885c84d05d96f8...1033b6a907a3847f8b5c7f6327b9b68e73f16ccc)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a5ab9ccd3|coolsnowwolf|Mon Dec 21 15:19:31 2026 +0800|ci: cache ZTE host tools and toolchain before firmware compilation
-6638be68d|coolsnowwolf|Mon Dec 21 15:19:31 2026 +0800|zte: enable the LuCI firmware slot manager and translations for SR7420
-860d93edf|binge8|Mon Dec 21 12:36:55 2026 +0800|kernel: fix kmod-lib-xor packaging for xor-neon-arm64.ko (#14370)
-ecbe30a4b|coolsnowwolf|Mon Dec 21 12:34:42 2026 +0800|zte: sync ZWRT board support, wireless offload and Mesh updates
-b42f68093|coolsnowwolf|Sun Dec 20 04:37:07 2026 +0800|ci: reuse toolchains after firmware-only target changes
-a16cb130c|coolsnowwolf|Sun Dec 20 03:15:35 2026 +0800|zte: fix NAND sysupgrade tar validation on SG350H and related boards
-5c4612066|coolsnowwolf|Sun Dec 20 01:28:04 2026 +0800|ci: check ZTE upgrade images against each device's image list
-c080abcc6|coolsnowwolf|Sun Dec 20 00:10:30 2026 +0800|Merge pull request #14359 from milkman-wang
-e88b1b318|coolsnowwolf|Sun Dec 20 00:06:38 2026 +0800|kernel: bump 7.3 to 7.3.10 and refresh execmem patch
-3c42601f8|coolsnowwolf|Sun Dec 20 00:06:38 2026 +0800|kernel: bump LTS releases to 6.1.196, 6.6.166, 6.12.123 and 6.18.69
-3e3c1b14e|coolsnowwolf|Sun Dec 20 00:02:18 2026 +0800|zte: fix G7615 XG-PON bring-up and sync ZWRT updates
-ac2557e29|milkman-wang|Sun Dec 20 00:15:44 2026 +0900|qca-nss-drv: avoid the NSS firmware short TX fragment copy
-8e941fa73|milkman-wang|Sun Dec 20 00:15:44 2026 +0900|qca-nss-dp: no hardware GSO for IPv6 with extension headers
-3ff819fe2|coolsnowwolf|Sat Dec 19 22:05:55 2026 +0800|ci: reuse host tools and cross toolchains from firmware releases
-56a7f8905|高|Sat Dec 19 21:19:32 2026 +0800|zte-iptv: use fw4 chain-pre directory instead of chain-prepend (#14356)
-
-
+1033b6a90|coolsnowwolf|Tue Dec 22 14:23:08 2026 +0800|target/toolchain: fix sysroot and library search paths after relocation
+5b6d625f6|coolsnowwolf|Tue Dec 22 14:23:08 2026 +0800|toolchain/gcc: add optional GCC 17 snapshot support
+b3186c514|coolsnowwolf|Tue Dec 22 11:31:14 2026 +0800|zte: sync ZWRT board, PON, flowtable and ZMesh updates
+0c5396477|tianzhisun|Tue Dec 22 11:12:31 2026 +0800|qca-nss-ecm: fix Linux 6.18 TCP conntrack sync, fw4 defaults and configurable accel delay (#14373)
+b02d60317|coolsnowwolf|Tue Dec 22 11:11:34 2026 +0800|OpenWrt v25.12.7: adjust config defaults
+3d67ffbd4|coolsnowwolf|Tue Dec 22 11:10:21 2026 +0800|uhttpd: update to 2026-11-05 to fix security issues
 </details>
