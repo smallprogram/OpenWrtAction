@@ -1,0 +1,25 @@
+<details> <summary> <b>packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/3f99037d1a0bccb30adcf0e134bacd91b73c8f0d...a0cb4f45d9500ed4238602aa0c1fa60895a3314a)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+a0cb4f45d|Aaron Curley|Fri Nov 6 17:22:26 2026 -0600|udp-broadcast-relay-redux: update to multi-target version
+7209d9135|Aaron Curley|Sun Aug 9 17:04:38 2026 -0400|udp-broadcast-relay-redux: init file improvements
+458cbd440|Aaron Curley|Mon Jul 27 18:25:34 2026 -0500|udp-broadcast-relay-redux: whitespace in .init & .config file
+9bc37b9ab|Aaron Curley|Sun Jul 26 19:33:16 2026 -0500|udp-broadcast-relay-redux: modernize Makefile. Add test-version.sh
+c9474a562|Aaron Curley|Sun Jul 26 18:55:42 2026 -0500|udp-broadcast-relay-redux: switch package to new fork location
+0a395cc67|Aaron Curley|Sun Jul 26 19:05:20 2026 -0500|udp-broadcast-relay-redux: rename package directory to remove -openwrt suffix
+809d8dc0c|Aaron Curley|Sun Jul 26 18:48:31 2026 -0500|udp-broadcast-relay-redux: revert "udp-broadcast-relay-redux: remove package"
+a055019cd|Josef Schlehofer|Sun Sep 27 21:46:12 2026 +0200|strongswan: add patches for 11 security issues
+0af679c76|Dmitry Polyakov|Fri Dec 4 20:08:51 2026 +0300|python-ble2mqtt: add missing python3-codecs dependency
+da48713a9|Alexandru Ardelean|Mon Apr 13 08:17:57 2026 +0000|python-ble2mqtt: update to 0.2.5; add test.sh
+b89856534|Chaowei Han|Sun Oct 25 17:38:53 2026 +0800|tailscale: add ts_omit_flashappliance build tag
+5f2680492|Robert Foss|Tue Nov 10 22:55:50 2026 +0100|bird-babel-collector: add new package
+920d56771|Daniel Golle|Wed Dec 9 22:14:52 2026 +0000|exim: update to 4.100.3
+36e6781c3|George Sapkin|Tue Dec 22 10:59:37 2026 +0200|yt-dlp: bump to 2026.12.12
+5f9a4957b|George Sapkin|Tue Dec 8 21:04:11 2026 +0200|yt-dlp: bump to 2026.12.06
+
+
+</details>

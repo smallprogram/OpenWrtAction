@@ -1,0 +1,25 @@
+<details> <summary> <b>packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/packages/compare/8d87bed9f6714dfdafe807aedf63f0a35e36b8cc...d9d90fbce5d96da98e82d631cdc9601fca70882b)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+d9d90fbce|Saxon Sun|Fri Nov 27 21:06:42 2026 +0800|rtp2httpd: update to 3.17.2
+61cdb9f00|Tianling Shen|Wed Dec 23 18:04:52 2026 +0800|Merge Official Source
+36e6781c3|George Sapkin|Tue Dec 22 10:59:37 2026 +0200|yt-dlp: bump to 2026.12.12
+5f9a4957b|George Sapkin|Tue Dec 8 21:04:11 2026 +0200|yt-dlp: bump to 2026.12.06
+d2cc17f6b|George Sapkin|Tue Dec 8 20:53:11 2026 +0200|syncthing: bump to 2.2.0
+c80383fc8|George Sapkin|Tue Dec 22 09:58:05 2026 +0200|adguardhome: bump to 1.0.3
+c52abe1fe|George Sapkin|Sun Dec 20 14:18:28 2026 +0200|adguardhome: restart on upgrade
+d2a1c680c|George Sapkin|Sun Dec 20 13:50:14 2026 +0200|adguardhome: add ujail guard
+30ab94ce0|Alexandru Ardelean|Fri Oct 23 18:01:04 2026 +0300|ovpn-dco: do not use the QCE crypto engine
+a6da00ff4|Josef Schlehofer|Tue Dec 1 13:18:18 2026 +0100|librespeed-common: cut a history reply that ubus cannot carry
+f6d757817|Josef Schlehofer|Tue Dec 1 13:18:18 2026 +0100|librespeed-common: free the lock before the server list is fetched
+6000ea140|Josef Schlehofer|Mon Nov 16 22:29:35 2026 +0100|librespeed-common: hold the lock before start answers
+c31c07115|Daniel F. Dickinson|Sun Dec 6 01:00:22 2026 -0500|radicale3: bump to version v3.9.3 (major review,security)
+0280e2599|Daniel F. Dickinson|Sun Dec 6 00:51:03 2026 -0500|passlib: update for takeover by libpass
+0318d3f6d|Daniel F. Dickinson|Sun Nov 29 23:21:32 2026 -0500|radicale3: bump to 3.9.2
+
+
+</details>

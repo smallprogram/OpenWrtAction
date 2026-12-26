@@ -1,0 +1,23 @@
+<details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/1a3ce4c003cbd1d1aa4234e98e22d79beb8cab09...4458257edd9a5a2c9dd6b2997d1dccd171aa240e)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+4458257e|lwbwrt|Sat Dec 26 22:01:36 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
+e32f9c43|lwbwrt|Sat Dec 26 16:27:54 2026 +0800|luci: bump 26.12.26
+aca51fff|lwbwrt|Sat Dec 26 16:22:29 2026 +0800|luci: enable node IP bypass when iptables-mod-extra is missing
+bb5fc7c8|lwbwrt|Fri Dec 25 17:39:15 2026 +0800|luci: create missing nftables base chains when the table already exists
+6c8171cc|lwbwrt|Fri Dec 25 16:10:21 2026 +0800|luci: fix node URL tests when the service is stopped
+8eaf5554|lwbwrt|Fri Dec 25 15:55:24 2026 +0800|luci: simplify transparent proxy detection
+587c2a0b|Flynn|Fri Dec 25 13:01:42 2026 +0800|luci: use flat settings for the DNS SOCKS outbound (Xray 26.12.22+) (#4542)
+c6f8a8a3|lwbwrt|Fri Dec 25 00:23:22 2026 +0800|luci: query installed APK version offline and load app version asynchronously
+107cfc6f|lwbwrt|Thu Dec 24 23:03:31 2026 +0800|luci: make node IP bypass optional
+67d03eb0|lwbwrt|Thu Dec 24 20:37:19 2026 +0800|luci: run proxy processes with dedicated GID to prevent routing loops
+e149cd13|lwbwrt|Thu Dec 24 17:34:09 2026 +0800|luci: unify direct command execution and bypass proxy for node ping tests
+afa01c9b|lwbwrt|Thu Dec 24 10:17:08 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
+745dd761|lwbwrt|Thu Dec 24 09:35:13 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
+becd8196|lwbwrt|Wed Dec 23 17:48:29 2026 +0800|luci: migrate Xray to Freedom firewall and remove legacy Mux support
+d8bd51d4|lwbwrt|Wed Dec 23 15:01:29 2026 +0800|luci: add branding guidelines and version source checks to bug reports
+</details>

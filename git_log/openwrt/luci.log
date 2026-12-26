@@ -1,0 +1,23 @@
+<details> <summary> <b>luci new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/53873665469e2444ba9fd73d7c460238a60c3cc6...eb5f9cd59706ec37c3b49a28b1bd38b8058363d4)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+eb5f9cd597|Dirk Brenken|Sat Dec 19 20:23:15 2026 +0100|luci-app-unbound: fix status/files page ACL and limit large outputs
+796b9c619e|Josef Schlehofer|Fri Dec 25 03:22:56 2026 +0100|luci-app-attendedsysupgrade: show the rebuilders as text
+e6a1c63342|Josef Schlehofer|Fri Dec 25 03:22:55 2026 +0100|luci-app-attendedsysupgrade: detect EFI for limited accounts
+dbaeb4d3be|Josef Schlehofer|Fri Dec 25 03:22:55 2026 +0100|luci-app-attendedsysupgrade: require write access to install
+4f54d58c7b|Liangbin Lian|Mon Aug 24 19:52:02 2026 +0800|luci-app-dockerman: handle Docker multiplexed stream logs
+f418718186|Liangbin Lian|Mon Aug 24 20:03:00 2026 +0800|luci-app-dockerman: fix whitespace rendering in container logs
+8faf40f247|Denis Iusupov|Mon May 25 19:31:52 2026 +0300|luci-mod-status: add description to port status
+1fd6961901|Denis Iusupov|Mon May 25 19:57:54 2026 +0300|luci-mod-network: add interface/device description
+4131bc471b|Eric Fahlgren|Wed Dec 16 12:51:07 2026 -0800|luci-app-package-manager: remove dangerous --rdepends option from delete
+f0e78916dc|Dirk Brenken|Mon Dec 21 18:15:27 2026 +0100|luci-app-commands: always quote user-supplied arguments
+36b09faa7e|Jo-Philipp Wich|Mon Jul 20 18:43:37 2026 +0200|luci-app-bmx7: prevent path traversal in bmx7-info CGI
+5d3a1f61e7|Jo-Philipp Wich|Mon Jul 20 20:45:25 2026 +0200|luci-mod-system: cleanup mount ACL group
+90a096c517|Jo-Philipp Wich|Mon Jul 20 21:08:31 2026 +0200|luci-app-dockerman: fix OS command injection via ttyd_start
+52b17395d3|Dirk Brenken|Fri Dec 18 18:20:45 2026 +0100|luci-app-unbound: escape zone values on zones page
+cafb324955|Maxim Skokov|Sun Jul 5 20:02:56 2026 +0300|luci-app-attendedsysupgrade: handle device specific image types
+</details>

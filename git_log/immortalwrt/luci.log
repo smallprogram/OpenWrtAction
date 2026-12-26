@@ -1,0 +1,24 @@
+<details> <summary> <b>luci new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/luci/compare/f3a8385c9ed93ded6a6ed61ee481a08d6864dc99...5dac2a419ba34bf1c300a7aa54e0afc09489515d)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+5dac2a419b|Saxon Sun|Sat Nov 28 10:58:19 2026 +0800|luci-app-rtp2httpd: drop zerocopy_on_send
+3724a7e1ad|Tianling Shen|Wed Dec 23 18:07:45 2026 +0800|Merge Official Source
+4131bc471b|Eric Fahlgren|Wed Dec 16 12:51:07 2026 -0800|luci-app-package-manager: remove dangerous --rdepends option from delete
+f0e78916dc|Dirk Brenken|Mon Dec 21 18:15:27 2026 +0100|luci-app-commands: always quote user-supplied arguments
+36b09faa7e|Jo-Philipp Wich|Mon Jul 20 18:43:37 2026 +0200|luci-app-bmx7: prevent path traversal in bmx7-info CGI
+5d3a1f61e7|Jo-Philipp Wich|Mon Jul 20 20:45:25 2026 +0200|luci-mod-system: cleanup mount ACL group
+90a096c517|Jo-Philipp Wich|Mon Jul 20 21:08:31 2026 +0200|luci-app-dockerman: fix OS command injection via ttyd_start
+52b17395d3|Dirk Brenken|Fri Dec 18 18:20:45 2026 +0100|luci-app-unbound: escape zone values on zones page
+cafb324955|Maxim Skokov|Sun Jul 5 20:02:56 2026 +0300|luci-app-attendedsysupgrade: handle device specific image types
+5387366546|Robert Foss|Mon Nov 9 23:20:30 2026 +0100|luci-app-dawn: add the 6 GHz metric section
+e01f258498|Robert Foss|Mon Nov 9 23:19:39 2026 +0100|luci-app-dawn: map 5935 MHz to 6 GHz channel 2
+5e70a65504|Josef Schlehofer|Fri Dec 11 03:01:52 2026 +0200|luci-app-weechat: show additional relay ports
+5e806288df|Stan Grishin|Fri Dec 11 00:19:10 2026 +0000|luci-app-pbr: update to 1.2.4-4
+c30bc713a0|Stan Grishin|Thu Nov 5 00:55:11 2026 +0000|luci-app-pbr: update to 1.2.4-2
+f868ae9ee8|Hannu Nyman|Sat Dec 19 23:40:55 2026 +0200|treewide: backport i18n translations from master
+
+</details>

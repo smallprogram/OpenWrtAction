@@ -1,0 +1,17 @@
+<details> <summary> <b>packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/07641dc2c2b810b197d7949ad0b494b0f50dbcd2...5329ac8f76e6aae89044fe7aad7b200c655e4bdd)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+5329ac8f|coolsnowwolf|Sat Dec 26 15:06:43 2026 +0800|swanmon: fix the source mirror hash
+3db398fd|github-actions[bot]|Thu Dec 24 08:59:52 2026 +0000|ci: sync upstream packages
+1ff38d2f|coolsnowwolf|Wed Dec 23 22:47:06 2026 +0800|strongswan: resolve AN7581 SOE offload per CHILD_SA
+7a20cad5|github-actions[bot]|Wed Dec 23 08:54:14 2026 +0000|ci: sync upstream packages
+bdc94ba3|coolsnowwolf|Wed Dec 23 05:35:20 2026 +0800|strongswan: try SOE packet offload automatically on AN7581 BSP
+05256f83|coolsnowwolf|Tue Dec 22 20:54:11 2026 +0800|golang: remove the superseded ZX279133 SEC overlay helper
+3dadfcdd|github-actions[bot]|Tue Dec 22 12:50:55 2026 +0000|ci: sync upstream packages
+9223b2ab|coolsnowwolf|Tue Dec 22 20:29:35 2026 +0800|mihomo, xray-core: restore ZX279133 SEC support after upstream sync
+cd6428ba|github-actions[bot]|Tue Dec 22 09:11:22 2026 +0000|ci: sync upstream packages
+</details>

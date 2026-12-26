@@ -1,0 +1,14 @@
+<details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/bc6492367e510845c7c5278069b066e361eb7038...5e3c757f6a61657739182a3a85adccea95a085b9)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+5e3c757|Eldhose|Sat Dec 26 17:39:11 2026 +0530|Add a Wi-Fi walk test to the client drawer (#337)
+2348890|anothaDev|Sat Dec 26 10:16:16 2026 +0200|Keep distinct per-VLAN FDB ages on trunk ports (#350)
+96493ca|Payti|Sat Dec 26 08:42:57 2026 +0100|Add Polish (pl) translations for all six packages (#349)
+ddccdf3|anothaDev|Wed Dec 23 16:15:14 2026 +0200|Check navigation and icon labels in every Vantage catalogue (#341)
+5cd6987|Misaka Master|Wed Dec 23 22:06:17 2026 +0800|Close the ubus connection after each wireless status poll (#343)
+37e855c|anothaDev|Tue Dec 22 16:09:21 2026 +0200|Test Low-power dashboard polling and chart recovery (#342)
+</details>

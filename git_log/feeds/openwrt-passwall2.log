@@ -1,0 +1,16 @@
+<details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/432261c7dff230d48fcfea1ef403683278276b38...0b70ea5e77a89ebbc7292159b59ddb3c41728e59)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+0b70ea5|lwbwrt|Sat Dec 26 22:05:55 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
+4764c7d|lwbwrt|Fri Dec 25 16:09:19 2026 +0800|luci: fix node URL tests when the service is stopped
+5e89e68|lwbwrt|Fri Dec 25 15:56:18 2026 +0800|luci: simplify transparent proxy detection
+8181a27|lwbwrt|Fri Dec 25 00:24:17 2026 +0800|luci: query installed APK version offline and load app version asynchronously
+5485629|lwbwrt|Thu Dec 24 10:18:20 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
+a2885c3|lwbwrt|Thu Dec 24 09:38:09 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
+0cfefe0|lwbwrt|Wed Dec 23 17:52:03 2026 +0800|luci: migrate Xray to Freedom firewall and remove legacy Mux support
+3b542dc|lwbwrt|Wed Dec 23 15:10:03 2026 +0800|luci: add branding guidelines and version source checks to bug reports
+</details>

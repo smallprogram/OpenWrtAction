@@ -1,0 +1,15 @@
+<details> <summary> <b>lede new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/1033b6a907a3847f8b5c7f6327b9b68e73f16ccc...acbe5e7b35e476e5efc4e3d4a4783e69b16e9cbc)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+acbe5e7b3|huah6571|Sat Dec 26 17:00:18 2026 +0800|zte: fix ZX279132 SE PLCR token unit calibration (491.52 MHz / 62915 bps/tok) (#14378)
+bd19c6c57|huah6571|Thu Dec 24 23:44:22 2026 +0800|zmesh: fix owrt_ubus QWRT qcawificfg80211 adoption, band detection, FT gating and persistence (#14375)
+fe9991544|coolsnowwolf|Thu Dec 24 23:05:14 2026 +0800|kernel: bump 6.18 to 6.18.71 and 7.3 to 7.3.11
+a31e3bfeb|coolsnowwolf|Thu Dec 24 22:32:44 2026 +0800|zte: sync ZWRT board, wireless offload and ZMesh backhaul updates
+c6e446b17|coolsnowwolf|Wed Dec 23 18:46:14 2026 +0800|zte: sync ZX279133 and ZX279132 support with ZWRT
+daf8010c3|coolsnowwolf|Tue Dec 22 17:12:56 2026 +0800|ci: scope toolchain cache keys to selected GCC and kernel header inputs
+0cbdb283b|coolsnowwolf|Tue Dec 22 16:19:45 2026 +0800|zte: sync NPU SQM, FTTR, PON and ZMesh updates from ZWRT
+</details>

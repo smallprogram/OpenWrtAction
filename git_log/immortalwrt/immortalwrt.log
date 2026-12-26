@@ -1,0 +1,25 @@
+<details> <summary> <b>immortalwrt new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/8801380bef723c416a802c27d1d7fd09a87167bf...8ad73ba681cad9344e94cd4ca2093d681fe28471)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+8ad73ba681|Tianling Shen|Wed Jul 1 15:46:27 2026 +0800|projectsmirrors: drop dead kernel mirror
+d277e48250|Tianling Shen|Wed Dec 23 15:14:45 2026 +0800|Merge Official Source
+819fd807c8|Markus Stockhausen|Tue Dec 22 11:56:46 2026 +0100|realtek: pcs: rtl931x: avoid reporting failure for USXGMII setup
+04855df252|Josef Schlehofer|Fri Dec 18 02:49:03 2026 +0100|mpc85xx: p2020: refresh kernel config
+a1f0dfec7d|Josef Schlehofer|Thu Sep 3 11:25:13 2026 +0200|mpc85xx: p2020: enable HIGHMEM
+9c54c94f4a|Josef Schlehofer|Sat Aug 15 15:04:38 2026 +0200|mpc85xx: add support for CZ.NIC Turris 1.x
+17752ead39|Josef Schlehofer|Wed Aug 19 18:46:07 2026 +0200|mpc85xx: add LED driver for CZ.NIC Turris 1.x
+c7984fe39a|Josef Schlehofer|Sun Oct 18 16:24:39 2026 +0200|mpc85xx: p2020: disable the SD controller of the WatchGuard XTM330
+286a9f1c92|Daniel Golle|Tue Sep 8 20:47:12 2026 +0100|build: track target modules.mk in the kernel package scan
+28b2ec11ef|Hauke Mehrtens|Sat Dec 19 19:15:39 2026 +0100|OpenWrt v25.12.7: revert to branch defaults
+9b2171e9c4|Hauke Mehrtens|Sat Dec 19 19:15:37 2026 +0100|OpenWrt v25.12.7: adjust config defaults
+be3d18fc70|Hauke Mehrtens|Sat Dec 19 00:14:02 2026 +0100|hostapd: prune associations only after authorization again
+9f21875447|Hauke Mehrtens|Sat Dec 19 00:24:09 2026 +0100|mt76: mt7915: take other entries of a station out of the RX search
+5e9772e8dd|JinGen Lim|Thu Dec 17 21:46:51 2026 +0800|ipq806x: fap-421e: fix rgmii2 pinmux
+413295af27|Rosen Penev|Sun Sep 27 20:27:17 2026 -0700|ipq806x: fix Fortinet FAP-421E LAN1 not transmitting
+
+
+</details>

@@ -1,0 +1,15 @@
+<details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/c64fa3fe4454989e709855d18fd2a4392351fdf5...41ad6296c9fc754d91d9859bed47f266241934b1)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+41ad629|David Mandy|Sat Dec 26 21:32:32 2026 +0800|smartdns-webui: update to 6760546 (#806)
+802ab40|David Mandy|Sat Dec 26 21:31:30 2026 +0800|v2ray-geoip: update to 202612240016 (#805)
+834192c|David Mandy|Sat Dec 26 21:31:15 2026 +0800|v2ray-geosite: update to 202612252203 (#804)
+2aa6a1d|David Mandy|Wed Dec 23 21:55:38 2026 +0800|sing-box: update to 1.14.11 (#803)
+2cf716e|David Mandy|Wed Dec 23 00:07:03 2026 +0800|xray-core: update to 26.12.22 (#802)
+b7cb4e9|David Mandy|Tue Dec 22 23:56:57 2026 +0800|v2ray-geoip: update to 202612170015 (#801)
+d995131|David Mandy|Tue Dec 22 23:56:40 2026 +0800|v2ray-geosite: update to 202612212203 (#800)
+</details>

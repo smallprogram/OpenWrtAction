@@ -1,0 +1,23 @@
+<details> <summary> <b>routing new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/openwrt/routing/compare/bfe1c696846e6c5bf69df97d155f639879cf9729...373928afa46e63cbe273d037397b7ba52a47fb23)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+373928a|Josef Schlehofer|Fri Dec 25 19:51:33 2026 +0100|batmand: fix security issues
+2fbee09|Josef Schlehofer|Thu Aug 6 09:46:35 2026 +0200|vis: fix revision info in binary and add test-version.sh
+72d2aff|Josef Schlehofer|Thu Aug 6 09:46:35 2026 +0200|batmand: drop the unused EXTRA_CFLAGS
+b519ed4|Christian Marangi|Sun Oct 25 14:25:29 2026 +0100|batmand: add version test validation
+ae8fc10|Josef Schlehofer|Thu Aug 6 11:32:03 2026 +0200|batmand: fix build with GCC 14
+18ad6f3|Bradford Zhang|Wed Dec 23 11:31:26 2026 +0800|bird3: update to 3.4.1
+db94172|Alan Feng|Sat Nov 7 21:42:55 2026 +0800|bird3: update to 3.4.0
+bb98454|Josef Schlehofer|Thu Aug 6 14:30:30 2026 +0200|olsrd: reject non-address input before eval in olsrd-neigh.sh
+677aa32|Josef Schlehofer|Thu Aug 6 14:30:30 2026 +0200|olsrd: initialize the LQ multiplier list pointer in the ubus handler
+afa095d|Josef Schlehofer|Thu Aug 6 14:30:30 2026 +0200|olsrd: add missing jshn dependency to olsrd-utils
+c93af3c|Josef Schlehofer|Thu Aug 6 14:30:30 2026 +0200|olsrd: fix respawn_threshold lookup in the IPv6 init script
+8360f82|Josef Schlehofer|Thu Aug 6 09:43:10 2026 +0200|olsrd: clean up Makefile
+65e38be|Josef Schlehofer|Thu Aug 6 09:42:08 2026 +0200|olsrd: add test-version.sh for CI runtime tests
+587e33d|Josef Schlehofer|Thu Aug 6 13:55:21 2026 +0200|olsrd: report the packaged version in the binary
+4d456a8|Josef Schlehofer|Thu Aug 6 12:14:38 2026 +0200|olsrd: set plugin SONAME to the installed filename
+</details>
