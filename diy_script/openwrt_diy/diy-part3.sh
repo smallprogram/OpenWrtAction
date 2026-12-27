@@ -21,11 +21,11 @@ echo "修正相关package的hash值"
 # echo "正在修正smartdns的hash值到最新版本"
 # current_path=$PWD
 # cd package/custom_packages/openwrt-smartdns
-# LATEST_TAG=$(curl -sL https://api.github.com/repos/pymumu/smartdns/releases/latest | jq -r .tag_name)
+# LATEST_TAG=$(curl -sL https://api.github.com/repos/smartdns/smartdns/releases/latest | jq -r .tag_name)
 # # 过滤掉开头的英文字符，按照openwrt规定
 # CLEAN_VERSION=$(echo "$LATEST_TAG" | sed 's/^[a-zA-Z_]*//')
-# LATEST_SMARTDNS=$(curl -sL "https://api.github.com/repos/pymumu/smartdns/commits/$LATEST_TAG" | jq -r .sha)
-# LATEST_WEBUI=$(curl -sL https://api.github.com/repos/pymumu/smartdns-webui/commits | jq -r '.[0].sha')
+# LATEST_SMARTDNS=$(curl -sL "https://api.github.com/repos/smartdns/smartdns/commits/$LATEST_TAG" | jq -r .sha)
+# LATEST_WEBUI=$(curl -sL https://api.github.com/repos/smartdns/smartdns-webui/commits | jq -r '.[0].sha')
 # if [ -z "$LATEST_SMARTDNS" ] || [ "$LATEST_SMARTDNS" == "null" ]; then
 #     echo "Failed to fetch SmartDNS commit"
 #     exit 1
