@@ -1,0 +1,12 @@
+<details> <summary> <b>luci-theme-kucat new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/sirpdboy/luci-theme-kucat/compare/1c8e7f7c1052552f4fac09d60e5adc07ed33bfa3...b9dd88fc02610ba6c38a7af82bcb9e684c4dd27c)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+b9dd88f|Pdboy Sir|Sun Dec 27 10:31:00 2026 +0800|Update Build.yml
+c6b04f8|Pdboy Sir|Sun Dec 27 10:14:29 2026 +0800|Update OpenWrt SDK version in Build.yml
+64ec2b6|Pdboy Sir|Sun Dec 27 09:44:25 2026 +0800|Update Net Speedtest link in README.md
+d44e87e|Pdboy Sir|Sun Dec 27 09:41:34 2026 +0800|up kucat 3.4.1 add download and upload view
+</details>

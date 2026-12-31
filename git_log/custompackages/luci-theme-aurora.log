@@ -1,0 +1,9 @@
+<details> <summary> <b>luci-theme-aurora new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/eamonxg/luci-theme-aurora/compare/1e0488f3e521e965a18e6ee7735085f01dd07019...d297158b006d2cbfb5b31dd04c1a67c6fa0667a4)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+d297158|Eamon|Tue Dec 29 20:39:46 2026 +0800|fix: uncap tabular tooltips and fix global tooltip scale (#107)
+</details>

@@ -1,0 +1,10 @@
+<details> <summary> <b>video new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/openwrt/video/compare/094bf58da6682f895255a35a84349a79dab4bf95...7a151c415af6b67f6715af2fdd2ef00179eaf1fb)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+7a151c4|Daniel Golle|Sat May 9 01:36:17 2026 +0100|assimp: update to 6.0.5 and disable LTO
+b17c806|Josef Schlehofer|Sat Dec 26 22:21:03 2026 +0100|glslang: disable LTO
+</details>

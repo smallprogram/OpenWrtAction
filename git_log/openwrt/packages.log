@@ -1,25 +1,24 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/3f99037d1a0bccb30adcf0e134bacd91b73c8f0d...a0cb4f45d9500ed4238602aa0c1fa60895a3314a)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/a0cb4f45d9500ed4238602aa0c1fa60895a3314a...4b5fdf53744c78ea88d53cbb7474217929deafc1)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a0cb4f45d|Aaron Curley|Fri Nov 6 17:22:26 2026 -0600|udp-broadcast-relay-redux: update to multi-target version
-7209d9135|Aaron Curley|Sun Aug 9 17:04:38 2026 -0400|udp-broadcast-relay-redux: init file improvements
-458cbd440|Aaron Curley|Mon Jul 27 18:25:34 2026 -0500|udp-broadcast-relay-redux: whitespace in .init & .config file
-9bc37b9ab|Aaron Curley|Sun Jul 26 19:33:16 2026 -0500|udp-broadcast-relay-redux: modernize Makefile. Add test-version.sh
-c9474a562|Aaron Curley|Sun Jul 26 18:55:42 2026 -0500|udp-broadcast-relay-redux: switch package to new fork location
-0a395cc67|Aaron Curley|Sun Jul 26 19:05:20 2026 -0500|udp-broadcast-relay-redux: rename package directory to remove -openwrt suffix
-809d8dc0c|Aaron Curley|Sun Jul 26 18:48:31 2026 -0500|udp-broadcast-relay-redux: revert "udp-broadcast-relay-redux: remove package"
-a055019cd|Josef Schlehofer|Sun Sep 27 21:46:12 2026 +0200|strongswan: add patches for 11 security issues
-0af679c76|Dmitry Polyakov|Fri Dec 4 20:08:51 2026 +0300|python-ble2mqtt: add missing python3-codecs dependency
-da48713a9|Alexandru Ardelean|Mon Apr 13 08:17:57 2026 +0000|python-ble2mqtt: update to 0.2.5; add test.sh
-b89856534|Chaowei Han|Sun Oct 25 17:38:53 2026 +0800|tailscale: add ts_omit_flashappliance build tag
-5f2680492|Robert Foss|Tue Nov 10 22:55:50 2026 +0100|bird-babel-collector: add new package
-920d56771|Daniel Golle|Wed Dec 9 22:14:52 2026 +0000|exim: update to 4.100.3
-36e6781c3|George Sapkin|Tue Dec 22 10:59:37 2026 +0200|yt-dlp: bump to 2026.12.12
-5f9a4957b|George Sapkin|Tue Dec 8 21:04:11 2026 +0200|yt-dlp: bump to 2026.12.06
-
+4b5fdf537|Daniel F. Dickinson|Wed Dec 30 03:53:27 2026 -0500|python-passlib: security bump to 1.10.0
+cd3b8af7e|Hannu Nyman|Wed Dec 30 16:05:35 2026 +0200|collectd: remove old hack for modbus detection
+f20efbcc5|Hannu Nyman|Mon Dec 28 10:02:59 2026 +0200|collectd: update to 5.13.4
+f1e0c57cf|David Woodhouse|Tue Dec 15 23:37:48 2026 +0000|collectd: package the write_homeassistant and connectivity plugins
+21f592c79|Hannu Nyman|Tue Dec 15 23:42:30 2026 +0200|collectd: update to version 5.13.2
+79a4359b1|Daniel F. Dickinson|Tue Dec 29 01:17:02 2026 -0500|zabbix: bump to 7.0.33
+82fa0e7fc|Roberto Andrei Bolda|Wed Dec 16 12:09:02 2026 +0200|tini: drop build dependency on dockerd
+7a3fb90b1|Josef Schlehofer|Wed Dec 23 00:52:09 2026 +0100|bigclown-gateway: fix a crash while connecting to MQTT
+f67e5c0c7|Josef Schlehofer|Tue Dec 22 21:49:38 2026 +0100|bigclown-gateway: do not depend on distutils
+37ac028aa|Josef Schlehofer|Tue Dec 22 21:49:38 2026 +0100|bigclown-gateway: add missing dependencies
+91c98be1a|Josef Schlehofer|Tue Dec 22 21:44:25 2026 +0100|bigclown-gateway: apply the patch for JSON dumps
+45b2f1634|Josef Schlehofer|Sat Dec 26 20:51:51 2026 +0100|bsbf-resources: build xray-core only for bsbf-bonding
+8d895c05a|Alexandru Ardelean|Wed Mar 25 11:41:41 2026 +0000|python-rpds-py: bump to 0.30.0
+22f7e663b|Josef Schlehofer|Sat Dec 12 23:49:43 2026 +0200|sinqtt: add new package
+7342f335b|Josef Schlehofer|Sat Dec 26 20:54:23 2026 +0100|librespeed-cli-rust: update to version 1.3.1
 
 </details>

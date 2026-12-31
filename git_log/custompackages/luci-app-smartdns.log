@@ -1,0 +1,19 @@
+<details> <summary> <b>luci-app-smartdns new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/smartdns/luci-app-smartdns/compare/b98e23898f0d8b4432ae6a0a79e26ecc9b3ed555...cf9c7fa4f370098eda5794c5f71d3cea77becf92)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+cf9c7fa|Nick Peng|Thu Dec 31 17:44:00 2026 +0800|luci: use init.d update_subscriptions and refine updating status
+8eaf422|Nick Peng|Tue Dec 29 20:29:41 2026 +0800|luci: allow hex 0x format for upstream set_mark
+6e7b3cc|Nick Peng|Mon Dec 28 09:23:16 2026 +0800|luci: wrap return regex literals in parens for OpenWrt jsmin
+84924ac|lwbwrt|Mon Dec 28 22:55:47 2026 +0800|fix validation of tcp-syn speed check mode
+6e6831a|lwbwrt|Mon Dec 28 22:49:46 2026 +0800|update Traditional Chinese translations
+fa9ea52|lwbwrt|Mon Dec 28 15:45:52 2026 +0800|Fix server group dropdown labels and use BusyBox nslookup for status checks
+02f7a44|lwbwrt|Mon Dec 28 10:03:24 2026 +0800|fix jsmin parsing of domain validation regex
+3dd0be6|lwbwrt|Sun Dec 27 13:36:42 2026 +0800|openwrt: write the resolution groups by domain last
+cb796ae|lwbwrt|Sun Dec 27 13:36:41 2026 +0800|luci: tabs by use, resolution groups and ad blocking
+6f3135d|lwbwrt|Sun Dec 27 13:36:31 2026 +0800|openwrt: give DNS back to dnsmasq when SmartDNS is gone
+c49f904|lwbwrt|Sun Dec 27 13:19:07 2026 +0800|website addresses move to the smartdns organisation
+</details>

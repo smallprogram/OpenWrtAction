@@ -1,23 +1,25 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/1a3ce4c003cbd1d1aa4234e98e22d79beb8cab09...4458257edd9a5a2c9dd6b2997d1dccd171aa240e)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4458257edd9a5a2c9dd6b2997d1dccd171aa240e...b68d07151acf7ececda2e00194d337a77bdf3562)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-4458257e|lwbwrt|Sat Dec 26 22:01:36 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
-e32f9c43|lwbwrt|Sat Dec 26 16:27:54 2026 +0800|luci: bump 26.12.26
-aca51fff|lwbwrt|Sat Dec 26 16:22:29 2026 +0800|luci: enable node IP bypass when iptables-mod-extra is missing
-bb5fc7c8|lwbwrt|Fri Dec 25 17:39:15 2026 +0800|luci: create missing nftables base chains when the table already exists
-6c8171cc|lwbwrt|Fri Dec 25 16:10:21 2026 +0800|luci: fix node URL tests when the service is stopped
-8eaf5554|lwbwrt|Fri Dec 25 15:55:24 2026 +0800|luci: simplify transparent proxy detection
-587c2a0b|Flynn|Fri Dec 25 13:01:42 2026 +0800|luci: use flat settings for the DNS SOCKS outbound (Xray 26.12.22+) (#4542)
-c6f8a8a3|lwbwrt|Fri Dec 25 00:23:22 2026 +0800|luci: query installed APK version offline and load app version asynchronously
-107cfc6f|lwbwrt|Thu Dec 24 23:03:31 2026 +0800|luci: make node IP bypass optional
-67d03eb0|lwbwrt|Thu Dec 24 20:37:19 2026 +0800|luci: run proxy processes with dedicated GID to prevent routing loops
-e149cd13|lwbwrt|Thu Dec 24 17:34:09 2026 +0800|luci: unify direct command execution and bypass proxy for node ping tests
-afa01c9b|lwbwrt|Thu Dec 24 10:17:08 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
-745dd761|lwbwrt|Thu Dec 24 09:35:13 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
-becd8196|lwbwrt|Wed Dec 23 17:48:29 2026 +0800|luci: migrate Xray to Freedom firewall and remove legacy Mux support
-d8bd51d4|lwbwrt|Wed Dec 23 15:01:29 2026 +0800|luci: add branding guidelines and version source checks to bug reports
+b68d0715|lwbwrt|Thu Dec 31 16:00:39 2026 +0000|luci: bump 27.1.1
+581fcee5|David Mandy|Thu Dec 31 23:09:39 2026 +0800|ci: optimize container code
+f41abc6a|lwbwrt|Thu Dec 31 20:55:41 2026 +0800|luci: fix DHCP hosts file permissions for dnsmasq
+d552496b|lwbwrt|Thu Dec 31 20:31:00 2026 +0800|luci: update default settings script
+8be6e1a1|lwbwrt|Thu Dec 31 19:25:16 2026 +0800|luci: fix service restart and leak protection during core updates
+b37744be|lwbwrt|Thu Dec 31 17:36:33 2026 +0800|luci: Redraw DNS and HAProxy status icon
+746f1f0f|ohbaby30|Thu Dec 31 14:48:13 2026 +0800|luci: decode the VLESS ID when importing share links
+b66a9a2e|lwbwrt|Thu Dec 31 13:17:43 2026 +0800|luci: regenerate HAProxy config safely and respect descriptor limits
+a1ae1524|lwbwrt|Thu Dec 31 09:43:34 2026 +0800|luci: migrate Xray outbound protocol from freedom to direct
+41b4a6dc|Claniel|Thu Dec 31 03:10:50 2026 +0200|luci: keep unencoded characters in subscription links (#4554)
+8f8d06e5|lwbwrt|Wed Dec 30 20:49:18 2026 +0800|luci: improve language fallback when auto_lang is missing
+3009de22|lwbwrt|Wed Dec 30 20:06:55 2026 +0800|luci: skip empty sing-box shunt rules
+a106e257|lwbwrt|Wed Dec 30 19:47:36 2026 +0800|luci: fix Xray shunt rules and allow leastLoad expected=1
+53789ddb|lwbwrt|Wed Dec 30 17:28:00 2026 +0800|luci: preserve plus signs when parsing ss subscription links
+c69616de|Mita Hill|Wed Dec 30 16:51:57 2026 +0800|luci: add reload leak protection for nftables (#4551)
+
+
 </details>

@@ -1,0 +1,10 @@
+<details> <summary> <b>openwrt-access-policy-controller new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/smallprogram/openwrt-access-policy-controller/compare/934d25089b642457b5f47e0bd15d398a0474882e...6fb4ce0ca55fb7939bda4a1aca88d0844b1bedae)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+6fb4ce0|David Mandy|Tue Dec 29 01:16:14 2026 +0800|luci: bump version to 2.0.4
+11e455b|David Mandy|Tue Dec 29 01:06:04 2026 +0800|luci: bump version to 2.0.3
+</details>
