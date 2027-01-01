@@ -1,15 +1,9 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/5329ac8f76e6aae89044fe7aad7b200c655e4bdd...6464fe82c6d84aea21144d6602408404cac7db1f)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/6464fe82c6d84aea21144d6602408404cac7db1f...6f2277e95bbc3b6dbba351149762a9c9006688ab)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-6464fe82|coolsnowwolf|Wed Dec 30 15:50:30 2026 +0800|mt798x: support optional SafeXcel DCO and enable strongSwan AES-GCM
-c7d80593|coolsnowwolf|Tue Dec 29 18:55:56 2026 +0800|openvpn, strongswan: enable AN7583 BSP 5.4 offload
-45a391fc|github-actions[bot]|Tue Dec 29 09:45:14 2026 +0000|ci: sync upstream packages
-b34493fb|coolsnowwolf|Mon Dec 28 22:15:06 2026 +0800|ksmbd-tools: support request workqueue selection and honor legacy opt-out
-1bee7452|github-actions[bot]|Mon Dec 28 09:58:10 2026 +0000|ci: sync upstream packages
-8a8d99bc|coolsnowwolf|Mon Dec 28 17:22:08 2026 +0800|hwdata, libx264: sync QWRT package definitions
-c0547cd1|coolsnowwolf|Mon Dec 28 17:18:38 2026 +0800|rtp2httpd: import version 3.17.2 from QWRT
+6f2277e9|github-actions[bot]|Fri Jan 1 09:55:45 2027 +0000|ci: sync upstream packages
 </details>

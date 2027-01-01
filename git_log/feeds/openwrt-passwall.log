@@ -1,25 +1,13 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4458257edd9a5a2c9dd6b2997d1dccd171aa240e...b68d07151acf7ececda2e00194d337a77bdf3562)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/b68d07151acf7ececda2e00194d337a77bdf3562...ef6d26b8b79d67a9981155e0cc50c61ca1c88dad)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-b68d0715|lwbwrt|Thu Dec 31 16:00:39 2026 +0000|luci: bump 27.1.1
-581fcee5|David Mandy|Thu Dec 31 23:09:39 2026 +0800|ci: optimize container code
-f41abc6a|lwbwrt|Thu Dec 31 20:55:41 2026 +0800|luci: fix DHCP hosts file permissions for dnsmasq
-d552496b|lwbwrt|Thu Dec 31 20:31:00 2026 +0800|luci: update default settings script
-8be6e1a1|lwbwrt|Thu Dec 31 19:25:16 2026 +0800|luci: fix service restart and leak protection during core updates
-b37744be|lwbwrt|Thu Dec 31 17:36:33 2026 +0800|luci: Redraw DNS and HAProxy status icon
-746f1f0f|ohbaby30|Thu Dec 31 14:48:13 2026 +0800|luci: decode the VLESS ID when importing share links
-b66a9a2e|lwbwrt|Thu Dec 31 13:17:43 2026 +0800|luci: regenerate HAProxy config safely and respect descriptor limits
-a1ae1524|lwbwrt|Thu Dec 31 09:43:34 2026 +0800|luci: migrate Xray outbound protocol from freedom to direct
-41b4a6dc|Claniel|Thu Dec 31 03:10:50 2026 +0200|luci: keep unencoded characters in subscription links (#4554)
-8f8d06e5|lwbwrt|Wed Dec 30 20:49:18 2026 +0800|luci: improve language fallback when auto_lang is missing
-3009de22|lwbwrt|Wed Dec 30 20:06:55 2026 +0800|luci: skip empty sing-box shunt rules
-a106e257|lwbwrt|Wed Dec 30 19:47:36 2026 +0800|luci: fix Xray shunt rules and allow leastLoad expected=1
-53789ddb|lwbwrt|Wed Dec 30 17:28:00 2026 +0800|luci: preserve plus signs when parsing ss subscription links
-c69616de|Mita Hill|Wed Dec 30 16:51:57 2026 +0800|luci: add reload leak protection for nftables (#4551)
-
-
+ef6d26b8|lwbwrt|Fri Jan 1 21:56:31 2027 +0800|luci: add tabs to advanced settings
+62bb4ac7|lwbwrt|Fri Jan 1 13:41:50 2027 +0800|luci: fix inconsistent indentation in rule update logs
+a5fafeca|lwbwrt|Fri Jan 1 12:20:02 2027 +0800|firewall: preserve Tailscale mark bits in transparent proxy rules
+314953a2|Mita Hill|Fri Jan 1 11:40:16 2027 +0800|app.sh: log when proxy core is ready in wait_core_ready (#4556)
+c8db96e5|Mita Hill|Fri Jan 1 11:39:37 2027 +0800|app.sh: default v2ray_dns_mode to tcp in acl_app and run_singbox (#4555)
 </details>

@@ -1,25 +1,10 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/0b70ea5e77a89ebbc7292159b59ddb3c41728e59...dce4bf1389a8762dda2b831c97bae85e2f9c4ca9)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/dce4bf1389a8762dda2b831c97bae85e2f9c4ca9...4cc52f6d2153e04f3b3d4cbc5331a50653e55736)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-dce4bf1|lwbwrt|Thu Dec 31 20:56:22 2026 +0800|luci: fix DHCP hosts file permissions for dnsmasq
-879dbfc|lwbwrt|Thu Dec 31 20:15:27 2026 +0800|luci: avoid duplicate service stops and serialize core updates
-48e92cd|ohbaby30|Thu Dec 31 15:11:07 2026 +0800|luci: decode the VLESS ID when importing share links (#1405)
-2933609|lwbwrt|Thu Dec 31 13:24:32 2026 +0800|luci: regenerate HAProxy config safely and respect descriptor limits
-a3c70c2|lwbwrt|Thu Dec 31 09:45:13 2026 +0800|luci: migrate Xray outbound protocol from freedom to direct
-72ec77d|Claniel|Wed Dec 30 21:18:57 2026 +0000|luci: keep unencoded characters in subscription links
-23ee45b|Graveyard9988|Wed Dec 30 21:38:52 2026 +0330|luci: redact HTTP(S) URLs in echolog (#1397)
-87efe05|Graveyard9988|Wed Dec 30 21:37:45 2026 +0330|luci: port the Xray JSON helper from ucode to Lua (#1396)
-d60f13c|Mohammad Esteki|Wed Dec 30 21:22:34 2026 +0330|luci: add support for custom HWID (#1338)
-c701b67|lwbwrt|Wed Dec 30 20:49:46 2026 +0800|luci: improve language fallback when auto_lang is missing
-0bc0507|lwbwrt|Wed Dec 30 20:07:49 2026 +0800|luci: skip empty sing-box shunt rules
-506edbd|lwbwrt|Wed Dec 30 19:46:29 2026 +0800|luci: fix Xray shunt rules and allow leastLoad expected=1
-72a10c3|lwbwrt|Wed Dec 30 17:29:05 2026 +0800|luci: preserve plus signs when parsing ss subscription links
-ca364e3|lwbwrt|Wed Dec 30 09:44:52 2026 +0800|luci: delete protocol when switching to cores without one
-e5da063|lwbwrt|Wed Dec 30 01:54:44 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
-
-
+4cc52f6|handsomeji|Fri Jan 1 20:21:23 2027 +0800|ci: sdk switch to openwrt-25.12.7
+031f84f|handsomeji|Fri Jan 1 00:32:43 2027 +0800|luci: bump 27.1.1
 </details>

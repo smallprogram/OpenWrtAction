@@ -1,14 +1,9 @@
 <details> <summary> <b>helloworld new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/796672bb988f618448f1a6c317c8890ee9384ff4...3e29e74bea5145eb36058194156cc4eba3d18562)  
+#### [:mega: Full Changelog. ](https://github.com/fw876/helloworld/compare/3e29e74bea5145eb36058194156cc4eba3d18562...12bd15b6be596e479855b4cd3913b3f7205095ed)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-3e29e74|coolsnowwolf|Wed Dec 30 00:59:32 2026 +0800|luci-app-ssr-plus: decouple overseas AAAA filtering from IPv6 proxying
-4f44962|coolsnowwolf|Mon Dec 28 20:48:36 2026 +0800|luci-app-ssr-plus: bump version to v198.9
-08ed169|coolsnowwolf|Mon Dec 28 20:45:25 2026 +0800|ci: build and publish NetBird and LuCI for release tags
-bc84335|coolsnowwolf|Mon Dec 28 20:41:45 2026 +0800|netbird: update to 0.86.1 and refresh patches
-774bd5f|coolsnowwolf|Mon Dec 28 20:36:45 2026 +0800|netbird: import client, optional server and LuCI from qsdk12-ng
-123cbb2|coolsnowwolf|Sun Dec 27 23:10:20 2026 +0800|xray-core: reuse UPX output when the binary and packer are unchanged
+12bd15b|coolsnowwolf|Fri Jan 1 17:29:12 2027 +0800|dns2tcp: filter SVCB and HTTPS ipv6hint with -A
 </details>

@@ -1,11 +1,11 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/acbe5e7b35e476e5efc4e3d4a4783e69b16e9cbc...3ce767bad67e68b3cb3aa2f533212acceba614c9)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/3ce767bad67e68b3cb3aa2f533212acceba614c9...2ef57e908042112dc4eeb59ff81712e7397dfd88)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-3ce767bad|coolsnowwolf|Thu Dec 31 17:36:48 2026 +0800|kernel: bump LTS releases to 6.1.197, 6.6.167 and 6.12.124
-326cb3300|im-zhou|Wed Dec 30 02:48:36 2026 +0800|bcm27xx: fix BCM2712 device tree compilation on Linux 6.18 (#14388)
-459a4afee|Yunhao Deng|Sun Dec 27 06:15:29 2026 +0100|ramips: restore Ethernet and Wi-Fi on Xiaomi CR660x (#14380)
+2ef57e908|coolsnowwolf|Fri Jan 1 15:03:10 2027 +0800|ci: schedule daily firmware builds in four batches of four
+3d7ee876c|Thejesh|Thu Dec 31 20:47:03 2026 -0800|ddns-scripts_aliyun: fix intermittently wrong signatures (#14391)
+a0932964b|Internet1235|Fri Jan 1 12:46:41 2027 +0800|openssl: update to 3.5.10 (#14393)
 </details>

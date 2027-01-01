@@ -1,16 +1,11 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/25d65bb816c24bd4be0dc2e7a082e1ab1e52f664...641f9187b411f31984b6178ff865e13d5f86aa45)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/641f9187b411f31984b6178ff865e13d5f86aa45...ade31a15be81414bb7e46418c39629788fcb83a6)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-641f9187b4|github-actions[bot]|Thu Dec 31 09:27:10 2026 +0000|ci: sync upstream luci applications
-2241e0c96c|github-actions[bot]|Wed Dec 30 09:21:07 2026 +0000|ci: sync upstream luci applications
-bc82b1029e|coolsnowwolf|Tue Dec 29 18:55:56 2026 +0800|luci-app-hqos, luci-app-strongswan-swanctl: support AN7583 BSP 5.4
-0f6a436e9d|github-actions[bot]|Tue Dec 29 09:37:19 2026 +0000|ci: sync upstream luci applications
-8f7ead000a|github-actions[bot]|Mon Dec 28 09:50:21 2026 +0000|ci: sync upstream luci applications
-74190e5ca8|coolsnowwolf|Mon Dec 28 17:18:38 2026 +0800|luci-app-msd_lite: switch to the QWRT Lua implementation
-94affe49d2|github-actions[bot]|Sun Dec 27 08:50:17 2026 +0000|ci: sync upstream luci applications
-cc68f16785|coolsnowwolf|Sun Dec 27 13:12:13 2026 +0800|luci: reduce repeated module probes and cache Design translations and firewall menu targets
+ade31a15be|github-actions[bot]|Fri Jan 1 09:47:39 2027 +0000|ci: sync upstream luci applications
+5407bfc744|coolsnowwolf|Thu Dec 31 23:39:36 2026 +0800|luci-app-hqos: derive the IPQ95xx APPE queue layout from the wired ports
+32ff45ad51|coolsnowwolf|Wed Dec 30 06:23:40 2026 +0800|luci-app-hqos: support shared IPQ53xx DSA schedulers in QSDK
 </details>

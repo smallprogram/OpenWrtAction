@@ -1,9 +1,10 @@
 <details> <summary> <b>luci-theme-aurora new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/eamonxg/luci-theme-aurora/compare/1e0488f3e521e965a18e6ee7735085f01dd07019...d297158b006d2cbfb5b31dd04c1a67c6fa0667a4)  
+#### [:mega: Full Changelog. ](https://github.com/eamonxg/luci-theme-aurora/compare/d297158b006d2cbfb5b31dd04c1a67c6fa0667a4...6b5d411e44a6c75a98d4d6ce88e7ed5e9c04ba9e)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-d297158|Eamon|Tue Dec 29 20:39:46 2026 +0800|fix: uncap tabular tooltips and fix global tooltip scale (#107)
+6b5d411|Eamon|Fri Jan 1 01:09:40 2027 +0800|feat: switch default navigation layout to sidebar (#106)
+e8aeebe|Eamon|Fri Jan 1 00:37:27 2027 +0800|feat: refresh theme brand logo and PWA icons
 </details>

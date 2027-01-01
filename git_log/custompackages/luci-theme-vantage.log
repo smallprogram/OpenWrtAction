@@ -1,25 +1,12 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/5e3c757f6a61657739182a3a85adccea95a085b9...a57525fe9173e34999e7c04005c45a30f5198092)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/a57525fe9173e34999e7c04005c45a30f5198092...36d8b25ca22b9584932c2b67d86a9b7b05293045)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a57525f|anothaDev|Wed Dec 30 08:07:34 2026 +0100|Pin the Vantage 1.5.2 package checksums (#405)
-fa901d9|anothaDev|Wed Dec 30 07:45:41 2026 +0100|Detect non-procd PassWall and PassWall 2 in luci.vantage proxies (#404)
-47afc62|anothaDev|Wed Dec 30 07:45:36 2026 +0100|Theme: add sidebar icons for missing OpenWrt/ImmortalWrt pages and common plugins (#403)
-f7fd2a6|anothaDev|Tue Dec 29 23:22:29 2026 +0100|Prepare Vantage 1.5.2 (#400)
-237dda4|anothaDev|Tue Dec 29 23:10:48 2026 +0100|Add read-only uplink load-balancer providers on the network path (#312) (#393)
-435a7aa|anothaDev|Tue Dec 29 22:59:16 2026 +0100|Infer recent association moves across paired access points (#310) (#392)
-c7e7027|anothaDev|Tue Dec 29 22:49:16 2026 +0100|Check shared WAN and LAN port rates per direction under flow offloading (#166) (#394)
-6f5e8a4|anothaDev|Tue Dec 29 22:37:55 2026 +0100|Show ShellCrash status in Network path and Uplink drawer (#398) (#399)
-f798dec|anothaDev|Tue Dec 29 22:27:52 2026 +0100|Match wide WireGuard and UPnP default width to the 3-column Clients stack (#388) (#397)
-b990ca3|anothaDev|Tue Dec 29 22:16:32 2026 +0100|Omit stopped standalone sing-box and superseded mihomo proxy badges (#388) (#396)
-1a8b0a7|anothaDev|Tue Dec 29 22:05:43 2026 +0100|Prefer subnet-matching VLAN across age skew on the same trunk port (#347) (#395)
-1a7b5f2|anothaDev|Tue Dec 29 21:56:16 2026 +0100|Recognise AmneziaWG tunnels on the network path (#346) (#390)
-26d3a7e|anothaDev|Tue Dec 29 21:46:35 2026 +0100|Theme: reorder pinned pages in the sidebar (#386) (#391)
-f208cd3|anothaDev|Tue Dec 29 18:49:30 2026 +0100|Style Proton2025 Temperature chart and controls under Vantage (#387) (#389)
-85cc1f3|anothaDev|Mon Dec 28 11:11:45 2026 +0200|Pin the Vantage 1.5.1 package checksums (#385)
-
-
+36d8b25|anothaDev|Fri Jan 1 15:18:46 2027 +0100|Read non-duplicate /sys/class/hwmon temperature sensors in luci.vantage thermal (#412)
+297ea7d|anothaDev|Fri Jan 1 15:18:41 2027 +0100|Isolate proxy paths in libuci plugin fixture and handle long TMPDIR (#411)
+5f54e14|anothaDev|Fri Jan 1 15:18:36 2027 +0100|Keep Wired count stable when a Wi-Fi client leaves a paired AP (#410)
+61d285b|Andrei|Fri Jan 1 16:18:32 2027 +0200|Theme: add a sidebar icon for Advanced Reboot (#408)
 </details>

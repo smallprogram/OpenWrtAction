@@ -1,12 +1,17 @@
 <details> <summary> <b>luci-theme-kucat new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/sirpdboy/luci-theme-kucat/compare/1c8e7f7c1052552f4fac09d60e5adc07ed33bfa3...b9dd88fc02610ba6c38a7af82bcb9e684c4dd27c)  
+#### [:mega: Full Changelog. ](https://github.com/sirpdboy/luci-theme-kucat/compare/b9dd88fc02610ba6c38a7af82bcb9e684c4dd27c...eab3f14e5214b76831c042608381230b43054af7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-b9dd88f|Pdboy Sir|Sun Dec 27 10:31:00 2026 +0800|Update Build.yml
-c6b04f8|Pdboy Sir|Sun Dec 27 10:14:29 2026 +0800|Update OpenWrt SDK version in Build.yml
-64ec2b6|Pdboy Sir|Sun Dec 27 09:44:25 2026 +0800|Update Net Speedtest link in README.md
-d44e87e|Pdboy Sir|Sun Dec 27 09:41:34 2026 +0800|up kucat 3.4.1 add download and upload view
+eab3f14|Pdboy Sir|Fri Jan 1 17:36:02 2027 +0800|Fix formatting and update release notes generation
+75c8779|Pdboy Sir|Fri Jan 1 17:34:47 2027 +0800|Update Build.yml
+5cd2a59|Pdboy Sir|Fri Jan 1 17:26:06 2027 +0800|Update Build.yml
+a932d14|Pdboy Sir|Fri Jan 1 14:54:18 2027 +0800|Update Build.yml
+8ea5c60|Pdboy Sir|Fri Jan 1 14:35:01 2027 +0800|Update Build.yml
+b3b8efb|Pdboy Sir|Fri Jan 1 14:19:23 2027 +0800|a
+5dc0d98|Pdboy Sir|Fri Jan 1 10:48:51 2027 +0800|Update Build.yml
+eebe346|Pdboy Sir|Fri Jan 1 02:11:41 2027 +0800|Refactor build preparation steps in Build.yml
+f6dd356|Pdboy Sir|Fri Jan 1 01:48:29 2027 +0800|up kucat 3.4.5 fix upload and download sure
 </details>

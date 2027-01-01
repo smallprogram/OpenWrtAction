@@ -1,9 +1,9 @@
 <details> <summary> <b>luci-theme-carbon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/987f0169eb28cbf012a02092b8452e33ac9b3612...a43fe4ded9e9ebe257fab3043d40625b48e67ed5)  
+#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/a43fe4ded9e9ebe257fab3043d40625b48e67ed5...805c26bee28e42a3916072cd05ba140df5368d5c)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a43fe4d|mrjoechen|Mon Dec 28 10:42:34 2026 +0800|fix: ignore loopback, non-unicast, and policy-table default routes (#43)
+805c26b|mrjoechen|Fri Jan 1 14:36:49 2027 +0800|fix: keep theme settings page styled and translated under other LuCI themes (#45)
 </details>
